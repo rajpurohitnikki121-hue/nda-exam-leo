@@ -1,0 +1,137 @@
+[
+ {
+  "id": "SSCH-CA-001",
+  "subject": "ssc_gs",
+  "section": "Current Affairs 2026",
+  "source": "Current affairs (checked against news sources, Dec 2026). Verify with an official source before the exam.",
+  "question": "Who won the 2026 Nobel Prize in Physics for work on the IceCube Neutrino Observatory?",
+  "options": [
+   "Kip Thorne",
+   "Rainer Weiss",
+   "Peter Higgs",
+   "Francis Halzen"
+  ],
+  "answer": "D",
+  "explanation": "The 2026 Physics prize recognised IceCube and the discovery of high-energy astrophysical neutrinos."
+ },
+ {
+  "id": "SSCH-CA-002",
+  "subject": "ssc_gs",
+  "section": "Current Affairs 2026",
+  "source": "Current affairs (checked against news sources, Dec 2026). Verify with an official source before the exam.",
+  "question": "The 2026 Nobel Prize in Physiology or Medicine was awarded for discoveries related to",
+  "options": [
+   "CRISPR gene editing",
+   "Optogenetics (light-gated ion channels)",
+   "Immune checkpoint therapy",
+   "mRNA vaccines"
+  ],
+  "answer": "B",
+  "explanation": "Karl Deisseroth, Peter Hegemann and Georg Nagel."
+ },
+ {
+  "id": "SSCH-CA-003",
+  "subject": "ssc_gs",
+  "section": "Current Affairs 2026",
+  "source": "Current affairs (checked against news sources, Dec 2026). Verify with an official source before the exam.",
+  "question": "The 2026 Nobel Prize in Chemistry was awarded to Henri B. Kagan and Kenso Soai for work on",
+  "options": [
+   "Protein structure prediction",
+   "Lithium-ion batteries",
+   "Non-linear effects and autocatalysis in asymmetric synthesis",
+   "Click chemistry"
+  ],
+  "answer": "C",
+  "explanation": "Their work concerns molecular chirality."
+ },
+ {
+  "id": "SSCH-CA-004",
+  "subject": "ssc_gs",
+  "section": "Current Affairs 2026",
+  "source": "Current affairs (checked against news sources, Dec 2026). Verify with an official source before the exam.",
+  "question": "Who won the 2026 Nobel Prize in Literature?",
+  "options": [
+   "Han Kang",
+   "Jon Fosse",
+   "Annie Ernaux",
+   "Anne Carson"
+  ],
+  "answer": "D",
+  "explanation": "The Canadian writer was honoured for bold, inventive work engaging the classical tradition."
+ },
+ {
+  "id": "SSCH-CA-005",
+  "subject": "ssc_gs",
+  "section": "Current Affairs 2026",
+  "source": "Current affairs (checked against news sources, Dec 2026). Verify with an official source before the exam.",
+  "question": "The 2026 Nobel Peace Prize was awarded to",
+  "options": [
+   "Abiy Ahmed",
+   "Narges Mohammadi",
+   "Navanethem (Navi) Pillay",
+   "Maria Ressa"
+  ],
+  "answer": "C",
+  "explanation": "The South African jurist and former UN High Commissioner for Human Rights."
+ },
+ {
+  "id": "SSCH-CA-006",
+  "subject": "ssc_gs",
+  "section": "Current Affairs 2026",
+  "source": "Current affairs (checked against news sources, Dec 2026). Verify with an official source before the exam.",
+  "question": "The 2026 Nobel Prize in Economic Sciences was awarded to Robert E. Hall and Michael Woodford for",
+  "options": [
+   "Research on inequality",
+   "Natural experiments",
+   "Theory of auctions",
+   "Microeconomic foundations of macroeconomic stabilisation"
+  ],
+  "answer": "D",
+  "explanation": "Their research explains how household and firm decisions shape the macroeconomy."
+ },
+ {
+  "id": "SSCH-CA-007",
+  "subject": "ssc_gs",
+  "section": "Current Affairs 2026",
+  "source": "Current affairs (checked against news sources, Dec 2026). Verify with an official source before the exam.",
+  "question": "India's Union Budget 2026-27 was presented on 1 February 2026 by",
+  "options": [
+   "Rajnath Singh",
+   "Piyush Goyal",
+   "Pankaj Chaudhary",
+   "Nirmala Sitharaman"
+  ],
+  "answer": "D",
+  "explanation": "It was her ninth consecutive Budget."
+ },
+ {
+  "id": "SSCH-CA-008",
+  "subject": "ssc_gs",
+  "section": "Current Affairs 2026",
+  "source": "Current affairs (checked against news sources, Dec 2026). Verify with an official source before the exam.",
+  "question": "The fiscal deficit target for 2026-27 in the Union Budget is",
+  "options": [
+   "4.3% of GDP",
+   "5.1% of GDP",
+   "3.0% of GDP",
+   "3.9% of GDP"
+  ],
+  "answer": "A",
+  "explanation": "The target is lower than the 2025-26 revised estimate."
+ },
+ {
+  "id": "SSCH-CA-009",
+  "subject": "ssc_gs",
+  "section": "Current Affairs 2026",
+  "source": "Current affairs (checked against news sources, Dec 2026). Verify with an official source before the exam.",
+  "question": "Who took charge as the 29th Chief of the Air Staff of the Indian Air Force from 1 November 2026?",
+  "options": [
+   "Air Chief Marshal Ashutosh Dixit",
+   "Air Chief Marshal A. P. Singh",
+   "Air Chief Marshal V. R. Chaudhari",
+   "Air Marshal Mehtab Singh Deswal"
+  ],
+  "answer": "A",
+  "explanation": "He succeeded A. P. Singh, who retired."
+ }
+]

@@ -45,6 +45,18 @@ def build_main_menu_kb(is_admin: bool = False) -> InlineKeyboardMarkup:
             callback_data=NdaCB(a="cet").pack(),
         )
     )
+    builder.row(
+        InlineKeyboardButton(
+            text="🇮🇳 UPSC (NCERT) Practice",
+            callback_data=NdaCB(a="upsc").pack(),
+        )
+    )
+    builder.row(
+        InlineKeyboardButton(
+            text="✍️ Writing Practice (Hindi/English)",
+            callback_data=NdaCB(a="wr").pack(),
+        )
+    )
     return builder.as_markup()
 
 

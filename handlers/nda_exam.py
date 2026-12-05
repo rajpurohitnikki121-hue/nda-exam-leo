@@ -26,8 +26,8 @@ logger = logging.getLogger(__name__)
 router = Router(name="nda_router")
 
 LETTERS = "ABCD"
-EXAM_PREFIX = {"ssc": "SSC ", "bank": "Banking ", "cet": "Rajasthan CET "}
-EXTRA_EXAMS = ("ssc", "bank", "cet")
+EXAM_PREFIX = {"ssc": "SSC ", "bank": "Banking ", "cet": "Rajasthan CET ", "upsc": "UPSC "}
+EXTRA_EXAMS = ("ssc", "bank", "cet", "upsc")
 COUNT_CHOICES = (10, 25, 50)
 
 # One active test per user. LAST keeps the finished test for "Review mistakes".
@@ -60,12 +60,14 @@ def _picon(paper: str) -> str:
         return "🏦"
     if exam == "cet":
         return "🏜️"
+    if exam == "upsc":
+        return "🇮🇳"
     return "🧠"
 
 
 def _home_cb(exam: str) -> NdaCB:
     """Callback that opens the home screen of an exam."""
-    return NdaCB(a={"nda": "home", "ssc": "ssc", "bank": "bnk", "cet": "cet"}[exam])
+    return NdaCB(a={"nda": "home", "ssc": "ssc", "bank": "bnk", "cet": "cet", "upsc": "upsc"}[exam])
 
 
 def _full_info(paper: str) -> str:
@@ -351,6 +353,54 @@ def _cet_home_kb() -> InlineKeyboardMarkup:
     return b.as_markup()
 
 
+UPSC_SCHEME_TEXT = (
+    "📊 <b>UPSC Civil Services Prelims</b>\n"
+    "━━━━━━━━━━━━━━━━━━\n"
+    "<b>GS Paper I:</b> 100 Q · 200 marks · 2 ghante (har sahi +2, galat −0.67)\n"
+    "<b>CSAT Paper II:</b> 80 Q · 200 marks · 2 ghante (har sahi +2.5, galat −0.83)\n"
+    "• Skip kiya hua question: <b>0 marks</b>\n\n"
+    "Bot me GS questions NCERT (6th–12th) ke concepts par based hain: History, Geography, Polity, "
+    "Economy, Environment, Science. CSAT me quant, reasoning aur data-based questions hain.\n\n"
+    "<i>Real CSAT sirf qualifying (33%) hota hai. Reading comprehension passages abhi bank me nahi hain. "
+    "Ye original practice questions hain, asli UPSC PYQ nahi.</i>"
+)
+
+
+def _upsc_home_text() -> str:
+    counts = bank.counts()
+    return (
+        "🇮🇳 <b>UPSC Prelims Practice (NCERT based)</b>\n"
+        "Bot khud questions bhejega, end me marks denge.\n\n"
+        "GS: 100 Q × 2 · CSAT: 80 Q × 2.5 · 2 ghante each · negative 1/3\n\n"
+        f"📚 Question bank: GS <b>{counts['upsc_gs']}</b> · CSAT <b>{counts['upsc_csat']}</b>\n"
+        "⚠️ <i>Ye original practice questions hain, asli UPSC PYQ nahi.</i>\n\n"
+        "👇 <i>Paper choose karo:</i>"
+    )
+
+
+def _upsc_home_kb() -> InlineKeyboardMarkup:
+    b = InlineKeyboardBuilder()
+    b.row(InlineKeyboardButton(text="🇮🇳 GS Paper I (100 Q · 2 hr)", callback_data=NdaCB(a="paper", v="upscgs").pack()))
+    b.row(InlineKeyboardButton(text="🧮 CSAT Paper II (80 Q · 2 hr)", callback_data=NdaCB(a="paper", v="upsccsat").pack()))
+    b.row(InlineKeyboardButton(text="📚 Topic-wise (NCERT chapters)", callback_data=NdaCB(a="secs", v="upsc").pack()))
+    b.row(InlineKeyboardButton(text="📊 Marking scheme", callback_data=NdaCB(a="info", v="upsc").pack()))
+    b.row(InlineKeyboardButton(text="🏠 Main Menu", callback_data=NavCB(to="menu").pack()))
+    return b.as_markup()
+
+
+@router.message(Command("upsc"))
+async def cmd_upsc(message: types.Message) -> None:
+    bank.ensure_loaded()
+    await message.answer(_upsc_home_text(), reply_markup=_upsc_home_kb())
+
+
+@router.callback_query(NdaCB.filter(F.a == "upsc"))
+async def cb_upsc_home(cb: types.CallbackQuery) -> None:
+    bank.ensure_loaded()
+    await _edit(cb, _upsc_home_text(), _upsc_home_kb())
+    await cb.answer()
+
+
 @router.message(Command("cet"))
 async def cmd_cet(message: types.Message) -> None:
     bank.ensure_loaded()
@@ -390,7 +440,7 @@ async def cb_info(cb: types.CallbackQuery, callback_data: NdaCB) -> None:
     exam = callback_data.v if callback_data.v in EXTRA_EXAMS else "nda"
     b = InlineKeyboardBuilder()
     b.row(InlineKeyboardButton(text="⬅️ Back", callback_data=_home_cb(exam).pack()))
-    text = {"ssc": SSC_SCHEME_TEXT, "bank": BANK_SCHEME_TEXT, "cet": CET_SCHEME_TEXT, "nda": SCHEME_TEXT}[exam]
+    text = {"ssc": SSC_SCHEME_TEXT, "bank": BANK_SCHEME_TEXT, "cet": CET_SCHEME_TEXT, "upsc": UPSC_SCHEME_TEXT, "nda": SCHEME_TEXT}[exam]
     await _edit(cb, text, b.as_markup())
     await cb.answer()
 
@@ -417,6 +467,8 @@ async def cb_sections(cb: types.CallbackQuery, callback_data: NdaCB) -> None:
         marking = "<i>Marking: har sahi +1, galat −0.25 (Banking pattern).</i>"
     elif exam == "cet":
         marking = "<i>Marking: har sahi +2, galat −0.67 (1/3 negative, CET pattern).</i>"
+    elif exam == "upsc":
+        marking = "<i>Marking: GS sahi +2 / galat −0.67, CSAT sahi +2.5 / galat −0.83 (1/3 negative).</i>"
     else:
         marking = (
             "<i>Marking: Maths topics +2.5/−0.83, baaki topics +4/−1.33 (GAT jaisi). "
@@ -445,6 +497,8 @@ async def cb_paper(cb: types.CallbackQuery, callback_data: NdaCB) -> None:
         note = f"<i>Full = Banking pattern ({_full_info(paper)}).</i>"
     elif engine.exam_of_paper(paper) == "cet":
         note = f"<i>Full = Rajasthan CET pattern ({_full_info(paper)}).</i>"
+    elif engine.exam_of_paper(paper) == "upsc":
+        note = f"<i>Full = UPSC Prelims pattern ({_full_info(paper)}).</i>"
     else:
         note = f"<i>Full paper = real NDA pattern ({_full_info(paper)}).</i>"
     text = (
@@ -476,6 +530,7 @@ async def cb_count(cb: types.CallbackQuery, callback_data: NdaCB) -> None:
             "ssc": "<i>ON: har galat answer pe −0.50 marks kat-te hain (SSC pattern).</i>",
             "bank": "<i>ON: har galat answer pe −0.25 marks kat-te hain (Banking pattern).</i>",
             "cet": "<i>ON: har galat answer pe −0.67 marks kat-te hain (1/3 negative, CET pattern).</i>",
+            "upsc": "<i>ON: galat answer pe 1/3 marks kat-te hain (GS −0.67, CSAT −0.83).</i>",
             "nda": "<i>ON: galat answer pe marks kat-te hain (Maths −0.83, GAT −1.33).</i>",
         }[engine.exam_of_paper(paper)]
     )
@@ -538,8 +593,16 @@ async def cb_go(cb: types.CallbackQuery, callback_data: NdaCB, bot: Bot) -> None
             "(is topic ke naye questions khatam ho gaye).</i>"
         )
     await cb.answer("Test shuru ho gaya!")
+    session.user_name = cb.from_user.full_name
     text, kb = _render_question(session)
-    await _edit(cb, f"{intro}\n\n{text}", kb)
+    if cb.message.chat.type != "private":
+        # Group chat: give every user their own question message, so tests never overwrite each other.
+        intro = f"👤 <b>{_e(cb.from_user.full_name)}</b>\n{intro}"
+        sent = await cb.message.answer(f"{intro}\n\n{text}", reply_markup=kb)
+        session.chat_id = sent.chat.id
+        session.message_id = sent.message_id
+    else:
+        await _edit(cb, f"{intro}\n\n{text}", kb)
 
 
 def _discard_active(uid: int) -> None:
@@ -608,7 +671,12 @@ def _render_question(session: engine.ExamSession) -> tuple:
 async def _get_active(cb: types.CallbackQuery, bot: Bot) -> Optional[engine.ExamSession]:
     session = ACTIVE.get(cb.from_user.id)
     if session is None or session.finished:
-        await cb.answer("Ye test khatam ho chuka hai. /nda se naya shuru karo.", show_alert=True)
+        await cb.answer("Ye test khatam ho chuka hai ya aapka nahi hai. /nda se apna test shuru karo.", show_alert=True)
+        return None
+    if cb.message is not None and (
+        cb.message.message_id != session.message_id or cb.message.chat.id != session.chat_id
+    ):
+        await cb.answer("Ye aapka test message nahi hai. Apna test shuru karo (/nda, /cet ...).", show_alert=True)
         return None
     if session.expired():
         await cb.answer("⏰ Time up! Test submit ho raha hai.", show_alert=True)
@@ -780,9 +848,10 @@ async def finish_session(bot: Bot, session: engine.ExamSession, auto: bool = Fal
         )
     except Exception:  # message may be gone/unchanged - not important
         pass
-    await bot.send_message(
-        session.chat_id, _format_result(session, res, auto), reply_markup=_result_kb(res)
-    )
+    result_text = _format_result(session, res, auto)
+    if session.chat_id < 0 and session.user_name:  # group chat
+        result_text = f"👤 <b>{_e(session.user_name)}</b>\n{result_text}"
+    await bot.send_message(session.chat_id, result_text, reply_markup=_result_kb(res))
 
 
 @router.callback_query(NdaCB.filter(F.a == "rev"))

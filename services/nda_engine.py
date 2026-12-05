@@ -126,9 +126,21 @@ PAPER_LABEL.update(
         "cetcomputer": "CET Computer",
     }
 )
-SINGLE_PAPER_SUBJECT = {**SSC_PAPER_SUBJECT, **BANK_PAPER_SUBJECT, **CET_PAPER_SUBJECT}
-EXAM_SUBJECTS = {"nda": ("maths", "gat"), "ssc": SSC_ORDER, "bank": BANK_SUBJECTS, "cet": CET_ORDER}
-SECTION_PREFIXES = {"nda": "s_", "ssc": "t_", "bank": "b_", "cet": "r_"}
+# ---- UPSC Civil Services Prelims: GS Paper I = 100 Q x 2 marks, CSAT Paper II = 80 Q x 2.5 marks,
+# 120 minutes each, one third negative marking. GS practice here is NCERT-based.
+UPSC_ORDER = ("upsc_gs", "upsc_csat")
+UPSC_PAPER_SUBJECT = {"upscgs": "upsc_gs", "upsccsat": "upsc_csat"}
+for _s, _n, _m in (("upsc_gs", 100, 2.0), ("upsc_csat", 80, 2.5)):
+    MARKS[_s] = _m
+    PENALTY[_s] = round(_m / 3, 2)
+    FULL_COUNT[_s] = _n
+    FULL_MINUTES[_s] = 120
+SUBJECT_LABEL.update({"upsc_gs": "GS (NCERT based)", "upsc_csat": "CSAT"})
+SUBJECT_ICON.update({"upsc_gs": "🇮🇳", "upsc_csat": "🧮"})
+PAPER_LABEL.update({"upscgs": "UPSC GS Paper I (NCERT based)", "upsccsat": "UPSC CSAT Paper II"})
+SINGLE_PAPER_SUBJECT = {**SSC_PAPER_SUBJECT, **BANK_PAPER_SUBJECT, **CET_PAPER_SUBJECT, **UPSC_PAPER_SUBJECT}
+EXAM_SUBJECTS = {"nda": ("maths", "gat"), "ssc": SSC_ORDER, "bank": BANK_SUBJECTS, "cet": CET_ORDER, "upsc": UPSC_ORDER}
+SECTION_PREFIXES = {"nda": "s_", "ssc": "t_", "bank": "b_", "cet": "r_", "upsc": "u_"}
 
 GAT_ENGLISH_FULL = 50  # English part of the GAT paper
 GAT_GK_FULL = 100  # General Knowledge part of the GAT paper
@@ -151,6 +163,8 @@ def exam_of_paper(paper: str) -> str:
         return "bank"
     if paper == "cet" or paper in CET_PAPER_SUBJECT or paper.startswith(SECTION_PREFIXES["cet"]):
         return "cet"
+    if paper in UPSC_PAPER_SUBJECT or paper.startswith(SECTION_PREFIXES["upsc"]):
+        return "upsc"
     return "nda"
 
 
@@ -207,7 +221,7 @@ def paper_label(bank: NdaBank, paper: str) -> str:
     if is_section_paper(paper):
         pool = section_pool(bank, paper)
         if pool:
-            tag = {"ssc": "SSC", "bank": "Banking", "cet": "CET"}.get(exam_of_paper(paper), "section")
+            tag = {"ssc": "SSC", "bank": "Banking", "cet": "CET", "upsc": "UPSC"}.get(exam_of_paper(paper), "section")
             return f"{pool[0].section} ({tag})"
     return paper
 
@@ -402,6 +416,7 @@ class ExamSession:
     pos: int = 0
     chat_id: int = 0
     message_id: int = 0
+    user_name: str = ""  # shown in group chats so results are clearly whose they are
     started_at: float = field(default_factory=time.monotonic)
     ended_at: Optional[float] = None
     finished: bool = False

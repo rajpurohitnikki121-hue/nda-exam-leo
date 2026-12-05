@@ -1,0 +1,426 @@
+[
+ {
+  "id": "WR-EN-ESSAY-1",
+  "lang": "en",
+  "type": "essay",
+  "title": "Importance of Digital Literacy",
+  "prompt": "Write an essay on 'Importance of Digital Literacy' in 90-150 words.",
+  "min_words": 90,
+  "max_words": 150,
+  "keywords": [
+   "digital",
+   "internet",
+   "technology",
+   "skills",
+   "online",
+   "education",
+   "safe"
+  ],
+  "points": [
+   "Introduction: define digital literacy",
+   "Uses: education, jobs, banking, government services",
+   "Risks: fake news, fraud, privacy",
+   "Conclusion: need for training in schools and villages"
+  ],
+  "model": "Digital literacy means the ability to use computers, smartphones and the internet safely and effectively. In today's world it is as important as reading and writing.\n\nIt helps students learn online, find jobs and use services such as banking, ticket booking and government portals from home. Farmers can check market prices and weather reports, and small traders can sell products online.\n\nHowever, a digitally unaware person can easily become a victim of fake news, online fraud and loss of privacy. Therefore people must learn to verify information, protect passwords and avoid sharing OTPs.\n\nThe government and schools should run training programmes, especially in villages. In conclusion, digital literacy is a key skill for a developed and empowered India."
+ },
+ {
+  "id": "WR-EN-ESSAY-2",
+  "lang": "en",
+  "type": "essay",
+  "title": "Role of Education in Nation Building",
+  "prompt": "Write an essay on 'Role of Education in Nation Building' in 90-150 words.",
+  "min_words": 90,
+  "max_words": 150,
+  "keywords": [
+   "education",
+   "nation",
+   "development",
+   "students",
+   "society",
+   "skills",
+   "economy"
+  ],
+  "points": [
+   "Introduction",
+   "Education and economy",
+   "Social change, equality",
+   "Challenges: quality, access",
+   "Conclusion"
+  ],
+  "model": "Education is the foundation of a strong nation. It develops the mind, builds character and prepares citizens to contribute to society.\n\nAn educated population raises the economy because skilled workers, scientists and entrepreneurs create jobs and innovation. Education also removes superstition, promotes equality and makes people aware of their rights and duties.\n\nDespite progress, India still faces problems such as dropouts, poor quality in some schools and the gap between rural and urban areas. Teachers need training, and technology should reach every classroom.\n\nIn conclusion, if every child receives quality education, the nation will grow faster and more fairly."
+ },
+ {
+  "id": "WR-EN-ESSAY-3",
+  "lang": "en",
+  "type": "essay",
+  "title": "Water Conservation",
+  "prompt": "Write an essay on 'Water Conservation' in 90-150 words. Relate it to Rajasthan if you can.",
+  "min_words": 90,
+  "max_words": 150,
+  "keywords": [
+   "water",
+   "conservation",
+   "rain",
+   "groundwater",
+   "Rajasthan",
+   "harvesting",
+   "save"
+  ],
+  "points": [
+   "Why water is precious",
+   "Problem: depletion in dry regions",
+   "Solutions: rainwater harvesting, drip irrigation, traditional structures (johad, baori)",
+   "Conclusion"
+  ],
+  "model": "Water is the source of life, yet fresh water is limited. In dry states like Rajasthan, every drop matters.\n\nGroundwater levels are falling because of over-use in farming and cities. Wasteful habits and pollution make the problem worse.\n\nWe can solve it by rainwater harvesting, repairing traditional structures such as johads, baoris and tankas, and using drip and sprinkler irrigation. At home we should fix leaking taps, reuse water and avoid waste.\n\nIn conclusion, water conservation is the duty of every citizen. If we save water today, our future generations will not be thirsty."
+ },
+ {
+  "id": "WR-EN-LETTER-1",
+  "lang": "en",
+  "type": "letter",
+  "title": "Letter to the Editor (Garbage)",
+  "prompt": "Write a letter to the Editor of a newspaper about the problem of garbage in your locality. (about 100-150 words)",
+  "min_words": 100,
+  "max_words": 150,
+  "keywords": [
+   "garbage",
+   "editor",
+   "locality",
+   "municipal",
+   "health",
+   "request",
+   "Sir"
+  ],
+  "points": [
+   "Sender address and date",
+   "To: The Editor, name of newspaper",
+   "Salutation: Sir",
+   "Subject line",
+   "Problem, effects, suggestions",
+   "Closing: Yours faithfully, name"
+  ],
+  "model": "12, Station Road,\nJaipur\n10 December 2026\n\nThe Editor,\nThe Daily News,\nJaipur\n\nSubject: Garbage problem in our locality\n\nSir,\nThrough your newspaper, I wish to draw the attention of the municipal authorities to the heap of garbage in our colony. The waste is not collected for many days, which attracts flies and stray animals and causes a foul smell.\n\nThere is a serious risk of diseases such as dengue and diarrhoea, especially for children. I request the municipality to arrange daily collection, place more dustbins and punish those who throw waste on the road.\n\nResidents should also separate wet and dry waste. I hope you will publish this letter.\n\nYours faithfully,\nRahul Sharma"
+ },
+ {
+  "id": "WR-EN-LETTER-2",
+  "lang": "en",
+  "type": "letter",
+  "title": "Application for Leave",
+  "prompt": "Write an application to your Principal asking for three days' leave because of illness. (about 60-100 words)",
+  "min_words": 60,
+  "max_words": 100,
+  "keywords": [
+   "leave",
+   "Principal",
+   "Sir",
+   "days",
+   "illness",
+   "kindly",
+   "obedient"
+  ],
+  "points": [
+   "To: The Principal, school/college",
+   "Subject",
+   "Salutation: Respected Sir/Madam",
+   "Reason and dates",
+   "Thanks; Yours obediently, name, class"
+  ],
+  "model": "To,\nThe Principal,\nGovernment Senior Secondary School,\nJaipur\n\nSubject: Application for three days' leave\n\nRespected Sir,\nI beg to state that I am suffering from fever and the doctor has advised me complete rest for three days. Therefore I cannot attend school from 10 December to 12 December 2026.\n\nI kindly request you to grant me leave for these days. I shall be grateful to you.\n\nYours obediently,\nRahul Sharma\nClass XII"
+ },
+ {
+  "id": "WR-EN-LETTER-3",
+  "lang": "en",
+  "type": "letter",
+  "title": "Letter to a Friend (Exam Preparation)",
+  "prompt": "Write a letter to your friend telling him how you are preparing for the Rajasthan CET exam. (about 90-130 words)",
+  "min_words": 90,
+  "max_words": 130,
+  "keywords": [
+   "exam",
+   "CET",
+   "preparation",
+   "friend",
+   "study",
+   "dear",
+   "revision"
+  ],
+  "points": [
+   "Address and date",
+   "Dear ... (informal salutation)",
+   "Body: timetable, subjects, mock tests",
+   "Closing: Yours lovingly/sincerely"
+  ],
+  "model": "45, Gandhi Nagar,\nKota\n8 December 2026\n\nDear Amit,\nI hope you are doing well. I am writing to tell you how my CET preparation is going.\n\nI study for about eight hours a day. In the morning I revise Rajasthan GK, in the afternoon I practise maths and reasoning, and in the evening I read Hindi and English. I give one mock test every two days and note my mistakes in a notebook.\n\nThis habit has improved my score a lot. You should also join a regular mock test series. Please give my regards to your parents.\n\nYours sincerely,\nRohit"
+ },
+ {
+  "id": "WR-EN-PARAGRAPH-1",
+  "lang": "en",
+  "type": "paragraph",
+  "title": "Paragraph: A Rainy Day",
+  "prompt": "Write a paragraph on 'A Rainy Day' in 70-100 words.",
+  "min_words": 70,
+  "max_words": 100,
+  "keywords": [
+   "rain",
+   "clouds",
+   "day",
+   "water",
+   "children",
+   "umbrella"
+  ],
+  "points": [
+   "Describe the sky and weather",
+   "What people do",
+   "How you feel"
+  ],
+  "model": "A rainy day brings joy after a long hot summer. Dark clouds cover the sky and a cool breeze begins to blow. Soon heavy drops fall, and the dry earth gives out a sweet smell. Children run outside with paper boats and dance in the water, while elders enjoy tea and pakoras at home. Farmers are happy because the crops get water. However, roads become muddy and traffic moves slowly. In spite of such small troubles, a rainy day refreshes the mind and fills the heart with happiness."
+ },
+ {
+  "id": "WR-EN-PRECIS-1",
+  "lang": "en",
+  "type": "precis",
+  "title": "Precis Writing",
+  "prompt": "Write a precis (about one-third of the length, 30-45 words) of this passage:\n\n'Punctuality is the habit of doing every work at the proper time. A punctual person never wastes time and wins the respect of others. Great men like Mahatma Gandhi were very particular about time. Those who are not punctual often lose chances in life and suffer regret later. Therefore every student should form the habit of punctuality from childhood.'",
+  "min_words": 30,
+  "max_words": 45,
+  "keywords": [
+   "punctuality",
+   "time",
+   "respect",
+   "success",
+   "habit"
+  ],
+  "points": [
+   "Keep the main idea only",
+   "Use your own words",
+   "Do not add opinions",
+   "Write in one paragraph"
+  ],
+  "model": "Punctuality means doing every task on time. It saves time, brings respect and success, while lack of it causes lost opportunities and regret. Hence students should develop this habit from childhood."
+ },
+ {
+  "id": "WR-HI-ESSAY-1",
+  "lang": "hi",
+  "type": "essay",
+  "title": "निबंध: बेरोज़गारी की समस्या",
+  "prompt": "'बेरोज़गारी की समस्या' विषय पर 90-150 शब्दों में निबंध लिखिए।",
+  "min_words": 90,
+  "max_words": 150,
+  "keywords": [
+   "बेरोज़गारी",
+   "रोज़गार",
+   "युवा",
+   "शिक्षा",
+   "समस्या",
+   "कौशल",
+   "सरकार"
+  ],
+  "points": [
+   "भूमिका",
+   "कारण: जनसंख्या, शिक्षा, कौशल की कमी",
+   "दुष्प्रभाव",
+   "समाधान: कौशल विकास, स्वरोज़गार",
+   "उपसंहार"
+  ],
+  "model": "भूमिका: बेरोज़गारी आज हमारे देश की गंभीर समस्याओं में से एक है। जब योग्य व्यक्ति को काम नहीं मिलता, तो उसका जीवन कठिन हो जाता है।\n\nकारण: जनसंख्या में तेज़ वृद्धि, रोज़गारपरक शिक्षा की कमी, कौशल का अभाव और उद्योगों का सीमित विकास इसके मुख्य कारण हैं। कई युवा केवल सरकारी नौकरी की प्रतीक्षा करते रहते हैं।\n\nदुष्प्रभाव: बेरोज़गारी से निर्धनता, निराशा और अपराध बढ़ते हैं तथा देश की प्रगति रुकती है।\n\nसमाधान: शिक्षा को कौशल से जोड़ना, लघु एवं कुटीर उद्योगों को प्रोत्साहन देना और स्वरोज़गार के लिए आसान ऋण उपलब्ध कराना आवश्यक है।\n\nउपसंहार: यदि सरकार और युवा मिलकर प्रयास करें, तो इस समस्या पर काबू पाया जा सकता है।"
+ },
+ {
+  "id": "WR-HI-ESSAY-2",
+  "lang": "hi",
+  "type": "essay",
+  "title": "निबंध: जल संरक्षण",
+  "prompt": "'जल संरक्षण' विषय पर 90-150 शब्दों में निबंध लिखिए।",
+  "min_words": 90,
+  "max_words": 150,
+  "keywords": [
+   "जल",
+   "पानी",
+   "संरक्षण",
+   "वर्षा",
+   "राजस्थान",
+   "बचाना",
+   "भूजल"
+  ],
+  "points": [
+   "भूमिका",
+   "जल का महत्त्व",
+   "जल संकट के कारण",
+   "उपाय: वर्षा जल संचयन, पारंपरिक साधन",
+   "उपसंहार"
+  ],
+  "model": "भूमिका: जल को जीवन कहा गया है। इसके बिना मनुष्य, पशु और पेड़-पौधे जीवित नहीं रह सकते।\n\nआज भूजल का स्तर निरंतर गिर रहा है। अधिक दोहन, प्रदूषण और पानी की बर्बादी इसके मुख्य कारण हैं। राजस्थान जैसे शुष्क प्रदेश में यह समस्या और भी गंभीर है।\n\nउपाय: हमें वर्षा जल का संचयन करना चाहिए, जोहड़, बावड़ी और टाँकों जैसे पारंपरिक साधनों को बचाना चाहिए तथा सिंचाई में टपक पद्धति अपनानी चाहिए। घर में नल को खुला नहीं छोड़ना चाहिए।\n\nउपसंहार: जल बचाना हम सबका कर्तव्य है। यदि आज हम पानी बचाएँगे, तभी हमारा भविष्य सुरक्षित रहेगा।"
+ },
+ {
+  "id": "WR-HI-ESSAY-3",
+  "lang": "hi",
+  "type": "essay",
+  "title": "निबंध: डिजिटल इंडिया",
+  "prompt": "'डिजिटल इंडिया' विषय पर 90-150 शब्दों में निबंध लिखिए।",
+  "min_words": 90,
+  "max_words": 150,
+  "keywords": [
+   "डिजिटल",
+   "इंटरनेट",
+   "तकनीक",
+   "भारत",
+   "सेवाएँ",
+   "ऑनलाइन",
+   "भुगतान"
+  ],
+  "points": [
+   "भूमिका",
+   "उद्देश्य",
+   "लाभ: यूपीआई, ऑनलाइन सेवाएँ",
+   "चुनौतियाँ",
+   "उपसंहार"
+  ],
+  "model": "भूमिका: डिजिटल इंडिया सरकार का वह अभियान है, जिसका उद्देश्य देश को तकनीक से जोड़कर सशक्त बनाना है।\n\nइसके अंतर्गत सरकारी सेवाओं को ऑनलाइन उपलब्ध कराया गया है। यूपीआई से भुगतान, ई-मित्र जैसी सेवाएँ और ऑनलाइन शिक्षा ने लोगों का जीवन सरल बनाया है। इससे समय और धन की बचत होती है तथा भ्रष्टाचार में कमी आती है।\n\nचुनौतियाँ: गाँवों में इंटरनेट की कमी, डिजिटल साक्षरता का अभाव और साइबर ठगी जैसी समस्याएँ अब भी मौजूद हैं।\n\nउपसंहार: यदि इन चुनौतियों को दूर कर लिया जाए, तो डिजिटल इंडिया विकसित भारत के सपने को साकार करेगा।"
+ },
+ {
+  "id": "WR-HI-LETTER-1",
+  "lang": "hi",
+  "type": "letter",
+  "title": "पत्र: प्रधानाचार्य को अवकाश प्रार्थना-पत्र",
+  "prompt": "अपने प्रधानाचार्य को तीन दिन के अवकाश के लिए प्रार्थना-पत्र लिखिए। (75-100 शब्द)",
+  "min_words": 75,
+  "max_words": 100,
+  "keywords": [
+   "महोदय",
+   "प्रधानाचार्य",
+   "अवकाश",
+   "प्रार्थना",
+   "आपका",
+   "आज्ञाकारी",
+   "दिनांक"
+  ],
+  "points": [
+   "सेवा में, प्रधानाचार्य, विद्यालय का नाम",
+   "विषय",
+   "महोदय/महोदया",
+   "कारण और तिथियाँ",
+   "आपका आज्ञाकारी शिष्य, नाम, कक्षा, दिनांक"
+  ],
+  "model": "सेवा में,\nप्रधानाचार्य महोदय,\nराजकीय उच्च माध्यमिक विद्यालय,\nजयपुर।\n\nविषय: तीन दिन के अवकाश हेतु प्रार्थना-पत्र।\n\nमहोदय,\nसविनय निवेदन है कि मैं पिछले दो दिन से बुखार से पीड़ित हूँ। चिकित्सक ने मुझे तीन दिन आराम करने की सलाह दी है। इसलिए मैं 10 दिसंबर से 12 दिसंबर 2026 तक विद्यालय आने में असमर्थ हूँ।\n\nअतः आपसे प्रार्थना है कि मुझे उपर्युक्त तीन दिन का अवकाश प्रदान करने की कृपा करें।\n\nआपका आज्ञाकारी शिष्य,\nरोहित शर्मा\nकक्षा 12\nदिनांक: 9 दिसंबर 2026"
+ },
+ {
+  "id": "WR-HI-LETTER-2",
+  "lang": "hi",
+  "type": "letter",
+  "title": "पत्र: संपादक को (सफ़ाई की समस्या)",
+  "prompt": "अपने मोहल्ले में गंदगी की समस्या पर किसी समाचार-पत्र के संपादक को पत्र लिखिए। (90-130 शब्द)",
+  "min_words": 90,
+  "max_words": 130,
+  "keywords": [
+   "संपादक",
+   "महोदय",
+   "गंदगी",
+   "नगर",
+   "सफ़ाई",
+   "निवेदन",
+   "भवदीय"
+  ],
+  "points": [
+   "प्रेषक का पता और दिनांक",
+   "सेवा में, संपादक",
+   "विषय",
+   "महोदय",
+   "समस्या, कारण, सुझाव",
+   "भवदीय, नाम"
+  ],
+  "model": "सेवा में,\nसंपादक महोदय,\nदैनिक समाचार,\nजयपुर।\n\nविषय: मोहल्ले में गंदगी की समस्या के संबंध में।\n\nमहोदय,\nआपके लोकप्रिय समाचार-पत्र के माध्यम से मैं नगर निगम का ध्यान अपने मोहल्ले की गंदगी की ओर दिलाना चाहता हूँ। कई दिनों से यहाँ कूड़ा नहीं उठाया गया है। इससे दुर्गंध फैल रही है और मच्छर पनप रहे हैं, जिससे बच्चों में बीमारियों का खतरा बढ़ गया है।\n\nमेरा निवेदन है कि प्रतिदिन सफ़ाई की व्यवस्था की जाए और जगह-जगह कूड़ेदान रखे जाएँ। आशा है आप इस पत्र को प्रकाशित करेंगे।\n\nभवदीय,\nसुरेश कुमार\n12, स्टेशन रोड, जयपुर\nदिनांक: 10 दिसंबर 2026"
+ },
+ {
+  "id": "WR-HI-LETTER-3",
+  "lang": "hi",
+  "type": "letter",
+  "title": "पत्र: मित्र को (परीक्षा की तैयारी)",
+  "prompt": "अपने मित्र को राजस्थान सीईटी की तैयारी के बारे में पत्र लिखिए। (90-130 शब्द)",
+  "min_words": 90,
+  "max_words": 130,
+  "keywords": [
+   "प्रिय",
+   "मित्र",
+   "परीक्षा",
+   "तैयारी",
+   "अध्ययन",
+   "तुम्हारा",
+   "स्नेह"
+  ],
+  "points": [
+   "पता और दिनांक",
+   "प्रिय मित्र",
+   "कुशलक्षेम",
+   "तैयारी का विवरण",
+   "तुम्हारा मित्र, नाम"
+  ],
+  "model": "45, गांधी नगर,\nकोटा।\n8 दिसंबर 2026\n\nप्रिय अमित,\nसप्रेम नमस्ते।\nआशा है तुम सकुशल होगे। मैं तुम्हें अपनी सीईटी की तैयारी के बारे में बताना चाहता हूँ।\n\nमैं प्रतिदिन आठ घंटे पढ़ाई करता हूँ। सुबह राजस्थान सामान्य ज्ञान, दोपहर में गणित और रीज़निंग तथा शाम को हिंदी और अंग्रेज़ी पढ़ता हूँ। हर दूसरे दिन एक मॉक टेस्ट देता हूँ और अपनी गलतियाँ कॉपी में लिख लेता हूँ। इससे मेरे अंकों में काफ़ी सुधार हुआ है।\n\nतुम भी नियमित मॉक टेस्ट दिया करो। अपने माता-पिता को मेरा प्रणाम कहना।\n\nतुम्हारा मित्र,\nरोहित"
+ },
+ {
+  "id": "WR-HI-PARAGRAPH-1",
+  "lang": "hi",
+  "type": "paragraph",
+  "title": "अनुच्छेद: समय का महत्त्व",
+  "prompt": "'समय का महत्त्व' पर 70-100 शब्दों में अनुच्छेद लिखिए।",
+  "min_words": 70,
+  "max_words": 100,
+  "keywords": [
+   "समय",
+   "महत्त्व",
+   "सफलता",
+   "परिश्रम",
+   "बीता",
+   "लौटकर"
+  ],
+  "points": [
+   "समय की विशेषता",
+   "समय के सदुपयोग के लाभ",
+   "बर्बादी के नुकसान"
+  ],
+  "model": "समय सबसे मूल्यवान धन है। बीता हुआ समय कभी लौटकर नहीं आता। जो व्यक्ति समय का सदुपयोग करता है, वह जीवन में सफलता प्राप्त करता है। विद्यार्थी यदि समय पर पढ़ाई करें, तो परीक्षा में अच्छे अंक पाते हैं। इसके विपरीत आलसी लोग समय गँवाकर बाद में पछताते हैं। इसलिए हमें हर काम निश्चित समय पर करना चाहिए। कहा भी गया है कि \"का बरखा जब कृषि सुखाने\"। समय की कद्र करने वाला ही आगे बढ़ता है।"
+ },
+ {
+  "id": "WR-HI-PARAGRAPH-2",
+  "lang": "hi",
+  "type": "paragraph",
+  "title": "अनुच्छेद: मेरा प्रिय त्योहार",
+  "prompt": "'मेरा प्रिय त्योहार' पर 70-100 शब्दों में अनुच्छेद लिखिए।",
+  "min_words": 70,
+  "max_words": 100,
+  "keywords": [
+   "त्योहार",
+   "दीपावली",
+   "घर",
+   "खुशी",
+   "मिठाई",
+   "परिवार"
+  ],
+  "points": [
+   "त्योहार का नाम",
+   "कैसे मनाते हैं",
+   "संदेश"
+  ],
+  "model": "मेरा प्रिय त्योहार दीपावली है। यह कार्तिक मास की अमावस्या को मनाया जाता है। इस दिन लोग अपने घरों की सफ़ाई करते हैं, दीप जलाते हैं और रंगोली बनाते हैं। शाम को लक्ष्मी-पूजन होता है और सब एक-दूसरे को मिठाई बाँटकर शुभकामनाएँ देते हैं। बच्चे फुलझड़ियाँ जलाकर खुश होते हैं। यह त्योहार हमें सिखाता है कि अंधकार पर प्रकाश की और बुराई पर अच्छाई की जीत होती है। इसी कारण मुझे यह पर्व सबसे अधिक प्रिय है।"
+ },
+ {
+  "id": "WR-HI-PRECIS-1",
+  "lang": "hi",
+  "type": "precis",
+  "title": "संक्षेपण",
+  "prompt": "निम्नलिखित गद्यांश का एक-तिहाई शब्दों में संक्षेपण (30-45 शब्द) कीजिए:\n\n'परिश्रम सफलता की कुंजी है। जो व्यक्ति कठिन परिश्रम करता है, उसे जीवन में कभी निराश नहीं होना पड़ता। आलसी व्यक्ति केवल भाग्य के भरोसे बैठा रहता है और अवसर खो देता है। महान पुरुषों की सफलता के पीछे उनका निरंतर परिश्रम ही रहा है। इसलिए हमें परिश्रम से कभी मुँह नहीं मोड़ना चाहिए।'",
+  "min_words": 30,
+  "max_words": 45,
+  "keywords": [
+   "परिश्रम",
+   "सफलता",
+   "आलसी",
+   "अवसर"
+  ],
+  "points": [
+   "मुख्य भाव ही लिखें",
+   "अपने शब्दों में लिखें",
+   "एक अनुच्छेद"
+  ],
+  "model": "परिश्रम सफलता का मूल मंत्र है। परिश्रमी व्यक्ति कभी निराश नहीं होता, जबकि आलसी भाग्य के सहारे अवसर खो देता है। महान लोगों की सफलता परिश्रम से ही मिली, इसलिए हमें सदा परिश्रम करना चाहिए।"
+ }
+]

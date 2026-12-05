@@ -33,6 +33,8 @@ async def set_bot_commands(bot: Bot) -> None:
         BotCommand(command="ssc", description="📝 SSC Exam Practice (Reasoning/GA/Quant/English)"),
         BotCommand(command="bank", description="🏦 Banking Exam Practice (IBPS/SBI style)"),
         BotCommand(command="cet", description="🏜️ Rajasthan CET Practice"),
+        BotCommand(command="upsc", description="🇮🇳 UPSC (NCERT) Practice"),
+        BotCommand(command="writing", description="✍️ Writing Practice (Hindi/English)"),
         BotCommand(command="stats", description="📊 My Performance & Accuracy"),
         BotCommand(command="leaderboard", description="🏆 Channel Leaderboard"),
         BotCommand(command="help", description="📖 User Manual & Command List"),
@@ -54,6 +56,9 @@ async def on_startup(bot: Bot) -> None:
 
     # Load NDA question bank (data/nda/*.json)
     nda_bank.load()
+    from services.writing import prompts as writing_prompts
+
+    writing_prompts.load()
 
     # Set bot commands in Telegram UI
     await set_bot_commands(bot)

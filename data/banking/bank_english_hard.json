@@ -1,0 +1,542 @@
+[
+ {
+  "id": "BANKH-ENG-001",
+  "subject": "bank_english",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) Each of the players / (B) were given a medal / (C) by the chief guest. / (D) No error",
+  "options": [
+   "(B) were given a medal",
+   "(D) No error",
+   "(A) Each of the players",
+   "(C) by the chief guest"
+  ],
+  "answer": "A",
+  "explanation": "'Each' takes a singular verb: 'was given'."
+ },
+ {
+  "id": "BANKH-ENG-002",
+  "subject": "bank_english",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) He is one of those / (B) who always speaks / (C) the truth without fear. / (D) No error",
+  "options": [
+   "(B) who always speaks",
+   "(C) the truth without fear",
+   "(A) He is one of those",
+   "(D) No error"
+  ],
+  "answer": "A",
+  "explanation": "'Who' refers to 'those' (plural): 'who always speak'."
+ },
+ {
+  "id": "BANKH-ENG-003",
+  "subject": "bank_english",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) Hardly had she / (B) entered the room / (C) than the lights went out. / (D) No error",
+  "options": [
+   "(D) No error",
+   "(B) entered the room",
+   "(C) than the lights went out",
+   "(A) Hardly had she"
+  ],
+  "answer": "C",
+  "explanation": "'Hardly ... when', not 'than'."
+ },
+ {
+  "id": "BANKH-ENG-004",
+  "subject": "bank_english",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) The furniture in the room / (B) were very old / (C) and needed repair. / (D) No error",
+  "options": [
+   "(A) The furniture in the room",
+   "(B) were very old",
+   "(D) No error",
+   "(C) and needed repair"
+  ],
+  "answer": "B",
+  "explanation": "'Furniture' is uncountable and singular: 'was'."
+ },
+ {
+  "id": "BANKH-ENG-005",
+  "subject": "bank_english",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) She is senior than me / (B) by two years / (C) in the same office. / (D) No error",
+  "options": [
+   "(C) in the same office",
+   "(D) No error",
+   "(B) by two years",
+   "(A) She is senior than me"
+  ],
+  "answer": "D",
+  "explanation": "'Senior to', not 'senior than'."
+ },
+ {
+  "id": "BANKH-ENG-006",
+  "subject": "bank_english",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) I have been working here / (B) since five years / (C) without a break. / (D) No error",
+  "options": [
+   "(C) without a break",
+   "(A) I have been working here",
+   "(D) No error",
+   "(B) since five years"
+  ],
+  "answer": "D",
+  "explanation": "Use 'for' with a period of time."
+ },
+ {
+  "id": "BANKH-ENG-007",
+  "subject": "bank_english",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) Neither the teacher / (B) nor the students / (C) was aware of the change. / (D) No error",
+  "options": [
+   "(B) nor the students",
+   "(D) No error",
+   "(A) Neither the teacher",
+   "(C) was aware of the change"
+  ],
+  "answer": "D",
+  "explanation": "The verb agrees with the nearest subject 'students': 'were'."
+ },
+ {
+  "id": "BANKH-ENG-008",
+  "subject": "bank_english",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) The sun rises in the east / (B) and sets in the west / (C) every day. / (D) No error",
+  "options": [
+   "(A) The sun rises in the east",
+   "(B) and sets in the west",
+   "(D) No error",
+   "(C) every day"
+  ],
+  "answer": "C",
+  "explanation": "The sentence is correct."
+ },
+ {
+  "id": "BANKH-ENG-009",
+  "subject": "bank_english",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Despite from the heavy rain, the match continued.",
+   "Despite the heavy rain, the match was continuing on.",
+   "Despite the heavy rain, the match continued.",
+   "Despite of the heavy rain, the match continued."
+  ],
+  "answer": "C",
+  "explanation": "'Despite' is not followed by 'of'."
+ },
+ {
+  "id": "BANKH-ENG-010",
+  "subject": "bank_english",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The number of students were increasing.",
+   "The number of students is increasing.",
+   "The number of student is increasing.",
+   "The number of students are increasing."
+  ],
+  "answer": "B",
+  "explanation": "'The number of' takes a singular verb."
+ },
+ {
+  "id": "BANKH-ENG-011",
+  "subject": "bank_english",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "If it rained tomorrow, we will cancel the picnic.",
+   "If it rains tomorrow, we would cancel the picnic.",
+   "If it rains tomorrow, we will cancel the picnic.",
+   "If it will rain tomorrow, we will cancel the picnic."
+  ],
+  "answer": "C",
+  "explanation": "First conditional: if + present, will + verb."
+ },
+ {
+  "id": "BANKH-ENG-012",
+  "subject": "bank_english",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "By the time we reached the hall, the film starts.",
+   "By the time we reach the hall, the film had started.",
+   "By the time we reached the hall, the film had started.",
+   "By the time we reached the hall, the film has started."
+  ],
+  "answer": "C",
+  "explanation": "Past perfect shows the earlier action."
+ },
+ {
+  "id": "BANKH-ENG-013",
+  "subject": "bank_english",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the correct passive form: 'Who wrote this letter?'",
+  "options": [
+   "By whom was this letter written?",
+   "By whom is this letter wrote?",
+   "Who was this letter written?",
+   "By whom this letter was written?"
+  ],
+  "answer": "A",
+  "explanation": "Interrogative passive: 'By whom was ... written?'."
+ },
+ {
+  "id": "BANKH-ENG-014",
+  "subject": "bank_english",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the correct indirect speech: He said to me, 'Where are you going?'",
+  "options": [
+   "He asked me where I was going.",
+   "He told me where was I going.",
+   "He asked me where you were going.",
+   "He asked me where am I going."
+  ],
+  "answer": "A",
+  "explanation": "Reported questions use statement word order and backshift."
+ },
+ {
+  "id": "BANKH-ENG-015",
+  "subject": "bank_english",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the correct passive form: 'Open the door.'",
+  "options": [
+   "Let the door opened.",
+   "Let the door be opened.",
+   "The door be opened by you.",
+   "The door was opened."
+  ],
+  "answer": "B",
+  "explanation": "Imperative passive uses 'Let ... be + V3'."
+ },
+ {
+  "id": "BANKH-ENG-016",
+  "subject": "bank_english",
+  "section": "Grammar",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "He is allergic ___ dust.",
+  "options": [
+   "with",
+   "to",
+   "of",
+   "from"
+  ],
+  "answer": "B",
+  "explanation": "'Allergic to'."
+ },
+ {
+  "id": "BANKH-ENG-017",
+  "subject": "bank_english",
+  "section": "Grammar",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "She is married ___ a doctor.",
+  "options": [
+   "to",
+   "with",
+   "by",
+   "for"
+  ],
+  "answer": "A",
+  "explanation": "'Married to'."
+ },
+ {
+  "id": "BANKH-ENG-018",
+  "subject": "bank_english",
+  "section": "Grammar",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Beware ___ pickpockets in crowded places.",
+  "options": [
+   "from",
+   "of",
+   "at",
+   "with"
+  ],
+  "answer": "B",
+  "explanation": "'Beware of'."
+ },
+ {
+  "id": "BANKH-ENG-019",
+  "subject": "bank_english",
+  "section": "Grammar",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the correctly spelt word.",
+  "options": [
+   "Embarasment",
+   "Embarrasment",
+   "Embarrassment",
+   "Embarassment"
+  ],
+  "answer": "C",
+  "explanation": "Double r and double s."
+ },
+ {
+  "id": "BANKH-ENG-020",
+  "subject": "bank_english",
+  "section": "Grammar",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the correctly spelt word.",
+  "options": [
+   "Occurrence",
+   "Ocurrence",
+   "Occurence",
+   "Occurrance"
+  ],
+  "answer": "A",
+  "explanation": "Double c and double r."
+ },
+ {
+  "id": "BANKH-ENG-021",
+  "subject": "bank_english",
+  "section": "Grammar",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the correctly spelt word.",
+  "options": [
+   "Concientious",
+   "Conscientous",
+   "Conscientious",
+   "Consciencious"
+  ],
+  "answer": "C",
+  "explanation": "Con-scien-tious."
+ },
+ {
+  "id": "BANKH-ENG-022",
+  "subject": "bank_english",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the synonym of 'EPHEMERAL'.",
+  "options": [
+   "Brilliant",
+   "Fragile",
+   "Short-lived",
+   "Eternal"
+  ],
+  "answer": "C",
+  "explanation": "Lasting a very short time."
+ },
+ {
+  "id": "BANKH-ENG-023",
+  "subject": "bank_english",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the antonym of 'PRAGMATIC'.",
+  "options": [
+   "Realistic",
+   "Sensible",
+   "Idealistic",
+   "Practical"
+  ],
+  "answer": "C",
+  "explanation": "Pragmatic means practical."
+ },
+ {
+  "id": "BANKH-ENG-024",
+  "subject": "bank_english",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the synonym of 'OSTENTATIOUS'.",
+  "options": [
+   "Modest",
+   "Showy",
+   "Hidden",
+   "Humble"
+  ],
+  "answer": "B",
+  "explanation": "Designed to impress."
+ },
+ {
+  "id": "BANKH-ENG-025",
+  "subject": "bank_english",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the synonym of 'RETICENT'.",
+  "options": [
+   "Rebellious",
+   "Talkative",
+   "Eager",
+   "Reserved"
+  ],
+  "answer": "D",
+  "explanation": "Reticent: not revealing one's thoughts easily."
+ },
+ {
+  "id": "BANKH-ENG-026",
+  "subject": "bank_english",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the antonym of 'ZENITH'.",
+  "options": [
+   "Peak",
+   "Nadir",
+   "Summit",
+   "Apex"
+  ],
+  "answer": "B",
+  "explanation": "Zenith is the highest point; nadir the lowest."
+ },
+ {
+  "id": "BANKH-ENG-027",
+  "subject": "bank_english",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "The idiom 'to cry over spilt milk' means",
+  "options": [
+   "To cry loudly",
+   "To regret something that cannot be undone",
+   "To waste food",
+   "To complain about prices"
+  ],
+  "answer": "B",
+  "explanation": "Useless regret."
+ },
+ {
+  "id": "BANKH-ENG-028",
+  "subject": "bank_english",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "The idiom 'a bolt from the blue' means",
+  "options": [
+   "A sudden unexpected event",
+   "A thunderstorm",
+   "A blue thunderbolt",
+   "A bright idea"
+  ],
+  "answer": "A",
+  "explanation": "Something totally unexpected."
+ },
+ {
+  "id": "BANKH-ENG-029",
+  "subject": "bank_english",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "One word for 'murder of one's brother'",
+  "options": [
+   "Fratricide",
+   "Regicide",
+   "Matricide",
+   "Patricide"
+  ],
+  "answer": "A",
+  "explanation": "Fratricide = killing a brother (or sister)."
+ },
+ {
+  "id": "BANKH-ENG-030",
+  "subject": "bank_english",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "One word for 'government by a few people'",
+  "options": [
+   "Democracy",
+   "Oligarchy",
+   "Autocracy",
+   "Theocracy"
+  ],
+  "answer": "B",
+  "explanation": "Oligarchy: rule by a small group."
+ },
+ {
+  "id": "BANKH-ENG-031",
+  "subject": "bank_english",
+  "section": "Reading Comprehension",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Read the passage and answer.\n\nSleep is not a luxury; it is a biological necessity. During sleep, the brain clears away waste products that build up during the day and strengthens the memories formed while awake. Students who sleep less than six hours before an examination often perform worse than those who rest adequately, even when they have studied for fewer hours. Despite this, many young people treat late nights as a sign of dedication.\n\nWhat is the main idea of the passage?",
+  "options": [
+   "Sleep is essential for brain function and performance",
+   "Dedication means sleeping less",
+   "Students should study late at night",
+   "Memory depends only on studying"
+  ],
+  "answer": "A",
+  "explanation": "The passage argues that sleep is a necessity."
+ },
+ {
+  "id": "BANKH-ENG-032",
+  "subject": "bank_english",
+  "section": "Reading Comprehension",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Read the passage and answer.\n\nSleep is not a luxury; it is a biological necessity. During sleep, the brain clears away waste products that build up during the day and strengthens the memories formed while awake. Students who sleep less than six hours before an examination often perform worse than those who rest adequately, even when they have studied for fewer hours. Despite this, many young people treat late nights as a sign of dedication.\n\nAccording to the passage, students who sleep less than six hours before an exam",
+  "options": [
+   "Always score higher",
+   "Do not forget what they studied",
+   "Study more hours than others",
+   "May perform worse than well-rested students"
+  ],
+  "answer": "D",
+  "explanation": "Stated in the third sentence."
+ },
+ {
+  "id": "BANKH-ENG-033",
+  "subject": "bank_english",
+  "section": "Reading Comprehension",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Read the passage and answer.\n\nSleep is not a luxury; it is a biological necessity. During sleep, the brain clears away waste products that build up during the day and strengthens the memories formed while awake. Students who sleep less than six hours before an examination often perform worse than those who rest adequately, even when they have studied for fewer hours. Despite this, many young people treat late nights as a sign of dedication.\n\nWhich of the following is NOT mentioned in the passage?",
+  "options": [
+   "Late nights are seen as dedication",
+   "Sleep helps in losing weight",
+   "Sleep strengthens memories",
+   "The brain clears waste during sleep"
+  ],
+  "answer": "B",
+  "explanation": "Weight loss is not discussed."
+ },
+ {
+  "id": "BANKH-ENG-034",
+  "subject": "bank_english",
+  "section": "Reading Comprehension",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Read the passage and answer.\n\nIndia's monsoon is not a single rain event but a seasonal reversal of winds. In summer, land heats faster than the ocean, drawing moist air from the Indian Ocean towards the subcontinent. Farmers still depend heavily on it, as nearly half of the country's cropped area lacks assured irrigation.\n\nAccording to the passage, the monsoon is caused by",
+  "options": [
+   "Unequal heating of land and ocean",
+   "Melting of glaciers",
+   "Ocean tides",
+   "Earth's rotation only"
+  ],
+  "answer": "A",
+  "explanation": "Land heats faster than the ocean."
+ },
+ {
+  "id": "BANKH-ENG-035",
+  "subject": "bank_english",
+  "section": "Reading Comprehension",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Read the passage and answer.\n\nIndia's monsoon is not a single rain event but a seasonal reversal of winds. In summer, land heats faster than the ocean, drawing moist air from the Indian Ocean towards the subcontinent. Farmers still depend heavily on it, as nearly half of the country's cropped area lacks assured irrigation.\n\nWhy do farmers still depend on the monsoon?",
+  "options": [
+   "Farmers prefer rain to canals",
+   "Monsoon rain is always sufficient",
+   "There are no rivers in India",
+   "About half the cropped area lacks assured irrigation"
+  ],
+  "answer": "D",
+  "explanation": "Stated in the last sentence."
+ },
+ {
+  "id": "BANKH-ENG-036",
+  "subject": "bank_english",
+  "section": "Reading Comprehension",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Read the passage and answer.\n\nIndia's monsoon is not a single rain event but a seasonal reversal of winds. In summer, land heats faster than the ocean, drawing moist air from the Indian Ocean towards the subcontinent. Farmers still depend heavily on it, as nearly half of the country's cropped area lacks assured irrigation.\n\n'Seasonal reversal of winds' means that",
+  "options": [
+   "Winds blow only in summer",
+   "Winds become stronger every year",
+   "Winds stop in winter",
+   "Wind direction changes with the season"
+  ],
+  "answer": "D",
+  "explanation": "Winds blow from opposite directions in different seasons."
+ }
+]

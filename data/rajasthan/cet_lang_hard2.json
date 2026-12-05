@@ -1,0 +1,902 @@
+[
+ {
+  "id": "CETH-LNGE-001",
+  "subject": "cet_lang",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) Each of the players / (B) were given a medal / (C) by the chief guest. / (D) No error",
+  "options": [
+   "(B) were given a medal",
+   "(A) Each of the players",
+   "(C) by the chief guest",
+   "(D) No error"
+  ],
+  "answer": "A",
+  "explanation": "'Each' takes a singular verb: 'was given'."
+ },
+ {
+  "id": "CETH-LNGE-002",
+  "subject": "cet_lang",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) He is one of those / (B) who always speaks / (C) the truth without fear. / (D) No error",
+  "options": [
+   "(D) No error",
+   "(B) who always speaks",
+   "(A) He is one of those",
+   "(C) the truth without fear"
+  ],
+  "answer": "B",
+  "explanation": "'Who' refers to 'those' (plural): 'who always speak'."
+ },
+ {
+  "id": "CETH-LNGE-003",
+  "subject": "cet_lang",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) Hardly had she / (B) entered the room / (C) than the lights went out. / (D) No error",
+  "options": [
+   "(B) entered the room",
+   "(D) No error",
+   "(A) Hardly had she",
+   "(C) than the lights went out"
+  ],
+  "answer": "D",
+  "explanation": "'Hardly ... when', not 'than'."
+ },
+ {
+  "id": "CETH-LNGE-004",
+  "subject": "cet_lang",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) The furniture in the room / (B) were very old / (C) and needed repair. / (D) No error",
+  "options": [
+   "(C) and needed repair",
+   "(D) No error",
+   "(B) were very old",
+   "(A) The furniture in the room"
+  ],
+  "answer": "C",
+  "explanation": "'Furniture' is uncountable and singular: 'was'."
+ },
+ {
+  "id": "CETH-LNGE-005",
+  "subject": "cet_lang",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) She is senior than me / (B) by two years / (C) in the same office. / (D) No error",
+  "options": [
+   "(A) She is senior than me",
+   "(B) by two years",
+   "(C) in the same office",
+   "(D) No error"
+  ],
+  "answer": "A",
+  "explanation": "'Senior to', not 'senior than'."
+ },
+ {
+  "id": "CETH-LNGE-006",
+  "subject": "cet_lang",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) I have been working here / (B) since five years / (C) without a break. / (D) No error",
+  "options": [
+   "(A) I have been working here",
+   "(B) since five years",
+   "(D) No error",
+   "(C) without a break"
+  ],
+  "answer": "B",
+  "explanation": "Use 'for' with a period of time."
+ },
+ {
+  "id": "CETH-LNGE-007",
+  "subject": "cet_lang",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) Neither the teacher / (B) nor the students / (C) was aware of the change. / (D) No error",
+  "options": [
+   "(D) No error",
+   "(C) was aware of the change",
+   "(B) nor the students",
+   "(A) Neither the teacher"
+  ],
+  "answer": "B",
+  "explanation": "The verb agrees with the nearest subject 'students': 'were'."
+ },
+ {
+  "id": "CETH-LNGE-008",
+  "subject": "cet_lang",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) The sun rises in the east / (B) and sets in the west / (C) every day. / (D) No error",
+  "options": [
+   "(D) No error",
+   "(B) and sets in the west",
+   "(C) every day",
+   "(A) The sun rises in the east"
+  ],
+  "answer": "A",
+  "explanation": "The sentence is correct."
+ },
+ {
+  "id": "CETH-LNGE-009",
+  "subject": "cet_lang",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Despite the heavy rain, the match continued.",
+   "Despite of the heavy rain, the match continued.",
+   "Despite the heavy rain, the match was continuing on.",
+   "Despite from the heavy rain, the match continued."
+  ],
+  "answer": "A",
+  "explanation": "'Despite' is not followed by 'of'."
+ },
+ {
+  "id": "CETH-LNGE-010",
+  "subject": "cet_lang",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The number of student is increasing.",
+   "The number of students is increasing.",
+   "The number of students are increasing.",
+   "The number of students were increasing."
+  ],
+  "answer": "B",
+  "explanation": "'The number of' takes a singular verb."
+ },
+ {
+  "id": "CETH-LNGE-011",
+  "subject": "cet_lang",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "If it rained tomorrow, we will cancel the picnic.",
+   "If it rains tomorrow, we will cancel the picnic.",
+   "If it will rain tomorrow, we will cancel the picnic.",
+   "If it rains tomorrow, we would cancel the picnic."
+  ],
+  "answer": "B",
+  "explanation": "First conditional: if + present, will + verb."
+ },
+ {
+  "id": "CETH-LNGE-012",
+  "subject": "cet_lang",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "By the time we reached the hall, the film has started.",
+   "By the time we reached the hall, the film starts.",
+   "By the time we reach the hall, the film had started.",
+   "By the time we reached the hall, the film had started."
+  ],
+  "answer": "D",
+  "explanation": "Past perfect shows the earlier action."
+ },
+ {
+  "id": "CETH-LNGE-013",
+  "subject": "cet_lang",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the correct passive form: 'Who wrote this letter?'",
+  "options": [
+   "By whom this letter was written?",
+   "Who was this letter written?",
+   "By whom was this letter written?",
+   "By whom is this letter wrote?"
+  ],
+  "answer": "C",
+  "explanation": "Interrogative passive: 'By whom was ... written?'."
+ },
+ {
+  "id": "CETH-LNGE-014",
+  "subject": "cet_lang",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the correct indirect speech: He said to me, 'Where are you going?'",
+  "options": [
+   "He told me where was I going.",
+   "He asked me where you were going.",
+   "He asked me where I was going.",
+   "He asked me where am I going."
+  ],
+  "answer": "C",
+  "explanation": "Reported questions use statement word order and backshift."
+ },
+ {
+  "id": "CETH-LNGE-015",
+  "subject": "cet_lang",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the correct passive form: 'Open the door.'",
+  "options": [
+   "The door be opened by you.",
+   "Let the door be opened.",
+   "Let the door opened.",
+   "The door was opened."
+  ],
+  "answer": "B",
+  "explanation": "Imperative passive uses 'Let ... be + V3'."
+ },
+ {
+  "id": "CETH-LNGE-016",
+  "subject": "cet_lang",
+  "section": "Grammar",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "He is allergic ___ dust.",
+  "options": [
+   "from",
+   "of",
+   "with",
+   "to"
+  ],
+  "answer": "D",
+  "explanation": "'Allergic to'."
+ },
+ {
+  "id": "CETH-LNGE-017",
+  "subject": "cet_lang",
+  "section": "Grammar",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "She is married ___ a doctor.",
+  "options": [
+   "with",
+   "to",
+   "by",
+   "for"
+  ],
+  "answer": "B",
+  "explanation": "'Married to'."
+ },
+ {
+  "id": "CETH-LNGE-018",
+  "subject": "cet_lang",
+  "section": "Grammar",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Beware ___ pickpockets in crowded places.",
+  "options": [
+   "with",
+   "of",
+   "at",
+   "from"
+  ],
+  "answer": "B",
+  "explanation": "'Beware of'."
+ },
+ {
+  "id": "CETH-LNGE-019",
+  "subject": "cet_lang",
+  "section": "Grammar",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the correctly spelt word.",
+  "options": [
+   "Embarasment",
+   "Embarrassment",
+   "Embarrasment",
+   "Embarassment"
+  ],
+  "answer": "B",
+  "explanation": "Double r and double s."
+ },
+ {
+  "id": "CETH-LNGE-020",
+  "subject": "cet_lang",
+  "section": "Grammar",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the correctly spelt word.",
+  "options": [
+   "Occurrence",
+   "Ocurrence",
+   "Occurrance",
+   "Occurence"
+  ],
+  "answer": "A",
+  "explanation": "Double c and double r."
+ },
+ {
+  "id": "CETH-LNGE-021",
+  "subject": "cet_lang",
+  "section": "Grammar",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the correctly spelt word.",
+  "options": [
+   "Consciencious",
+   "Concientious",
+   "Conscientious",
+   "Conscientous"
+  ],
+  "answer": "C",
+  "explanation": "Con-scien-tious."
+ },
+ {
+  "id": "CETH-LNGE-022",
+  "subject": "cet_lang",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the synonym of 'EPHEMERAL'.",
+  "options": [
+   "Brilliant",
+   "Short-lived",
+   "Eternal",
+   "Fragile"
+  ],
+  "answer": "B",
+  "explanation": "Lasting a very short time."
+ },
+ {
+  "id": "CETH-LNGE-023",
+  "subject": "cet_lang",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the antonym of 'PRAGMATIC'.",
+  "options": [
+   "Realistic",
+   "Practical",
+   "Sensible",
+   "Idealistic"
+  ],
+  "answer": "D",
+  "explanation": "Pragmatic means practical."
+ },
+ {
+  "id": "CETH-LNGE-024",
+  "subject": "cet_lang",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the synonym of 'OSTENTATIOUS'.",
+  "options": [
+   "Showy",
+   "Modest",
+   "Humble",
+   "Hidden"
+  ],
+  "answer": "A",
+  "explanation": "Designed to impress."
+ },
+ {
+  "id": "CETH-LNGE-025",
+  "subject": "cet_lang",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the synonym of 'RETICENT'.",
+  "options": [
+   "Rebellious",
+   "Talkative",
+   "Eager",
+   "Reserved"
+  ],
+  "answer": "D",
+  "explanation": "Reticent: not revealing one's thoughts easily."
+ },
+ {
+  "id": "CETH-LNGE-026",
+  "subject": "cet_lang",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the antonym of 'ZENITH'.",
+  "options": [
+   "Peak",
+   "Nadir",
+   "Apex",
+   "Summit"
+  ],
+  "answer": "B",
+  "explanation": "Zenith is the highest point; nadir the lowest."
+ },
+ {
+  "id": "CETH-LNGE-027",
+  "subject": "cet_lang",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "The idiom 'to cry over spilt milk' means",
+  "options": [
+   "To waste food",
+   "To cry loudly",
+   "To regret something that cannot be undone",
+   "To complain about prices"
+  ],
+  "answer": "C",
+  "explanation": "Useless regret."
+ },
+ {
+  "id": "CETH-LNGE-028",
+  "subject": "cet_lang",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "The idiom 'a bolt from the blue' means",
+  "options": [
+   "A bright idea",
+   "A thunderstorm",
+   "A blue thunderbolt",
+   "A sudden unexpected event"
+  ],
+  "answer": "D",
+  "explanation": "Something totally unexpected."
+ },
+ {
+  "id": "CETH-LNGE-029",
+  "subject": "cet_lang",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "One word for 'murder of one's brother'",
+  "options": [
+   "Patricide",
+   "Matricide",
+   "Regicide",
+   "Fratricide"
+  ],
+  "answer": "D",
+  "explanation": "Fratricide = killing a brother (or sister)."
+ },
+ {
+  "id": "CETH-LNGE-030",
+  "subject": "cet_lang",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "One word for 'government by a few people'",
+  "options": [
+   "Theocracy",
+   "Autocracy",
+   "Democracy",
+   "Oligarchy"
+  ],
+  "answer": "D",
+  "explanation": "Oligarchy: rule by a small group."
+ },
+ {
+  "id": "CETH-LNGE-031",
+  "subject": "cet_lang",
+  "section": "Reading Comprehension",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Read the passage and answer.\n\nSleep is not a luxury; it is a biological necessity. During sleep, the brain clears away waste products that build up during the day and strengthens the memories formed while awake. Students who sleep less than six hours before an examination often perform worse than those who rest adequately, even when they have studied for fewer hours. Despite this, many young people treat late nights as a sign of dedication.\n\nWhat is the main idea of the passage?",
+  "options": [
+   "Students should study late at night",
+   "Sleep is essential for brain function and performance",
+   "Dedication means sleeping less",
+   "Memory depends only on studying"
+  ],
+  "answer": "B",
+  "explanation": "The passage argues that sleep is a necessity."
+ },
+ {
+  "id": "CETH-LNGE-032",
+  "subject": "cet_lang",
+  "section": "Reading Comprehension",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Read the passage and answer.\n\nSleep is not a luxury; it is a biological necessity. During sleep, the brain clears away waste products that build up during the day and strengthens the memories formed while awake. Students who sleep less than six hours before an examination often perform worse than those who rest adequately, even when they have studied for fewer hours. Despite this, many young people treat late nights as a sign of dedication.\n\nAccording to the passage, students who sleep less than six hours before an exam",
+  "options": [
+   "Study more hours than others",
+   "Always score higher",
+   "May perform worse than well-rested students",
+   "Do not forget what they studied"
+  ],
+  "answer": "C",
+  "explanation": "Stated in the third sentence."
+ },
+ {
+  "id": "CETH-LNGE-033",
+  "subject": "cet_lang",
+  "section": "Reading Comprehension",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Read the passage and answer.\n\nSleep is not a luxury; it is a biological necessity. During sleep, the brain clears away waste products that build up during the day and strengthens the memories formed while awake. Students who sleep less than six hours before an examination often perform worse than those who rest adequately, even when they have studied for fewer hours. Despite this, many young people treat late nights as a sign of dedication.\n\nWhich of the following is NOT mentioned in the passage?",
+  "options": [
+   "Late nights are seen as dedication",
+   "Sleep helps in losing weight",
+   "The brain clears waste during sleep",
+   "Sleep strengthens memories"
+  ],
+  "answer": "B",
+  "explanation": "Weight loss is not discussed."
+ },
+ {
+  "id": "CETH-LNGE-034",
+  "subject": "cet_lang",
+  "section": "Reading Comprehension",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Read the passage and answer.\n\nIndia's monsoon is not a single rain event but a seasonal reversal of winds. In summer, land heats faster than the ocean, drawing moist air from the Indian Ocean towards the subcontinent. Farmers still depend heavily on it, as nearly half of the country's cropped area lacks assured irrigation.\n\nAccording to the passage, the monsoon is caused by",
+  "options": [
+   "Ocean tides",
+   "Unequal heating of land and ocean",
+   "Earth's rotation only",
+   "Melting of glaciers"
+  ],
+  "answer": "B",
+  "explanation": "Land heats faster than the ocean."
+ },
+ {
+  "id": "CETH-LNGE-035",
+  "subject": "cet_lang",
+  "section": "Reading Comprehension",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Read the passage and answer.\n\nIndia's monsoon is not a single rain event but a seasonal reversal of winds. In summer, land heats faster than the ocean, drawing moist air from the Indian Ocean towards the subcontinent. Farmers still depend heavily on it, as nearly half of the country's cropped area lacks assured irrigation.\n\nWhy do farmers still depend on the monsoon?",
+  "options": [
+   "Farmers prefer rain to canals",
+   "There are no rivers in India",
+   "Monsoon rain is always sufficient",
+   "About half the cropped area lacks assured irrigation"
+  ],
+  "answer": "D",
+  "explanation": "Stated in the last sentence."
+ },
+ {
+  "id": "CETH-LNGE-036",
+  "subject": "cet_lang",
+  "section": "Reading Comprehension",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Read the passage and answer.\n\nIndia's monsoon is not a single rain event but a seasonal reversal of winds. In summer, land heats faster than the ocean, drawing moist air from the Indian Ocean towards the subcontinent. Farmers still depend heavily on it, as nearly half of the country's cropped area lacks assured irrigation.\n\n'Seasonal reversal of winds' means that",
+  "options": [
+   "Winds become stronger every year",
+   "Winds blow only in summer",
+   "Wind direction changes with the season",
+   "Winds stop in winter"
+  ],
+  "answer": "C",
+  "explanation": "Winds blow from opposite directions in different seasons."
+ },
+ {
+  "id": "CETH-LNGH-001",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "शुद्ध वर्तनी चुनिए।",
+  "options": [
+   "उज्जवल",
+   "उज्ज्वाल",
+   "उज्वल",
+   "उज्ज्वल"
+  ],
+  "answer": "D",
+  "explanation": "'उज्ज्वल' सही रूप है।"
+ },
+ {
+  "id": "CETH-LNGH-002",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "शुद्ध वर्तनी चुनिए।",
+  "options": [
+   "शृँगार",
+   "श्रृंगार",
+   "श्रंगार",
+   "शृंगार"
+  ],
+  "answer": "D",
+  "explanation": "'शृंगार' शुद्ध रूप है।"
+ },
+ {
+  "id": "CETH-LNGH-003",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "शुद्ध वर्तनी चुनिए।",
+  "options": [
+   "प्रतिक्षा",
+   "प्रतीक्षा",
+   "प्रतिक्छा",
+   "प्रतीक्छा"
+  ],
+  "answer": "B",
+  "explanation": "'प्रतीक्षा' सही है।"
+ },
+ {
+  "id": "CETH-LNGH-004",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "शुद्ध वर्तनी चुनिए।",
+  "options": [
+   "परिस्थिति",
+   "परिस्थिती",
+   "परिस्तिथि",
+   "परीस्थिति"
+  ],
+  "answer": "A",
+  "explanation": "'परिस्थिति' सही है।"
+ },
+ {
+  "id": "CETH-LNGH-005",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "शुद्ध वर्तनी चुनिए।",
+  "options": [
+   "द्वितीय",
+   "द्वितिय",
+   "द्वीतीय",
+   "दवितीय"
+  ],
+  "answer": "A",
+  "explanation": "'द्वितीय' सही है।"
+ },
+ {
+  "id": "CETH-LNGH-006",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "शुद्ध वर्तनी चुनिए।",
+  "options": [
+   "आवश्यक्ता",
+   "आवश्यकता",
+   "आवश्यकत्ता",
+   "अवश्यकता"
+  ],
+  "answer": "B",
+  "explanation": "'आवश्यकता' सही है।"
+ },
+ {
+  "id": "CETH-LNGH-007",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "'अभिमान' शब्द में उपसर्ग है",
+  "options": [
+   "मान",
+   "अभि",
+   "अभ",
+   "अ"
+  ],
+  "answer": "B",
+  "explanation": "अभि + मान।"
+ },
+ {
+  "id": "CETH-LNGH-008",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "'निर्बल' शब्द में उपसर्ग है",
+  "options": [
+   "नि",
+   "निः",
+   "निर्",
+   "बल"
+  ],
+  "answer": "C",
+  "explanation": "निर् + बल।"
+ },
+ {
+  "id": "CETH-LNGH-009",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "'दुर्जन' शब्द में उपसर्ग है",
+  "options": [
+   "जन",
+   "दुः",
+   "दु",
+   "दुर्"
+  ],
+  "answer": "D",
+  "explanation": "दुर् + जन।"
+ },
+ {
+  "id": "CETH-LNGH-010",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "'मानवता' शब्द में प्रत्यय है",
+  "options": [
+   "वता",
+   "आ",
+   "मान",
+   "ता"
+  ],
+  "answer": "D",
+  "explanation": "मानव + ता (भाववाचक प्रत्यय)।"
+ },
+ {
+  "id": "CETH-LNGH-011",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "'लिखावट' शब्द में प्रत्यय है",
+  "options": [
+   "वट",
+   "ट",
+   "आव",
+   "आवट"
+  ],
+  "answer": "D",
+  "explanation": "लिख + आवट।"
+ },
+ {
+  "id": "CETH-LNGH-012",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "'राम ने रावण को मारा' वाक्य में 'को' कौन-सा कारक है?",
+  "options": [
+   "अपादान कारक",
+   "कर्म कारक",
+   "करण कारक",
+   "कर्ता कारक"
+  ],
+  "answer": "B",
+  "explanation": "'ने' कर्ता का और 'को' कर्म का चिह्न है।"
+ },
+ {
+  "id": "CETH-LNGH-013",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "'पुस्तक' का बहुवचन है",
+  "options": [
+   "पुस्तकें",
+   "पुस्तकाएँ",
+   "पुस्तके",
+   "पुस्तकों"
+  ],
+  "answer": "A",
+  "explanation": "पुस्तक - पुस्तकें।"
+ },
+ {
+  "id": "CETH-LNGH-014",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "'वह खेल रहा था' में कौन-सा काल है?",
+  "options": [
+   "सामान्य भूतकाल",
+   "संदिग्ध भूतकाल",
+   "अपूर्ण भूतकाल",
+   "पूर्ण भूतकाल"
+  ],
+  "answer": "C",
+  "explanation": "क्रिया अभी चल रही थी।"
+ },
+ {
+  "id": "CETH-LNGH-015",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "पूर्ण विराम का चिह्न है",
+  "options": [
+   ",",
+   "।",
+   ";",
+   "-"
+  ],
+  "answer": "B",
+  "explanation": "पूर्ण विराम: ।"
+ },
+ {
+  "id": "CETH-LNGH-016",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "योजक चिह्न है",
+  "options": [
+   "।",
+   ";",
+   "-",
+   ":"
+  ],
+  "answer": "C",
+  "explanation": "योजक चिह्न (हाइफ़न)।"
+ },
+ {
+  "id": "CETH-LNGH-017",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "ब्रजभाषा में 'सूरसागर' के रचयिता हैं",
+  "options": [
+   "सूरदास",
+   "कबीर",
+   "तुलसीदास",
+   "रसखान"
+  ],
+  "answer": "A",
+  "explanation": "कृष्णभक्ति की रचना।"
+ },
+ {
+  "id": "CETH-LNGH-018",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "कबीर किस काव्यधारा के कवि हैं?",
+  "options": [
+   "सगुण कृष्णभक्ति",
+   "निर्गुण ज्ञानमार्गी शाखा",
+   "प्रेममार्गी",
+   "सगुण रामभक्ति"
+  ],
+  "answer": "B",
+  "explanation": "भक्तिकाल की निर्गुण धारा।"
+ },
+ {
+  "id": "CETH-LNGH-019",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "'आधुनिक हिंदी साहित्य के जनक' किन्हें कहा जाता है?",
+  "options": [
+   "जयशंकर प्रसाद",
+   "भारतेंदु हरिश्चंद्र",
+   "प्रेमचंद",
+   "महावीर प्रसाद द्विवेदी"
+  ],
+  "answer": "B",
+  "explanation": "भारतेंदु युग से आधुनिक काल की शुरुआत मानी जाती है।"
+ },
+ {
+  "id": "CETH-LNGH-020",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "प्रेमचंद का मूल नाम था",
+  "options": [
+   "नवाब राय",
+   "धनपत राय",
+   "वृंदावनलाल",
+   "सुदर्शन"
+  ],
+  "answer": "B",
+  "explanation": "'नवाब राय' नाम से भी लिखते थे; मूल नाम धनपत राय।"
+ },
+ {
+  "id": "CETH-LNGH-021",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "'आधुनिक मीरा' किसे कहा जाता है?",
+  "options": [
+   "सुभद्राकुमारी चौहान",
+   "महादेवी वर्मा",
+   "कृष्णा सोबती",
+   "मीराबाई"
+  ],
+  "answer": "B",
+  "explanation": "वेदना और विरह के कारण यह उपाधि मिली।"
+ },
+ {
+  "id": "CETH-LNGH-022",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "छायावाद के चार प्रमुख स्तंभों में कौन शामिल नहीं है?",
+  "options": [
+   "जयशंकर प्रसाद",
+   "महादेवी वर्मा",
+   "रामधारी सिंह दिनकर",
+   "सुमित्रानंदन पंत"
+  ],
+  "answer": "C",
+  "explanation": "चौथे स्तंभ निराला हैं।"
+ },
+ {
+  "id": "CETH-LNGH-023",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "'सरस्वती' पत्रिका के संपादक थे",
+  "options": [
+   "अज्ञेय",
+   "महावीर प्रसाद द्विवेदी",
+   "भारतेंदु",
+   "प्रेमचंद"
+  ],
+  "answer": "B",
+  "explanation": "इनके नाम पर द्विवेदी युग है।"
+ },
+ {
+  "id": "CETH-LNGH-024",
+  "subject": "cet_lang",
+  "section": "Hindi",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "खड़ी बोली किसका आधार है?",
+  "options": [
+   "अवधी का",
+   "ब्रज का",
+   "भोजपुरी का",
+   "आधुनिक मानक हिंदी का"
+  ],
+  "answer": "D",
+  "explanation": "मानक हिंदी खड़ी बोली पर आधारित है।"
+ }
+]

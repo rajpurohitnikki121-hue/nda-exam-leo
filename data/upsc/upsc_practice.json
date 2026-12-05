@@ -1,0 +1,4202 @@
+[
+ {
+  "id": "UPSC-GS-001",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Which Harappan site is known for its dockyard?",
+  "options": [
+   "Lothal",
+   "Dholavira",
+   "Harappa",
+   "Kalibangan"
+  ],
+  "answer": "A",
+  "explanation": "Lothal (Gujarat) had a brick-built dockyard."
+ },
+ {
+  "id": "UPSC-GS-002",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Great Bath was found at",
+  "options": [
+   "Rakhigarhi",
+   "Lothal",
+   "Mohenjodaro",
+   "Harappa"
+  ],
+  "answer": "C",
+  "explanation": "It is a large water tank in the citadel of Mohenjodaro."
+ },
+ {
+  "id": "UPSC-GS-003",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The oldest of the four Vedas is the",
+  "options": [
+   "Yajurveda",
+   "Samaveda",
+   "Atharvaveda",
+   "Rigveda"
+  ],
+  "answer": "D",
+  "explanation": "The Rigveda has 1028 hymns."
+ },
+ {
+  "id": "UPSC-GS-004",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Buddha delivered his first sermon at",
+  "options": [
+   "Lumbini",
+   "Sarnath",
+   "Kushinagar",
+   "Bodh Gaya"
+  ],
+  "answer": "B",
+  "explanation": "Dhammachakkapavattana at Sarnath (Isipatana)."
+ },
+ {
+  "id": "UPSC-GS-005",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Third Buddhist Council was held at Pataliputra under the patronage of",
+  "options": [
+   "Ajatashatru",
+   "Ashoka",
+   "Kanishka",
+   "Harsha"
+  ],
+  "answer": "B",
+  "explanation": "Presided over by Moggaliputta Tissa."
+ },
+ {
+  "id": "UPSC-GS-006",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Fourth Buddhist Council, under Kanishka, was held in",
+  "options": [
+   "Rajagriha",
+   "Pataliputra",
+   "Vaishali",
+   "Kashmir (Kundalvana)"
+  ],
+  "answer": "D",
+  "explanation": "It was presided over by Vasumitra."
+ },
+ {
+  "id": "UPSC-GS-007",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The 23rd Jain tirthankara was",
+  "options": [
+   "Neminatha",
+   "Rishabhanatha",
+   "Mahavira",
+   "Parshvanatha"
+  ],
+  "answer": "D",
+  "explanation": "Mahavira was the 24th."
+ },
+ {
+  "id": "UPSC-GS-008",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Which Ashokan Rock Edict describes the Kalinga war?",
+  "options": [
+   "Rock Edict V",
+   "Rock Edict XIII",
+   "Rock Edict I",
+   "Pillar Edict VII"
+  ],
+  "answer": "B",
+  "explanation": "Ashoka expressed remorse over the Kalinga war."
+ },
+ {
+  "id": "UPSC-GS-009",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The script of most Ashokan inscriptions in India is",
+  "options": [
+   "Kharosthi",
+   "Grantha",
+   "Brahmi",
+   "Devanagari"
+  ],
+  "answer": "C",
+  "explanation": "Kharosthi was used in the north-west; Brahmi was deciphered by James Prinsep (1837)."
+ },
+ {
+  "id": "UPSC-GS-010",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "'Indica' was written by",
+  "options": [
+   "Kautilya",
+   "Megasthenes",
+   "Hiuen Tsang",
+   "Fa-Hien"
+  ],
+  "answer": "B",
+  "explanation": "Megasthenes was the Seleucid ambassador at Chandragupta Maurya's court."
+ },
+ {
+  "id": "UPSC-GS-011",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Allahabad Pillar inscription (Prayaga Prashasti) describes the achievements of",
+  "options": [
+   "Samudragupta",
+   "Ashoka",
+   "Skandagupta",
+   "Chandragupta II"
+  ],
+  "answer": "A",
+  "explanation": "It was composed by Harishena."
+ },
+ {
+  "id": "UPSC-GS-012",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Chinese pilgrim who visited India during Chandragupta II's reign was",
+  "options": [
+   "I-Tsing",
+   "Fa-Hien",
+   "Marco Polo",
+   "Hiuen Tsang"
+  ],
+  "answer": "B",
+  "explanation": "Fa-Hien came about 399-414 CE."
+ },
+ {
+  "id": "UPSC-GS-013",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Chinese traveller who visited India during Harsha's reign was",
+  "options": [
+   "Fa-Hien",
+   "I-Tsing",
+   "Hiuen Tsang",
+   "Al-Biruni"
+  ],
+  "answer": "C",
+  "explanation": "He studied at Nalanda."
+ },
+ {
+  "id": "UPSC-GS-014",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Brihadeeswara temple at Thanjavur was built by",
+  "options": [
+   "Rajaraja I",
+   "Vikramaditya",
+   "Rajendra I",
+   "Narasimhavarman I"
+  ],
+  "answer": "A",
+  "explanation": "A Chola monument, a UNESCO World Heritage Site."
+ },
+ {
+  "id": "UPSC-GS-015",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The rock-cut Shore Temple at Mamallapuram belongs to the",
+  "options": [
+   "Cholas",
+   "Pallavas",
+   "Chalukyas",
+   "Rashtrakutas"
+  ],
+  "answer": "B",
+  "explanation": "Built under Narasimhavarman II."
+ },
+ {
+  "id": "UPSC-GS-016",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Saka era (78 CE) is traditionally associated with",
+  "options": [
+   "Ashoka",
+   "Harsha",
+   "Kanishka",
+   "Chandragupta II"
+  ],
+  "answer": "C",
+  "explanation": "The Government of India uses the Saka calendar."
+ },
+ {
+  "id": "UPSC-GS-017",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Arthashastra is a treatise on",
+  "options": [
+   "Astronomy",
+   "Statecraft and economy",
+   "Medicine",
+   "Grammar"
+  ],
+  "answer": "B",
+  "explanation": "Written by Kautilya (Chanakya)."
+ },
+ {
+  "id": "UPSC-GS-018",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Gandhara school of art shows influence of",
+  "options": [
+   "Chinese art",
+   "Greek (Hellenistic) art",
+   "Persian art",
+   "Roman only"
+  ],
+  "answer": "B",
+  "explanation": "It flourished under the Kushanas."
+ },
+ {
+  "id": "UPSC-GS-019",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Who founded the Slave (Mamluk) dynasty of the Delhi Sultanate?",
+  "options": [
+   "Iltutmish",
+   "Balban",
+   "Razia",
+   "Qutbuddin Aibak"
+  ],
+  "answer": "D",
+  "explanation": "Aibak became Sultan in 1206."
+ },
+ {
+  "id": "UPSC-GS-020",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Second Battle of Tarain (1192) was fought between Prithviraj Chauhan and",
+  "options": [
+   "Babur",
+   "Qutbuddin Aibak",
+   "Mahmud Ghazni",
+   "Muhammad Ghori"
+  ],
+  "answer": "D",
+  "explanation": "Ghori won in 1192."
+ },
+ {
+  "id": "UPSC-GS-021",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Market control measures were introduced by",
+  "options": [
+   "Iltutmish",
+   "Firoz Tughlaq",
+   "Balban",
+   "Alauddin Khilji"
+  ],
+  "answer": "D",
+  "explanation": "He fixed prices of grain and cloth."
+ },
+ {
+  "id": "UPSC-GS-022",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Which Sultan transferred the capital from Delhi to Daulatabad?",
+  "options": [
+   "Muhammad bin Tughlaq",
+   "Balban",
+   "Alauddin Khilji",
+   "Firoz Shah"
+  ],
+  "answer": "A",
+  "explanation": "He also tried token currency."
+ },
+ {
+  "id": "UPSC-GS-023",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Grand Trunk Road was repaired and extended by",
+  "options": [
+   "Akbar",
+   "Jahangir",
+   "Sher Shah Suri",
+   "Shah Jahan"
+  ],
+  "answer": "C",
+  "explanation": "It ran from Sonargaon to Peshawar."
+ },
+ {
+  "id": "UPSC-GS-024",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Mansabdari system was introduced by",
+  "options": [
+   "Akbar",
+   "Babur",
+   "Aurangzeb",
+   "Humayun"
+  ],
+  "answer": "A",
+  "explanation": "Rank was fixed by zat and sawar."
+ },
+ {
+  "id": "UPSC-GS-025",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Akbar's Ibadat Khana was at",
+  "options": [
+   "Fatehpur Sikri",
+   "Delhi",
+   "Lahore",
+   "Agra"
+  ],
+  "answer": "A",
+  "explanation": "Built in 1575 for religious discussions."
+ },
+ {
+  "id": "UPSC-GS-026",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Taj Mahal's chief architect is traditionally said to be",
+  "options": [
+   "Mir Abdul Karim",
+   "Ustad Ahmad Lahori",
+   "Mukarramat Khan",
+   "Ustad Hamid"
+  ],
+  "answer": "B",
+  "explanation": "Built by Shah Jahan (1632-53) in Agra."
+ },
+ {
+  "id": "UPSC-GS-027",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Alvars were devotees of",
+  "options": [
+   "Durga",
+   "Surya",
+   "Vishnu",
+   "Shiva"
+  ],
+  "answer": "C",
+  "explanation": "The Nayanars were Shaiva saints."
+ },
+ {
+  "id": "UPSC-GS-028",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Vijayanagara ruler who wrote 'Amuktamalyada' was",
+  "options": [
+   "Krishnadevaraya",
+   "Harihara I",
+   "Sadashiva Raya",
+   "Bukka"
+  ],
+  "answer": "A",
+  "explanation": "He belonged to the Tuluva dynasty."
+ },
+ {
+  "id": "UPSC-GS-029",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Battle of Talikota (1565) led to the fall of",
+  "options": [
+   "Bahmani kingdom",
+   "Marathas",
+   "Vijayanagara",
+   "Mughals"
+  ],
+  "answer": "C",
+  "explanation": "A coalition of Deccan sultanates defeated Vijayanagara."
+ },
+ {
+  "id": "UPSC-GS-030",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Which Chishti saint is buried at Ajmer?",
+  "options": [
+   "Baba Farid",
+   "Nizamuddin Auliya",
+   "Khwaja Moinuddin Chishti",
+   "Bakhtiyar Kaki"
+  ],
+  "answer": "C",
+  "explanation": "Ajmer Sharif dargah."
+ },
+ {
+  "id": "UPSC-GS-031",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Shivaji was crowned Chhatrapati at Raigad in",
+  "options": [
+   "1664",
+   "1707",
+   "1674",
+   "1680"
+  ],
+  "answer": "C",
+  "explanation": "He took the title Chhatrapati."
+ },
+ {
+  "id": "UPSC-GS-032",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Ibn Battuta visited India during the reign of",
+  "options": [
+   "Akbar",
+   "Firoz Shah",
+   "Muhammad bin Tughlaq",
+   "Alauddin Khilji"
+  ],
+  "answer": "C",
+  "explanation": "His account is 'Rihla'."
+ },
+ {
+  "id": "UPSC-GS-033",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The first battle of Panipat (1526) was fought between Babur and",
+  "options": [
+   "Sher Shah",
+   "Ibrahim Lodi",
+   "Rana Sanga",
+   "Hemu"
+  ],
+  "answer": "B",
+  "explanation": "Babur used artillery and the Tulughma tactic."
+ },
+ {
+  "id": "UPSC-GS-034",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Battle of Plassey (1757) was fought between the British and",
+  "options": [
+   "Tipu Sultan",
+   "Mir Qasim",
+   "Siraj-ud-Daula",
+   "Shuja-ud-Daula"
+  ],
+  "answer": "C",
+  "explanation": "Robert Clive won after Mir Jafar's betrayal."
+ },
+ {
+  "id": "UPSC-GS-035",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Treaty of Allahabad (1765) gave the Company the Diwani of",
+  "options": [
+   "Bengal, Bihar and Orissa",
+   "Madras",
+   "Bengal only",
+   "Oudh"
+  ],
+  "answer": "A",
+  "explanation": "Robert Clive obtained it from Shah Alam II."
+ },
+ {
+  "id": "UPSC-GS-036",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Permanent Settlement was introduced in 1793 by",
+  "options": [
+   "Warren Hastings",
+   "Thomas Munro",
+   "Lord Wellesley",
+   "Lord Cornwallis"
+  ],
+  "answer": "D",
+  "explanation": "Zamindars were made landowners with fixed revenue."
+ },
+ {
+  "id": "UPSC-GS-037",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Ryotwari system was introduced in Madras by",
+  "options": [
+   "Thomas Munro and Alexander Read",
+   "Wellesley",
+   "Dalhousie",
+   "Cornwallis"
+  ],
+  "answer": "A",
+  "explanation": "The revenue was settled directly with the cultivator."
+ },
+ {
+  "id": "UPSC-GS-038",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Subsidiary Alliance system was started by",
+  "options": [
+   "Lord Dalhousie",
+   "Lord Hastings",
+   "Lord Wellesley",
+   "Lord Cornwallis"
+  ],
+  "answer": "C",
+  "explanation": "The first to sign was the Nizam of Hyderabad (1798)."
+ },
+ {
+  "id": "UPSC-GS-039",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The first passenger train in India ran between",
+  "options": [
+   "Bombay and Thane (1853)",
+   "Bombay and Pune",
+   "Calcutta and Delhi",
+   "Madras and Arakkonam"
+  ],
+  "answer": "A",
+  "explanation": "Introduced in Lord Dalhousie's time."
+ },
+ {
+  "id": "UPSC-GS-040",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Indian National Congress was founded in 1885 with whom as the first president?",
+  "options": [
+   "W. C. Bonnerjee",
+   "Surendranath Banerjee",
+   "A. O. Hume",
+   "Dadabhai Naoroji"
+  ],
+  "answer": "A",
+  "explanation": "A. O. Hume was the founder-secretary."
+ },
+ {
+  "id": "UPSC-GS-041",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Partition of Bengal (1905) was carried out by",
+  "options": [
+   "Lord Ripon",
+   "Lord Hardinge",
+   "Lord Minto",
+   "Lord Curzon"
+  ],
+  "answer": "D",
+  "explanation": "It led to the Swadeshi movement."
+ },
+ {
+  "id": "UPSC-GS-042",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Muslim League was founded in 1906 at",
+  "options": [
+   "Aligarh",
+   "Lahore",
+   "Lucknow",
+   "Dhaka"
+  ],
+  "answer": "D",
+  "explanation": "Nawab Salimullah hosted it."
+ },
+ {
+  "id": "UPSC-GS-043",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Gandhi's first Satyagraha in India was in",
+  "options": [
+   "Bardoli",
+   "Kheda",
+   "Champaran (1917)",
+   "Ahmedabad"
+  ],
+  "answer": "C",
+  "explanation": "It was against the indigo planters."
+ },
+ {
+  "id": "UPSC-GS-044",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The 'Do or Die' call was given by Gandhi during the",
+  "options": [
+   "Dandi March",
+   "Quit India Movement",
+   "Non-Cooperation Movement",
+   "Khilafat Movement"
+  ],
+  "answer": "B",
+  "explanation": "Delivered on 8 August 1942 at Gowalia Tank, Bombay."
+ },
+ {
+  "id": "UPSC-GS-045",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Jallianwala Bagh massacre took place in",
+  "options": [
+   "August 1942",
+   "April 1919",
+   "March 1930",
+   "April 1920"
+  ],
+  "answer": "B",
+  "explanation": "Order by General Dyer at Amritsar."
+ },
+ {
+  "id": "UPSC-GS-046",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Lahore session (1929) of the INC, presided over by Jawaharlal Nehru, declared",
+  "options": [
+   "Dominion status",
+   "Quit India",
+   "Purna Swaraj",
+   "Pakistan"
+  ],
+  "answer": "C",
+  "explanation": "26 January 1930 was celebrated as Independence Day."
+ },
+ {
+  "id": "UPSC-GS-047",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Simon Commission (1927) was boycotted because",
+  "options": [
+   "It had no Indian member",
+   "It abolished the Viceroy",
+   "It supported partition",
+   "It was led by an Indian"
+  ],
+  "answer": "A",
+  "explanation": "'Simon Go Back' was the slogan."
+ },
+ {
+  "id": "UPSC-GS-048",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Sati was abolished in 1829 under Governor-General",
+  "options": [
+   "Lord William Bentinck",
+   "Lord Dalhousie",
+   "Lord Curzon",
+   "Lord Canning"
+  ],
+  "answer": "A",
+  "explanation": "Raja Ram Mohan Roy campaigned for it."
+ },
+ {
+  "id": "UPSC-GS-049",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Widow Remarriage Act (1856) was due to the efforts of",
+  "options": [
+   "Dayananda Saraswati",
+   "Raja Ram Mohan Roy",
+   "Jyotiba Phule",
+   "Ishwar Chandra Vidyasagar"
+  ],
+  "answer": "D",
+  "explanation": "Passed during Lord Canning's tenure."
+ },
+ {
+  "id": "UPSC-GS-050",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Arya Samaj was founded in 1875 by",
+  "options": [
+   "Keshab Chandra Sen",
+   "Swami Vivekananda",
+   "Dadabhai Naoroji",
+   "Dayananda Saraswati"
+  ],
+  "answer": "D",
+  "explanation": "Its motto: 'Back to the Vedas'."
+ },
+ {
+  "id": "UPSC-GS-051",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Cabinet Mission arrived in India in",
+  "options": [
+   "1942",
+   "1944",
+   "1947",
+   "1946"
+  ],
+  "answer": "D",
+  "explanation": "It proposed a three-tier federal structure."
+ },
+ {
+  "id": "UPSC-GS-052",
+  "subject": "upsc_gs",
+  "section": "Indian Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Standard Meridian of India (82°30'E) passes near",
+  "options": [
+   "Mirzapur",
+   "Ujjain",
+   "Allahabad",
+   "Nagpur"
+  ],
+  "answer": "A",
+  "explanation": "Mirzapur in Uttar Pradesh."
+ },
+ {
+  "id": "UPSC-GS-053",
+  "subject": "upsc_gs",
+  "section": "Indian Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The highest peak in the Western Ghats is",
+  "options": [
+   "Kalsubai",
+   "Anamudi",
+   "Mahendragiri",
+   "Doddabetta"
+  ],
+  "answer": "B",
+  "explanation": "Anamudi (2695 m) in Kerala."
+ },
+ {
+  "id": "UPSC-GS-054",
+  "subject": "upsc_gs",
+  "section": "Indian Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Which is the largest brackish water lagoon in India?",
+  "options": [
+   "Vembanad",
+   "Pulicat",
+   "Sambhar",
+   "Chilika"
+  ],
+  "answer": "D",
+  "explanation": "Chilika is in Odisha."
+ },
+ {
+  "id": "UPSC-GS-055",
+  "subject": "upsc_gs",
+  "section": "Indian Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The largest freshwater lake in India (by area) is",
+  "options": [
+   "Dal",
+   "Kolleru",
+   "Loktak",
+   "Wular"
+  ],
+  "answer": "D",
+  "explanation": "Wular Lake in Jammu and Kashmir."
+ },
+ {
+  "id": "UPSC-GS-056",
+  "subject": "upsc_gs",
+  "section": "Indian Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The western disturbances bring winter rainfall mainly to",
+  "options": [
+   "Tamil Nadu",
+   "Kerala",
+   "North-western India",
+   "Assam"
+  ],
+  "answer": "C",
+  "explanation": "They originate over the Mediterranean region."
+ },
+ {
+  "id": "UPSC-GS-057",
+  "subject": "upsc_gs",
+  "section": "Indian Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "'Mango showers' occur in",
+  "options": [
+   "Bihar",
+   "Punjab",
+   "Assam",
+   "Kerala and Karnataka"
+  ],
+  "answer": "D",
+  "explanation": "Pre-monsoon showers helping mango ripening."
+ },
+ {
+  "id": "UPSC-GS-058",
+  "subject": "upsc_gs",
+  "section": "Indian Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The black soil of India is best suited for",
+  "options": [
+   "Rice only",
+   "Coffee",
+   "Cotton",
+   "Tea"
+  ],
+  "answer": "C",
+  "explanation": "It is derived from basalt (Deccan Trap) and retains moisture."
+ },
+ {
+  "id": "UPSC-GS-059",
+  "subject": "upsc_gs",
+  "section": "Indian Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Which soil is the most widespread in India?",
+  "options": [
+   "Alluvial soil",
+   "Red soil",
+   "Laterite soil",
+   "Black soil"
+  ],
+  "answer": "A",
+  "explanation": "About 40% of India's area."
+ },
+ {
+  "id": "UPSC-GS-060",
+  "subject": "upsc_gs",
+  "section": "Indian Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Himalayan range lying between Himadri and Shiwaliks is",
+  "options": [
+   "Zaskar",
+   "Purvanchal",
+   "Karakoram",
+   "Himachal (Lesser Himalaya)"
+  ],
+  "answer": "D",
+  "explanation": "The Lesser Himalaya includes Pir Panjal and Dhauladhar."
+ },
+ {
+  "id": "UPSC-GS-061",
+  "subject": "upsc_gs",
+  "section": "Indian Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Sundarbans are formed at the delta of",
+  "options": [
+   "Mahanadi",
+   "Krishna",
+   "Ganga-Brahmaputra",
+   "Godavari"
+  ],
+  "answer": "C",
+  "explanation": "They are the largest mangrove forests."
+ },
+ {
+  "id": "UPSC-GS-062",
+  "subject": "upsc_gs",
+  "section": "Indian Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Tropic of Cancer does NOT pass through which state?",
+  "options": [
+   "Rajasthan",
+   "Jharkhand",
+   "Mizoram",
+   "Odisha"
+  ],
+  "answer": "D",
+  "explanation": "It passes through 8 states, not Odisha."
+ },
+ {
+  "id": "UPSC-GS-063",
+  "subject": "upsc_gs",
+  "section": "Indian Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Which Indian state has the longest coastline?",
+  "options": [
+   "Maharashtra",
+   "Andhra Pradesh",
+   "Tamil Nadu",
+   "Gujarat"
+  ],
+  "answer": "D",
+  "explanation": "Gujarat has about 1600 km."
+ },
+ {
+  "id": "UPSC-GS-064",
+  "subject": "upsc_gs",
+  "section": "Indian Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Deccan Plateau is bounded on the west by the",
+  "options": [
+   "Aravallis",
+   "Eastern Ghats",
+   "Vindhyas",
+   "Western Ghats"
+  ],
+  "answer": "D",
+  "explanation": "The Eastern Ghats lie on its east."
+ },
+ {
+  "id": "UPSC-GS-065",
+  "subject": "upsc_gs",
+  "section": "World Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The deepest known point of the oceans is the",
+  "options": [
+   "Challenger Deep (Mariana Trench)",
+   "Java Trench",
+   "Puerto Rico Trench",
+   "Sunda Trench"
+  ],
+  "answer": "A",
+  "explanation": "In the Pacific, about 11 km deep."
+ },
+ {
+  "id": "UPSC-GS-066",
+  "subject": "upsc_gs",
+  "section": "World Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The longest river in the world is generally considered to be the",
+  "options": [
+   "Mississippi",
+   "Yangtze",
+   "Nile",
+   "Amazon"
+  ],
+  "answer": "C",
+  "explanation": "About 6650 km; some measurements favour the Amazon."
+ },
+ {
+  "id": "UPSC-GS-067",
+  "subject": "upsc_gs",
+  "section": "World Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The discontinuity between the Earth's crust and mantle is the",
+  "options": [
+   "Lehmann",
+   "Gutenberg",
+   "Conrad",
+   "Mohorovicic discontinuity"
+  ],
+  "answer": "D",
+  "explanation": "Often called the Moho."
+ },
+ {
+  "id": "UPSC-GS-068",
+  "subject": "upsc_gs",
+  "section": "World Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Marble is a metamorphic rock formed from",
+  "options": [
+   "Granite",
+   "Sandstone",
+   "Limestone",
+   "Shale"
+  ],
+  "answer": "C",
+  "explanation": "Slate is formed from shale."
+ },
+ {
+  "id": "UPSC-GS-069",
+  "subject": "upsc_gs",
+  "section": "World Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Coriolis force deflects winds in the Northern Hemisphere to the",
+  "options": [
+   "Left",
+   "North",
+   "South",
+   "Right"
+  ],
+  "answer": "D",
+  "explanation": "In the Southern Hemisphere they go left."
+ },
+ {
+  "id": "UPSC-GS-070",
+  "subject": "upsc_gs",
+  "section": "World Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A warm ocean current is the",
+  "options": [
+   "Benguela",
+   "Gulf Stream",
+   "Humboldt",
+   "Labrador"
+  ],
+  "answer": "B",
+  "explanation": "Labrador, Humboldt and Benguela are cold currents."
+ },
+ {
+  "id": "UPSC-GS-071",
+  "subject": "upsc_gs",
+  "section": "World Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Spring tides occur on",
+  "options": [
+   "Last quarter only",
+   "First quarter only",
+   "Eclipse days only",
+   "New moon and full moon days"
+  ],
+  "answer": "D",
+  "explanation": "Sun, Moon and Earth are in line."
+ },
+ {
+  "id": "UPSC-GS-072",
+  "subject": "upsc_gs",
+  "section": "World Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The International Date Line follows approximately the meridian of",
+  "options": [
+   "180°",
+   "90°E",
+   "0°",
+   "90°W"
+  ],
+  "answer": "A",
+  "explanation": "It runs through the Pacific."
+ },
+ {
+  "id": "UPSC-GS-073",
+  "subject": "upsc_gs",
+  "section": "World Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The 'Roaring Forties' are",
+  "options": [
+   "Polar easterlies",
+   "Monsoon winds",
+   "Equatorial doldrums",
+   "Strong westerly winds in the southern hemisphere"
+  ],
+  "answer": "D",
+  "explanation": "They blow between 40° and 50° south."
+ },
+ {
+  "id": "UPSC-GS-074",
+  "subject": "upsc_gs",
+  "section": "World Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The world's largest hot desert is the",
+  "options": [
+   "Sahara",
+   "Gobi",
+   "Kalahari",
+   "Arabian"
+  ],
+  "answer": "A",
+  "explanation": "Africa; about 9 million sq km."
+ },
+ {
+  "id": "UPSC-GS-075",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Constituent Assembly adopted the Constitution on",
+  "options": [
+   "15 August 1947",
+   "26 November 1949",
+   "26 January 1950",
+   "9 December 1946"
+  ],
+  "answer": "B",
+  "explanation": "It came into effect on 26 January 1950."
+ },
+ {
+  "id": "UPSC-GS-076",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Chairman of the Drafting Committee was",
+  "options": [
+   "Rajendra Prasad",
+   "J. L. Nehru",
+   "B. R. Ambedkar",
+   "K. M. Munshi"
+  ],
+  "answer": "C",
+  "explanation": "Rajendra Prasad was the President of the Assembly."
+ },
+ {
+  "id": "UPSC-GS-077",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Fundamental Duties were added by the",
+  "options": [
+   "44th Amendment",
+   "42nd Amendment",
+   "73rd Amendment",
+   "52nd Amendment"
+  ],
+  "answer": "B",
+  "explanation": "On the Swaran Singh Committee's recommendation."
+ },
+ {
+  "id": "UPSC-GS-078",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The concept of Directive Principles of State Policy was borrowed from",
+  "options": [
+   "USA",
+   "Canada",
+   "Ireland",
+   "UK"
+  ],
+  "answer": "C",
+  "explanation": "Part IV (Articles 36-51)."
+ },
+ {
+  "id": "UPSC-GS-079",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The provision of Emergency was borrowed from the Constitution of",
+  "options": [
+   "Germany (Weimar)",
+   "Australia",
+   "Canada",
+   "South Africa"
+  ],
+  "answer": "A",
+  "explanation": "National emergency provisions."
+ },
+ {
+  "id": "UPSC-GS-080",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Which writ is issued to produce a detained person before the court?",
+  "options": [
+   "Quo warranto",
+   "Mandamus",
+   "Habeas corpus",
+   "Certiorari"
+  ],
+  "answer": "C",
+  "explanation": "Meaning 'you may have the body'."
+ },
+ {
+  "id": "UPSC-GS-081",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Which writ means 'we command'?",
+  "options": [
+   "Mandamus",
+   "Certiorari",
+   "Prohibition",
+   "Habeas corpus"
+  ],
+  "answer": "A",
+  "explanation": "Issued to compel a public authority to do its duty."
+ },
+ {
+  "id": "UPSC-GS-082",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The minimum age for a member of the Rajya Sabha is",
+  "options": [
+   "30 years",
+   "25 years",
+   "35 years",
+   "21 years"
+  ],
+  "answer": "A",
+  "explanation": "25 for the Lok Sabha; 35 for the President."
+ },
+ {
+  "id": "UPSC-GS-083",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The maximum strength of the Rajya Sabha is",
+  "options": [
+   "552",
+   "250",
+   "238",
+   "245"
+  ],
+  "answer": "B",
+  "explanation": "238 elected + 12 nominated."
+ },
+ {
+  "id": "UPSC-GS-084",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A Money Bill can be introduced only in the",
+  "options": [
+   "Either House",
+   "Joint sitting",
+   "Rajya Sabha",
+   "Lok Sabha"
+  ],
+  "answer": "D",
+  "explanation": "Article 110."
+ },
+ {
+  "id": "UPSC-GS-085",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Anti-defection law is contained in the",
+  "options": [
+   "Eighth Schedule",
+   "Ninth Schedule",
+   "Eleventh Schedule",
+   "Tenth Schedule"
+  ],
+  "answer": "D",
+  "explanation": "Added by the 52nd Amendment (1985)."
+ },
+ {
+  "id": "UPSC-GS-086",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The retirement age of Supreme Court judges is",
+  "options": [
+   "70 years",
+   "60 years",
+   "62 years",
+   "65 years"
+  ],
+  "answer": "D",
+  "explanation": "High Court judges retire at 62."
+ },
+ {
+  "id": "UPSC-GS-087",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The 'basic structure' doctrine was laid down in the case of",
+  "options": [
+   "Maneka Gandhi",
+   "Golaknath",
+   "Kesavananda Bharati (1973)",
+   "Minerva Mills"
+  ],
+  "answer": "C",
+  "explanation": "A 13-judge bench ruled."
+ },
+ {
+  "id": "UPSC-GS-088",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Election Commission of India is provided for under Article",
+  "options": [
+   "315",
+   "280",
+   "324",
+   "148"
+  ],
+  "answer": "C",
+  "explanation": "Article 324."
+ },
+ {
+  "id": "UPSC-GS-089",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Attorney General of India is appointed under Article",
+  "options": [
+   "148",
+   "124",
+   "76",
+   "165"
+  ],
+  "answer": "C",
+  "explanation": "By the President."
+ },
+ {
+  "id": "UPSC-GS-090",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Which Article empowers Parliament to amend the Constitution?",
+  "options": [
+   "Article 368",
+   "Article 32",
+   "Article 370",
+   "Article 356"
+  ],
+  "answer": "A",
+  "explanation": "It provides the procedure."
+ },
+ {
+  "id": "UPSC-GS-091",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Which Article provides for the Consolidated Fund of India?",
+  "options": [
+   "Article 266",
+   "Article 110",
+   "Article 112",
+   "Article 267"
+  ],
+  "answer": "A",
+  "explanation": "Article 267 is the Contingency Fund."
+ },
+ {
+  "id": "UPSC-GS-092",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Articles 25 to 28 of the Constitution deal with the right to",
+  "options": [
+   "Freedom of religion",
+   "Equality",
+   "Constitutional remedies",
+   "Education"
+  ],
+  "answer": "A",
+  "explanation": "A Fundamental Right."
+ },
+ {
+  "id": "UPSC-GS-093",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Which Amendment gave constitutional status to Panchayati Raj?",
+  "options": [
+   "86th Amendment",
+   "42nd Amendment",
+   "74th Amendment",
+   "73rd Amendment"
+  ],
+  "answer": "D",
+  "explanation": "It came into force in 1993."
+ },
+ {
+  "id": "UPSC-GS-094",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Right to Information Act was passed in",
+  "options": [
+   "2000",
+   "2013",
+   "2010",
+   "2005"
+  ],
+  "answer": "D",
+  "explanation": "It replaced the Freedom of Information Act 2002."
+ },
+ {
+  "id": "UPSC-GS-095",
+  "subject": "upsc_gs",
+  "section": "Economy",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Currency notes of Re 1 are issued by the",
+  "options": [
+   "Reserve Bank of India",
+   "Ministry of Finance, Government of India",
+   "NITI Aayog",
+   "State Bank of India"
+  ],
+  "answer": "B",
+  "explanation": "All other notes are issued by the RBI."
+ },
+ {
+  "id": "UPSC-GS-096",
+  "subject": "upsc_gs",
+  "section": "Economy",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Fiscal deficit equals",
+  "options": [
+   "Capital expenditure only",
+   "Fiscal deficit minus interest payments",
+   "Total expenditure minus total receipts excluding borrowings",
+   "Revenue expenditure minus revenue receipts"
+  ],
+  "answer": "C",
+  "explanation": "Primary deficit = fiscal deficit - interest payments."
+ },
+ {
+  "id": "UPSC-GS-097",
+  "subject": "upsc_gs",
+  "section": "Economy",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Which sector contributes the most to India's GDP?",
+  "options": [
+   "Industry",
+   "Agriculture",
+   "Mining",
+   "Services"
+  ],
+  "answer": "D",
+  "explanation": "Tertiary sector."
+ },
+ {
+  "id": "UPSC-GS-098",
+  "subject": "upsc_gs",
+  "section": "Economy",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The economic reforms of 1991 were carried out under Finance Minister",
+  "options": [
+   "Manmohan Singh",
+   "Pranab Mukherjee",
+   "Yashwant Sinha",
+   "P. Chidambaram"
+  ],
+  "answer": "A",
+  "explanation": "Under PM P. V. Narasimha Rao."
+ },
+ {
+  "id": "UPSC-GS-099",
+  "subject": "upsc_gs",
+  "section": "Economy",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Green Revolution in India mainly increased the production of",
+  "options": [
+   "Wheat and rice",
+   "Cotton",
+   "Pulses",
+   "Oilseeds"
+  ],
+  "answer": "A",
+  "explanation": "Using HYV seeds, fertilisers and irrigation."
+ },
+ {
+  "id": "UPSC-GS-100",
+  "subject": "upsc_gs",
+  "section": "Economy",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Fourteen major commercial banks were nationalised in",
+  "options": [
+   "1991",
+   "1955",
+   "1980",
+   "1969"
+  ],
+  "answer": "D",
+  "explanation": "Six more were nationalised in 1980."
+ },
+ {
+  "id": "UPSC-GS-101",
+  "subject": "upsc_gs",
+  "section": "Economy",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The WTO came into being in 1995 replacing the",
+  "options": [
+   "GATT",
+   "UNCTAD",
+   "IMF",
+   "World Bank"
+  ],
+  "answer": "A",
+  "explanation": "GATT was signed in 1947."
+ },
+ {
+  "id": "UPSC-GS-102",
+  "subject": "upsc_gs",
+  "section": "Economy",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The IMF and World Bank were established by the conference at",
+  "options": [
+   "Geneva",
+   "Paris",
+   "Bretton Woods (1944)",
+   "Doha"
+  ],
+  "answer": "C",
+  "explanation": "United Nations Monetary and Financial Conference."
+ },
+ {
+  "id": "UPSC-GS-103",
+  "subject": "upsc_gs",
+  "section": "Economy",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Stagflation is a situation of",
+  "options": [
+   "High inflation with high unemployment",
+   "Deflation with growth",
+   "Low inflation with high growth",
+   "Falling prices and falling wages"
+  ],
+  "answer": "A",
+  "explanation": "Stagnation plus inflation."
+ },
+ {
+  "id": "UPSC-GS-104",
+  "subject": "upsc_gs",
+  "section": "Economy",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Annual Financial Statement (Budget) is laid under Article",
+  "options": [
+   "110",
+   "280",
+   "112",
+   "266"
+  ],
+  "answer": "C",
+  "explanation": "Article 112."
+ },
+ {
+  "id": "UPSC-GS-105",
+  "subject": "upsc_gs",
+  "section": "Economy",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The oldest stock exchange in Asia is the",
+  "options": [
+   "NIFTY",
+   "NSE",
+   "BSE",
+   "MCX"
+  ],
+  "answer": "C",
+  "explanation": "Established 1875."
+ },
+ {
+  "id": "UPSC-GS-106",
+  "subject": "upsc_gs",
+  "section": "Economy",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Planning Commission was replaced by NITI Aayog in",
+  "options": [
+   "2012",
+   "2015",
+   "2017",
+   "2014"
+  ],
+  "answer": "B",
+  "explanation": "The Twelfth Plan was the last."
+ },
+ {
+  "id": "UPSC-GS-107",
+  "subject": "upsc_gs",
+  "section": "Environment & Ecology",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "India's first Biosphere Reserve (1986) was the",
+  "options": [
+   "Manas",
+   "Sundarbans",
+   "Nilgiri",
+   "Nanda Devi"
+  ],
+  "answer": "C",
+  "explanation": "In the Western Ghats."
+ },
+ {
+  "id": "UPSC-GS-108",
+  "subject": "upsc_gs",
+  "section": "Environment & Ecology",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Which of these is NOT a biodiversity hotspot in India?",
+  "options": [
+   "Indo-Burma",
+   "Himalaya",
+   "Deccan Plateau",
+   "Western Ghats"
+  ],
+  "answer": "C",
+  "explanation": "India has four hotspots including Sundaland."
+ },
+ {
+  "id": "UPSC-GS-109",
+  "subject": "upsc_gs",
+  "section": "Environment & Ecology",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Ramsar Convention is related to",
+  "options": [
+   "Wetlands",
+   "Climate change",
+   "Desertification",
+   "Ozone layer"
+  ],
+  "answer": "A",
+  "explanation": "Signed in 1971 in Ramsar, Iran."
+ },
+ {
+  "id": "UPSC-GS-110",
+  "subject": "upsc_gs",
+  "section": "Environment & Ecology",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Montreal Protocol is concerned with",
+  "options": [
+   "Hazardous waste",
+   "Marine pollution",
+   "Biodiversity",
+   "Ozone-depleting substances"
+  ],
+  "answer": "D",
+  "explanation": "Adopted in 1987."
+ },
+ {
+  "id": "UPSC-GS-111",
+  "subject": "upsc_gs",
+  "section": "Environment & Ecology",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Wildlife (Protection) Act was enacted in",
+  "options": [
+   "1992",
+   "1972",
+   "1980",
+   "1986"
+  ],
+  "answer": "B",
+  "explanation": "Project Tiger began in 1973."
+ },
+ {
+  "id": "UPSC-GS-112",
+  "subject": "upsc_gs",
+  "section": "Environment & Ecology",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Eutrophication is caused by excess of",
+  "options": [
+   "Carbon dioxide",
+   "Oxygen",
+   "Nitrates and phosphates",
+   "Mercury"
+  ],
+  "answer": "C",
+  "explanation": "Leads to algal bloom and oxygen depletion."
+ },
+ {
+  "id": "UPSC-GS-113",
+  "subject": "upsc_gs",
+  "section": "Environment & Ecology",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Biomagnification is the increase in concentration of a pollutant in",
+  "options": [
+   "Ocean depth",
+   "Soil layers",
+   "The atmosphere",
+   "Successive trophic levels"
+  ],
+  "answer": "D",
+  "explanation": "Example: DDT in food chains."
+ },
+ {
+  "id": "UPSC-GS-114",
+  "subject": "upsc_gs",
+  "section": "Environment & Ecology",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The Chipko Movement is associated with",
+  "options": [
+   "Medha Patkar",
+   "Baba Amte",
+   "Anna Hazare",
+   "Sunderlal Bahuguna"
+  ],
+  "answer": "D",
+  "explanation": "A forest-protection movement in the Himalayas."
+ },
+ {
+  "id": "UPSC-GS-115",
+  "subject": "upsc_gs",
+  "section": "Environment & Ecology",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The ozone layer is found in the",
+  "options": [
+   "Troposphere",
+   "Mesosphere",
+   "Thermosphere",
+   "Stratosphere"
+  ],
+  "answer": "D",
+  "explanation": "It absorbs UV radiation."
+ },
+ {
+  "id": "UPSC-GS-116",
+  "subject": "upsc_gs",
+  "section": "Environment & Ecology",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The energy transferred from one trophic level to the next is approximately",
+  "options": [
+   "10%",
+   "90%",
+   "25%",
+   "50%"
+  ],
+  "answer": "A",
+  "explanation": "Lindeman's ten percent law."
+ },
+ {
+  "id": "UPSC-GS-117",
+  "subject": "upsc_gs",
+  "section": "Environment & Ecology",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Cheetahs were reintroduced to India in 2022 at",
+  "options": [
+   "Gir",
+   "Kaziranga",
+   "Ranthambore",
+   "Kuno National Park"
+  ],
+  "answer": "D",
+  "explanation": "In Madhya Pradesh, brought from Namibia."
+ },
+ {
+  "id": "UPSC-GS-118",
+  "subject": "upsc_gs",
+  "section": "Environment & Ecology",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The National Green Tribunal was established in",
+  "options": [
+   "2015",
+   "2000",
+   "2010",
+   "2005"
+  ],
+  "answer": "C",
+  "explanation": "Under the NGT Act, 2010."
+ },
+ {
+  "id": "UPSC-GS-119",
+  "subject": "upsc_gs",
+  "section": "General Science",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The pigment responsible for photosynthesis is",
+  "options": [
+   "Anthocyanin",
+   "Xanthophyll",
+   "Carotene",
+   "Chlorophyll"
+  ],
+  "answer": "D",
+  "explanation": "Present in chloroplasts."
+ },
+ {
+  "id": "UPSC-GS-120",
+  "subject": "upsc_gs",
+  "section": "General Science",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Deficiency of Vitamin C causes",
+  "options": [
+   "Beriberi",
+   "Pellagra",
+   "Rickets",
+   "Scurvy"
+  ],
+  "answer": "D",
+  "explanation": "Rickets: Vitamin D; Beriberi: B1."
+ },
+ {
+  "id": "UPSC-GS-121",
+  "subject": "upsc_gs",
+  "section": "General Science",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Insulin is secreted by the",
+  "options": [
+   "Pituitary",
+   "Liver",
+   "Thyroid",
+   "Pancreas"
+  ],
+  "answer": "D",
+  "explanation": "By beta cells of the islets of Langerhans."
+ },
+ {
+  "id": "UPSC-GS-122",
+  "subject": "upsc_gs",
+  "section": "General Science",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Goitre is caused by deficiency of",
+  "options": [
+   "Calcium",
+   "Iodine",
+   "Iron",
+   "Zinc"
+  ],
+  "answer": "B",
+  "explanation": "Thyroid hormone needs iodine."
+ },
+ {
+  "id": "UPSC-GS-123",
+  "subject": "upsc_gs",
+  "section": "General Science",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Malaria is caused by",
+  "options": [
+   "Fungus",
+   "Plasmodium",
+   "Bacteria",
+   "Virus"
+  ],
+  "answer": "B",
+  "explanation": "Transmitted by female Anopheles."
+ },
+ {
+  "id": "UPSC-GS-124",
+  "subject": "upsc_gs",
+  "section": "General Science",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The structure of DNA was proposed by",
+  "options": [
+   "Lamarck",
+   "Mendel",
+   "Darwin",
+   "Watson and Crick"
+  ],
+  "answer": "D",
+  "explanation": "In 1953."
+ },
+ {
+  "id": "UPSC-GS-125",
+  "subject": "upsc_gs",
+  "section": "General Science",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Brass is an alloy of",
+  "options": [
+   "Lead and tin",
+   "Iron and carbon",
+   "Copper and zinc",
+   "Copper and tin"
+  ],
+  "answer": "C",
+  "explanation": "Bronze is copper and tin."
+ },
+ {
+  "id": "UPSC-GS-126",
+  "subject": "upsc_gs",
+  "section": "General Science",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Optical fibres work on the principle of",
+  "options": [
+   "Dispersion",
+   "Refraction only",
+   "Diffraction",
+   "Total internal reflection"
+  ],
+  "answer": "D",
+  "explanation": "Light is guided inside the core."
+ },
+ {
+  "id": "UPSC-GS-127",
+  "subject": "upsc_gs",
+  "section": "General Science",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Sound travels fastest in",
+  "options": [
+   "Gases",
+   "Liquids",
+   "Vacuum",
+   "Solids"
+  ],
+  "answer": "D",
+  "explanation": "It cannot travel in vacuum."
+ },
+ {
+  "id": "UPSC-GS-128",
+  "subject": "upsc_gs",
+  "section": "General Science",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The escape velocity from the Earth's surface is about",
+  "options": [
+   "7.9 km/s",
+   "3 km/s",
+   "11.2 km/s",
+   "9.8 km/s"
+  ],
+  "answer": "C",
+  "explanation": "Orbital velocity near the surface is about 7.9 km/s."
+ },
+ {
+  "id": "UPSC-GS-129",
+  "subject": "upsc_gs",
+  "section": "General Science",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Nuclear fusion takes place in the",
+  "options": [
+   "Nuclear reactor",
+   "Atom bomb",
+   "Sun",
+   "Earth's core"
+  ],
+  "answer": "C",
+  "explanation": "Hydrogen nuclei fuse to form helium."
+ },
+ {
+  "id": "UPSC-GS-130",
+  "subject": "upsc_gs",
+  "section": "General Science",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The unit of electric power is the",
+  "options": [
+   "Ampere",
+   "Volt",
+   "Watt",
+   "Joule"
+  ],
+  "answer": "C",
+  "explanation": "1 W = 1 J/s."
+ },
+ {
+  "id": "UPSC-GS-131",
+  "subject": "upsc_gs",
+  "section": "General Science",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Which gas is most abundant in the Sun?",
+  "options": [
+   "Hydrogen",
+   "Oxygen",
+   "Helium",
+   "Carbon"
+  ],
+  "answer": "A",
+  "explanation": "About 70% hydrogen."
+ },
+ {
+  "id": "UPSC-GS-132",
+  "subject": "upsc_gs",
+  "section": "General Science",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Rusting of iron requires",
+  "options": [
+   "Carbon dioxide only",
+   "Only oxygen",
+   "Oxygen and moisture",
+   "Only water"
+  ],
+  "answer": "C",
+  "explanation": "Iron oxide forms."
+ },
+ {
+  "id": "UPSC-ST-001",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The Harappan civilisation used iron extensively.\n2. Lothal and Dholavira are Harappan sites in Gujarat.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "B",
+  "explanation": "Harappans used copper and bronze, not iron."
+ },
+ {
+  "id": "UPSC-ST-002",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. Ashoka's Dhamma was a new religion.\n2. Rock Edict XIII refers to the Kalinga war.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "B",
+  "explanation": "Dhamma was a code of conduct, not a new religion."
+ },
+ {
+  "id": "UPSC-ST-003",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The Mauryan capital was Pataliputra.\n2. Kautilya was the court scholar of Ashoka.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Kautilya served Chandragupta Maurya."
+ },
+ {
+  "id": "UPSC-ST-004",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The Gupta period saw widespread issue of gold coins.\n2. The Gupta empire was founded by Chandragupta II.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Sri Gupta founded the dynasty; Chandragupta I expanded it."
+ },
+ {
+  "id": "UPSC-ST-005",
+  "subject": "upsc_gs",
+  "section": "Ancient History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The Vedic Sabha and Samiti were assemblies.\n2. The Rigveda was composed after the Atharvaveda.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "The Rigveda is the oldest."
+ },
+ {
+  "id": "UPSC-ST-006",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. Akbar abolished the jizya.\n2. Aurangzeb founded the Mughal empire.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Akbar abolished jizya in 1564; Babur founded the empire."
+ },
+ {
+  "id": "UPSC-ST-007",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. Sher Shah introduced the silver rupiya.\n2. Alauddin Khilji built Qutb Minar.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Qutbuddin Aibak began and Iltutmish completed the Qutb Minar."
+ },
+ {
+  "id": "UPSC-ST-008",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The Bhakti saint Kabir criticised idol worship.\n2. Guru Nanak was a Chishti saint.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Guru Nanak founded Sikhism."
+ },
+ {
+  "id": "UPSC-ST-009",
+  "subject": "upsc_gs",
+  "section": "Medieval History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The Delhi Sultanate had the iqta system.\n2. Krishnadevaraya was a Mughal emperor.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Krishnadevaraya ruled Vijayanagara."
+ },
+ {
+  "id": "UPSC-ST-010",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The Permanent Settlement was started in 1793.\n2. The Mahalwari system was introduced in Bengal.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Mahalwari was in the North-Western Provinces and Punjab."
+ },
+ {
+  "id": "UPSC-ST-011",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The Revolt of 1857 started at Meerut.\n2. Rani Lakshmibai was from Awadh.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "She was the Rani of Jhansi."
+ },
+ {
+  "id": "UPSC-ST-012",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The Indian Councils Act 1909 introduced separate electorates for Muslims.\n2. The Government of India Act 1858 created the post of Governor-General.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "The 1858 Act made the Governor-General the Viceroy and ended Company rule."
+ },
+ {
+  "id": "UPSC-ST-013",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The Rowlatt Act (1919) allowed detention without trial.\n2. The Poona Pact was between Gandhi and Jinnah.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "The Poona Pact (1932) was between Gandhi and Ambedkar."
+ },
+ {
+  "id": "UPSC-ST-014",
+  "subject": "upsc_gs",
+  "section": "Modern History",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The Swadeshi movement followed the Partition of Bengal.\n2. Dandi March was undertaken to oppose the Rowlatt Act.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Dandi March (1930) was for the salt law."
+ },
+ {
+  "id": "UPSC-ST-015",
+  "subject": "upsc_gs",
+  "section": "Indian Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The Aravallis are among the oldest fold mountains in the world.\n2. The Himalayas are older than the Aravallis.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "The Himalayas are young fold mountains."
+ },
+ {
+  "id": "UPSC-ST-016",
+  "subject": "upsc_gs",
+  "section": "Indian Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The Ganga is formed at Devprayag.\n2. The Narmada flows into the Bay of Bengal.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Narmada flows west into the Arabian Sea."
+ },
+ {
+  "id": "UPSC-ST-017",
+  "subject": "upsc_gs",
+  "section": "Indian Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. Delhi receives most of its rainfall from the south-west monsoon.\n2. Chennai receives most rainfall from the south-west monsoon.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Chennai gets most rain from the north-east monsoon (Oct-Dec)."
+ },
+ {
+  "id": "UPSC-ST-018",
+  "subject": "upsc_gs",
+  "section": "Indian Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. Kaveri river is perennial in its lower course because of both monsoons.\n2. Mahanadi flows into the Arabian Sea.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Mahanadi drains into the Bay of Bengal."
+ },
+ {
+  "id": "UPSC-ST-019",
+  "subject": "upsc_gs",
+  "section": "World Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The Earth's rotation causes day and night.\n2. The Earth's rotation causes the change of seasons.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Seasons arise from the tilt of the axis together with revolution; rotation causes day and night."
+ },
+ {
+  "id": "UPSC-ST-020",
+  "subject": "upsc_gs",
+  "section": "World Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. Granite is an igneous rock.\n2. Sandstone is an igneous rock.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Sandstone is sedimentary."
+ },
+ {
+  "id": "UPSC-ST-021",
+  "subject": "upsc_gs",
+  "section": "World Geography",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The Equator passes through Brazil.\n2. The Prime Meridian passes through Rome.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "It passes through Greenwich, London."
+ },
+ {
+  "id": "UPSC-ST-022",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The President can return a Bill (other than a Money Bill) for reconsideration.\n2. The President is elected directly by the people.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Elected by an electoral college."
+ },
+ {
+  "id": "UPSC-ST-023",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. A Money Bill can be rejected by the Rajya Sabha.\n2. The Rajya Sabha can delay a Money Bill by up to 14 days.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "B",
+  "explanation": "Rajya Sabha may only recommend changes within 14 days."
+ },
+ {
+  "id": "UPSC-ST-024",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The Vice-President is the ex-officio Chairman of the Rajya Sabha.\n2. The Speaker of the Lok Sabha is elected by the people.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "The Speaker is elected by the members of the Lok Sabha."
+ },
+ {
+  "id": "UPSC-ST-025",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The Directive Principles are enforceable by courts.\n2. Fundamental Rights are justiciable.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "B",
+  "explanation": "DPSPs are non-justiciable."
+ },
+ {
+  "id": "UPSC-ST-026",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. Article 21A provides the right to education for ages 6 to 14.\n2. The Preamble is a part of the Constitution as held in the Kesavananda Bharati case.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "C",
+  "explanation": "Both statements are correct."
+ },
+ {
+  "id": "UPSC-ST-027",
+  "subject": "upsc_gs",
+  "section": "Polity",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. The Governor of a state is appointed by the Chief Minister.\n2. The Governor is appointed by the President.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "B",
+  "explanation": "Article 155."
+ },
+ {
+  "id": "UPSC-ST-028",
+  "subject": "upsc_gs",
+  "section": "Economy",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. Repo rate is the rate at which RBI lends to commercial banks.\n2. A rise in CRR increases the money supply.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "A higher CRR reduces lendable funds."
+ },
+ {
+  "id": "UPSC-ST-029",
+  "subject": "upsc_gs",
+  "section": "Economy",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. GDP at factor cost = GDP at market price - indirect taxes + subsidies.\n2. Inflation measured by the CPI uses wholesale prices.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "CPI uses retail prices; WPI uses wholesale."
+ },
+ {
+  "id": "UPSC-ST-030",
+  "subject": "upsc_gs",
+  "section": "Economy",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. India follows a mixed economy.\n2. India's currency is fully convertible on the capital account.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Capital account convertibility is only partial."
+ },
+ {
+  "id": "UPSC-ST-031",
+  "subject": "upsc_gs",
+  "section": "Environment & Ecology",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. Carbon dioxide is a greenhouse gas.\n2. Ozone depletion is the main cause of global warming.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Global warming is mainly due to greenhouse gases."
+ },
+ {
+  "id": "UPSC-ST-032",
+  "subject": "upsc_gs",
+  "section": "Environment & Ecology",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. Tigers are listed under Schedule I of the Wildlife Protection Act.\n2. Project Tiger was launched in 1993.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Project Tiger began in 1973."
+ },
+ {
+  "id": "UPSC-ST-033",
+  "subject": "upsc_gs",
+  "section": "Environment & Ecology",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. Mangroves are found in the Sundarbans.\n2. Coral reefs are found in the Thar desert.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Coral reefs are marine."
+ },
+ {
+  "id": "UPSC-ST-034",
+  "subject": "upsc_gs",
+  "section": "General Science",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. Sound waves are longitudinal waves.\n2. Light waves need a medium to travel.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Light can travel through vacuum."
+ },
+ {
+  "id": "UPSC-ST-035",
+  "subject": "upsc_gs",
+  "section": "General Science",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. Red blood cells carry oxygen.\n2. Platelets help in oxygen transport.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Platelets help in clotting."
+ },
+ {
+  "id": "UPSC-ST-036",
+  "subject": "upsc_gs",
+  "section": "General Science",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. Acids turn blue litmus red.\n2. Bases turn red litmus blue.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "C",
+  "explanation": "Both are correct."
+ },
+ {
+  "id": "UPSC-ST-037",
+  "subject": "upsc_gs",
+  "section": "General Science",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Consider the following statements:\n1. Isotopes have the same atomic number.\n2. Isotopes have the same mass number.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": "A",
+  "explanation": "Isotopes differ in mass number."
+ },
+ {
+  "id": "UPSC-CS-001",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A town's population of 80000 increases by 10% in one year and then decreases by 20% in the next. The population after two years is",
+  "options": [
+   "73400",
+   "70400",
+   "68400",
+   "72000"
+  ],
+  "answer": "B",
+  "explanation": "80000 x 110/100 x 80/100 = 70400."
+ },
+ {
+  "id": "UPSC-CS-002",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A town's population of 50000 increases by 20% in one year and then decreases by 10% in the next. The population after two years is",
+  "options": [
+   "54000",
+   "57000",
+   "52000",
+   "55600"
+  ],
+  "answer": "A",
+  "explanation": "50000 x 120/100 x 90/100 = 54000."
+ },
+ {
+  "id": "UPSC-CS-003",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A town's population of 120000 increases by 25% in one year and then decreases by 20% in the next. The population after two years is",
+  "options": [
+   "118000",
+   "120000",
+   "123000",
+   "121600"
+  ],
+  "answer": "B",
+  "explanation": "120000 x 125/100 x 80/100 = 120000."
+ },
+ {
+  "id": "UPSC-CS-004",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A town's population of 60000 increases by 50% in one year and then decreases by 20% in the next. The population after two years is",
+  "options": [
+   "73600",
+   "70000",
+   "75000",
+   "72000"
+  ],
+  "answer": "D",
+  "explanation": "60000 x 150/100 x 80/100 = 72000."
+ },
+ {
+  "id": "UPSC-CS-005",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A, B and C can complete a work alone in 12, 15 and 20 days. Working together they will finish it in (days)",
+  "options": [
+   "5",
+   "8",
+   "4",
+   "7"
+  ],
+  "answer": "A",
+  "explanation": "Rates add: 1/12+1/15+1/20; time = 5 days."
+ },
+ {
+  "id": "UPSC-CS-006",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A, B and C can complete a work alone in 10, 15 and 30 days. Working together they will finish it in (days)",
+  "options": [
+   "7",
+   "4",
+   "8",
+   "5"
+  ],
+  "answer": "D",
+  "explanation": "Rates add: 1/10+1/15+1/30; time = 5 days."
+ },
+ {
+  "id": "UPSC-CS-007",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A, B and C can complete a work alone in 20, 30 and 60 days. Working together they will finish it in (days)",
+  "options": [
+   "10",
+   "9",
+   "12",
+   "13"
+  ],
+  "answer": "A",
+  "explanation": "Rates add: 1/20+1/30+1/60; time = 10 days."
+ },
+ {
+  "id": "UPSC-CS-008",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A, B and C can complete a work alone in 8, 12 and 24 days. Working together they will finish it in (days)",
+  "options": [
+   "7",
+   "3",
+   "4",
+   "6"
+  ],
+  "answer": "C",
+  "explanation": "Rates add: 1/8+1/12+1/24; time = 4 days."
+ },
+ {
+  "id": "UPSC-CS-009",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A car covers a distance at 40 km/h and returns at 60 km/h. The average speed for the round trip (km/h) is",
+  "options": [
+   "54",
+   "48",
+   "45",
+   "52"
+  ],
+  "answer": "B",
+  "explanation": "2ab/(a+b) = 48."
+ },
+ {
+  "id": "UPSC-CS-010",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A car covers a distance at 30 km/h and returns at 45 km/h. The average speed for the round trip (km/h) is",
+  "options": [
+   "42",
+   "40",
+   "33",
+   "36"
+  ],
+  "answer": "D",
+  "explanation": "2ab/(a+b) = 36."
+ },
+ {
+  "id": "UPSC-CS-011",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A car covers a distance at 60 km/h and returns at 90 km/h. The average speed for the round trip (km/h) is",
+  "options": [
+   "72",
+   "69",
+   "76",
+   "78"
+  ],
+  "answer": "A",
+  "explanation": "2ab/(a+b) = 72."
+ },
+ {
+  "id": "UPSC-CS-012",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A car covers a distance at 50 km/h and returns at 75 km/h. The average speed for the round trip (km/h) is",
+  "options": [
+   "57",
+   "60",
+   "64",
+   "66"
+  ],
+  "answer": "B",
+  "explanation": "2ab/(a+b) = 60."
+ },
+ {
+  "id": "UPSC-CS-013",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A car covers a distance at 36 km/h and returns at 60 km/h. The average speed for the round trip (km/h) is",
+  "options": [
+   "45",
+   "49",
+   "51",
+   "42"
+  ],
+  "answer": "A",
+  "explanation": "2ab/(a+b) = 45."
+ },
+ {
+  "id": "UPSC-CS-014",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A car covers a distance at 24 km/h and returns at 40 km/h. The average speed for the round trip (km/h) is",
+  "options": [
+   "36",
+   "30",
+   "34",
+   "27"
+  ],
+  "answer": "B",
+  "explanation": "2ab/(a+b) = 30."
+ },
+ {
+  "id": "UPSC-CS-015",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A 200 m long train at 72 km/h crosses a 300 m long bridge in how many seconds?",
+  "options": [
+   "33",
+   "25",
+   "30",
+   "22"
+  ],
+  "answer": "B",
+  "explanation": "(200+300) m at 72 x 5/18 m/s = 25 s."
+ },
+ {
+  "id": "UPSC-CS-016",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A 180 m long train at 90 km/h crosses a 270 m long bridge in how many seconds?",
+  "options": [
+   "18",
+   "15",
+   "26",
+   "23"
+  ],
+  "answer": "A",
+  "explanation": "(180+270) m at 90 x 5/18 m/s = 18 s."
+ },
+ {
+  "id": "UPSC-CS-017",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A 240 m long train at 108 km/h crosses a 360 m long bridge in how many seconds?",
+  "options": [
+   "17",
+   "20",
+   "25",
+   "28"
+  ],
+  "answer": "B",
+  "explanation": "(240+360) m at 108 x 5/18 m/s = 20 s."
+ },
+ {
+  "id": "UPSC-CS-018",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The difference between compound and simple interest on Rs 5000 for 2 years at 10% p.a. is Rs",
+  "options": [
+   "78",
+   "37.5",
+   "60",
+   "50"
+  ],
+  "answer": "D",
+  "explanation": "P(R/100)^2 = 50."
+ },
+ {
+  "id": "UPSC-CS-019",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The difference between compound and simple interest on Rs 8000 for 2 years at 5% p.a. is Rs",
+  "options": [
+   "15",
+   "20",
+   "24",
+   "33"
+  ],
+  "answer": "B",
+  "explanation": "P(R/100)^2 = 20."
+ },
+ {
+  "id": "UPSC-CS-020",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The difference between compound and simple interest on Rs 10000 for 2 years at 20% p.a. is Rs",
+  "options": [
+   "300",
+   "480",
+   "603",
+   "400"
+  ],
+  "answer": "D",
+  "explanation": "P(R/100)^2 = 400."
+ },
+ {
+  "id": "UPSC-CS-021",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The difference between compound and simple interest on Rs 20000 for 2 years at 10% p.a. is Rs",
+  "options": [
+   "200",
+   "240",
+   "303",
+   "150"
+  ],
+  "answer": "A",
+  "explanation": "P(R/100)^2 = 200."
+ },
+ {
+  "id": "UPSC-CS-022",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The difference between compound and simple interest on Rs 4000 for 2 years at 25% p.a. is Rs",
+  "options": [
+   "250",
+   "300",
+   "378",
+   "187.5"
+  ],
+  "answer": "A",
+  "explanation": "P(R/100)^2 = 250."
+ },
+ {
+  "id": "UPSC-CS-023",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "If A's income is 25% more than B's, B's income is what percent less than A's?",
+  "options": [
+   "15",
+   "27",
+   "24",
+   "20"
+  ],
+  "answer": "D",
+  "explanation": "x/(100+x) x 100 = 20%."
+ },
+ {
+  "id": "UPSC-CS-024",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "If A's income is 50% more than B's, B's income is what percent less than A's?",
+  "options": [
+   "37.33",
+   "28.33",
+   "33.33",
+   "40.33"
+  ],
+  "answer": "C",
+  "explanation": "x/(100+x) x 100 = 33.33%."
+ },
+ {
+  "id": "UPSC-CS-025",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "If A's income is 100% more than B's, B's income is what percent less than A's?",
+  "options": [
+   "45",
+   "50",
+   "57",
+   "54"
+  ],
+  "answer": "B",
+  "explanation": "x/(100+x) x 100 = 50%."
+ },
+ {
+  "id": "UPSC-CS-026",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "If A's income is 150% more than B's, B's income is what percent less than A's?",
+  "options": [
+   "55",
+   "60",
+   "64",
+   "67"
+  ],
+  "answer": "B",
+  "explanation": "x/(100+x) x 100 = 60%."
+ },
+ {
+  "id": "UPSC-CS-027",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "If A's income is 300% more than B's, B's income is what percent less than A's?",
+  "options": [
+   "75",
+   "82",
+   "70",
+   "79"
+  ],
+  "answer": "A",
+  "explanation": "x/(100+x) x 100 = 75%."
+ },
+ {
+  "id": "UPSC-CS-028",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Rs 160 is divided between A and B in the ratio 3:5. A's share is Rs",
+  "options": [
+   "75",
+   "40",
+   "90",
+   "60"
+  ],
+  "answer": "D",
+  "explanation": "160/8 x 3 = 60."
+ },
+ {
+  "id": "UPSC-CS-029",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Rs 270 is divided between A and B in the ratio 2:7. A's share is Rs",
+  "options": [
+   "40",
+   "75",
+   "60",
+   "90"
+  ],
+  "answer": "C",
+  "explanation": "270/9 x 2 = 60."
+ },
+ {
+  "id": "UPSC-CS-030",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Rs 180 is divided between A and B in the ratio 4:5. A's share is Rs",
+  "options": [
+   "80",
+   "60",
+   "95",
+   "110"
+  ],
+  "answer": "A",
+  "explanation": "180/9 x 4 = 80."
+ },
+ {
+  "id": "UPSC-CS-031",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Rs 260 is divided between A and B in the ratio 5:8. A's share is Rs",
+  "options": [
+   "130",
+   "115",
+   "100",
+   "80"
+  ],
+  "answer": "C",
+  "explanation": "260/13 x 5 = 100."
+ },
+ {
+  "id": "UPSC-CS-032",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Rs 200 is divided between A and B in the ratio 7:3. A's share is Rs",
+  "options": [
+   "120",
+   "155",
+   "140",
+   "170"
+  ],
+  "answer": "C",
+  "explanation": "200/10 x 7 = 140."
+ },
+ {
+  "id": "UPSC-CS-033",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The average of 10 numbers is 25. If 18 is replaced by 48, the new average is",
+  "options": [
+   "31",
+   "28",
+   "26",
+   "29"
+  ],
+  "answer": "B",
+  "explanation": "25 + (48-18)/10 = 28."
+ },
+ {
+  "id": "UPSC-CS-034",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The average of 8 numbers is 30. If 22 is replaced by 54, the new average is",
+  "options": [
+   "34",
+   "35",
+   "32",
+   "37"
+  ],
+  "answer": "A",
+  "explanation": "30 + (54-22)/8 = 34."
+ },
+ {
+  "id": "UPSC-CS-035",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The average of 12 numbers is 40. If 25 is replaced by 85, the new average is",
+  "options": [
+   "46",
+   "45",
+   "48",
+   "43"
+  ],
+  "answer": "B",
+  "explanation": "40 + (85-25)/12 = 45."
+ },
+ {
+  "id": "UPSC-CS-036",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The average of 15 numbers is 24. If 36 is replaced by 66, the new average is",
+  "options": [
+   "26",
+   "29",
+   "27",
+   "24"
+  ],
+  "answer": "A",
+  "explanation": "24 + (66-36)/15 = 26."
+ },
+ {
+  "id": "UPSC-CS-037",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The smallest number which leaves remainder 7 when divided by 12, 15 and 20 is",
+  "options": [
+   "77",
+   "67",
+   "127",
+   "37"
+  ],
+  "answer": "B",
+  "explanation": "LCM = 60; answer = 60+7."
+ },
+ {
+  "id": "UPSC-CS-038",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The smallest number which leaves remainder 5 when divided by 16, 24 and 36 is",
+  "options": [
+   "149",
+   "77",
+   "293",
+   "159"
+  ],
+  "answer": "A",
+  "explanation": "LCM = 144; answer = 144+5."
+ },
+ {
+  "id": "UPSC-CS-039",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The smallest number which leaves remainder 3 when divided by 8, 12 and 18 is",
+  "options": [
+   "75",
+   "147",
+   "85",
+   "39"
+  ],
+  "answer": "A",
+  "explanation": "LCM = 72; answer = 72+3."
+ },
+ {
+  "id": "UPSC-CS-040",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The smallest number which leaves remainder 4 when divided by 10, 15 and 25 is",
+  "options": [
+   "164",
+   "154",
+   "304",
+   "79"
+  ],
+  "answer": "B",
+  "explanation": "LCM = 150; answer = 150+4."
+ },
+ {
+  "id": "UPSC-CS-041",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The unit digit of 7^123 is",
+  "options": [
+   "2",
+   "0",
+   "1",
+   "3"
+  ],
+  "answer": "D",
+  "explanation": "Use the cycle of unit digits."
+ },
+ {
+  "id": "UPSC-CS-042",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The unit digit of 3^94 is",
+  "options": [
+   "9",
+   "2",
+   "1",
+   "0"
+  ],
+  "answer": "A",
+  "explanation": "Use the cycle of unit digits."
+ },
+ {
+  "id": "UPSC-CS-043",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The unit digit of 13^77 is",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "0"
+  ],
+  "answer": "C",
+  "explanation": "Use the cycle of unit digits."
+ },
+ {
+  "id": "UPSC-CS-044",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The unit digit of 9^101 is",
+  "options": [
+   "1",
+   "9",
+   "0",
+   "2"
+  ],
+  "answer": "B",
+  "explanation": "Use the cycle of unit digits."
+ },
+ {
+  "id": "UPSC-CS-045",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The volume of a cylinder of radius 7 cm and height 10 cm (pi = 22/7) is (cm^3)",
+  "options": [
+   "1496",
+   "1540",
+   "1606",
+   "1694"
+  ],
+  "answer": "B",
+  "explanation": "pi r^2 h = 1540."
+ },
+ {
+  "id": "UPSC-CS-046",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The volume of a cylinder of radius 14 cm and height 5 cm (pi = 22/7) is (cm^3)",
+  "options": [
+   "3080",
+   "3146",
+   "3234",
+   "3036"
+  ],
+  "answer": "A",
+  "explanation": "pi r^2 h = 3080."
+ },
+ {
+  "id": "UPSC-CS-047",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The volume of a cylinder of radius 21 cm and height 4 cm (pi = 22/7) is (cm^3)",
+  "options": [
+   "5544",
+   "5500",
+   "5610",
+   "5698"
+  ],
+  "answer": "A",
+  "explanation": "pi r^2 h = 5544."
+ },
+ {
+  "id": "UPSC-CS-048",
+  "subject": "upsc_csat",
+  "section": "Quantitative Aptitude",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The volume of a cylinder of radius 7 cm and height 15 cm (pi = 22/7) is (cm^3)",
+  "options": [
+   "2310",
+   "2464",
+   "2376",
+   "2266"
+  ],
+  "answer": "A",
+  "explanation": "pi r^2 h = 2310."
+ },
+ {
+  "id": "UPSC-CS-049",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "In how many ways can a committee of 2 be chosen from 5 people?",
+  "options": [
+   "10",
+   "7",
+   "17",
+   "14"
+  ],
+  "answer": "A",
+  "explanation": "C(5,2) = 10."
+ },
+ {
+  "id": "UPSC-CS-050",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "In how many ways can a committee of 3 be chosen from 6 people?",
+  "options": [
+   "20",
+   "24",
+   "27",
+   "17"
+  ],
+  "answer": "A",
+  "explanation": "C(6,3) = 20."
+ },
+ {
+  "id": "UPSC-CS-051",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "In how many ways can a committee of 2 be chosen from 7 people?",
+  "options": [
+   "28",
+   "25",
+   "21",
+   "18"
+  ],
+  "answer": "C",
+  "explanation": "C(7,2) = 21."
+ },
+ {
+  "id": "UPSC-CS-052",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "In how many ways can a committee of 3 be chosen from 8 people?",
+  "options": [
+   "63",
+   "53",
+   "56",
+   "60"
+  ],
+  "answer": "C",
+  "explanation": "C(8,3) = 56."
+ },
+ {
+  "id": "UPSC-CS-053",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "In how many ways can a committee of 2 be chosen from 10 people?",
+  "options": [
+   "52",
+   "49",
+   "42",
+   "45"
+  ],
+  "answer": "D",
+  "explanation": "C(10,2) = 45."
+ },
+ {
+  "id": "UPSC-CS-054",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "In how many ways can a committee of 4 be chosen from 9 people?",
+  "options": [
+   "126",
+   "133",
+   "130",
+   "123"
+  ],
+  "answer": "A",
+  "explanation": "C(9,4) = 126."
+ },
+ {
+  "id": "UPSC-CS-055",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The number of different arrangements of the letters of the word CAT is",
+  "options": [
+   "12",
+   "6",
+   "18",
+   "4"
+  ],
+  "answer": "B",
+  "explanation": "3! divided by factorials of repeated letters = 6."
+ },
+ {
+  "id": "UPSC-CS-056",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The number of different arrangements of the letters of the word TEA is",
+  "options": [
+   "18",
+   "6",
+   "4",
+   "12"
+  ],
+  "answer": "B",
+  "explanation": "3! divided by factorials of repeated letters = 6."
+ },
+ {
+  "id": "UPSC-CS-057",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The number of different arrangements of the letters of the word BOOK is",
+  "options": [
+   "10",
+   "18",
+   "12",
+   "24"
+  ],
+  "answer": "C",
+  "explanation": "4! divided by factorials of repeated letters = 12."
+ },
+ {
+  "id": "UPSC-CS-058",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The number of different arrangements of the letters of the word LEVEL is",
+  "options": [
+   "30",
+   "36",
+   "42",
+   "28"
+  ],
+  "answer": "A",
+  "explanation": "5! divided by factorials of repeated letters = 30."
+ },
+ {
+  "id": "UPSC-CS-059",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The number of different arrangements of the letters of the word APPLE is",
+  "options": [
+   "60",
+   "72",
+   "58",
+   "66"
+  ],
+  "answer": "A",
+  "explanation": "5! divided by factorials of repeated letters = 60."
+ },
+ {
+  "id": "UPSC-CS-060",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The number of different arrangements of the letters of the word DELHI is",
+  "options": [
+   "126",
+   "120",
+   "132",
+   "118"
+  ],
+  "answer": "B",
+  "explanation": "5! divided by factorials of repeated letters = 120."
+ },
+ {
+  "id": "UPSC-CS-061",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The number of different arrangements of the letters of the word INDIA is",
+  "options": [
+   "60",
+   "58",
+   "66",
+   "72"
+  ],
+  "answer": "A",
+  "explanation": "5! divided by factorials of repeated letters = 60."
+ },
+ {
+  "id": "UPSC-CS-062",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The number of different arrangements of the letters of the word PAPER is",
+  "options": [
+   "72",
+   "66",
+   "58",
+   "60"
+  ],
+  "answer": "D",
+  "explanation": "5! divided by factorials of repeated letters = 60."
+ },
+ {
+  "id": "UPSC-CS-063",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The probability of getting exactly one head when two fair coins are tossed is",
+  "options": [
+   "1/8",
+   "5/8",
+   "1/4",
+   "1/2"
+  ],
+  "answer": "D",
+  "explanation": "2/4."
+ },
+ {
+  "id": "UPSC-CS-064",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The probability of getting exactly two heads when three fair coins are tossed is",
+  "options": [
+   "5/8",
+   "1/8",
+   "1/4",
+   "3/8"
+  ],
+  "answer": "D",
+  "explanation": "3/8."
+ },
+ {
+  "id": "UPSC-CS-065",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Two fair dice are thrown. The probability that the sum is 7 is",
+  "options": [
+   "7/36",
+   "1/6",
+   "5/36",
+   "1/9"
+  ],
+  "answer": "B",
+  "explanation": "6 favourable out of 36."
+ },
+ {
+  "id": "UPSC-CS-066",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Two fair dice are thrown. The probability that the sum is 8 is",
+  "options": [
+   "5/36",
+   "6/36",
+   "1/9",
+   "4/36"
+  ],
+  "answer": "A",
+  "explanation": "5 favourable out of 36."
+ },
+ {
+  "id": "UPSC-CS-067",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Two fair dice are thrown. The probability that the sum is 9 is",
+  "options": [
+   "3/36",
+   "1/9",
+   "1/12",
+   "5/36"
+  ],
+  "answer": "B",
+  "explanation": "4 favourable out of 36."
+ },
+ {
+  "id": "UPSC-CS-068",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Two fair dice are thrown. The probability that the sum is 10 is",
+  "options": [
+   "2/36",
+   "1/12",
+   "1/9",
+   "4/36"
+  ],
+  "answer": "B",
+  "explanation": "3 favourable out of 36."
+ },
+ {
+  "id": "UPSC-CS-069",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Two fair dice are thrown. The probability that the sum is 6 is",
+  "options": [
+   "4/36",
+   "1/9",
+   "5/36",
+   "6/36"
+  ],
+  "answer": "C",
+  "explanation": "5 favourable out of 36."
+ },
+ {
+  "id": "UPSC-CS-070",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A bag has 5 red and 3 blue balls. Two are drawn without replacement. The probability both are red is",
+  "options": [
+   "6/14",
+   "5/14",
+   "5/8",
+   "5/17"
+  ],
+  "answer": "B",
+  "explanation": "C(5,2)/C(8,2) = 5/14."
+ },
+ {
+  "id": "UPSC-CS-071",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A bag has 6 red and 4 blue balls. Two are drawn without replacement. The probability both are red is",
+  "options": [
+   "1/3",
+   "1/6",
+   "6/10",
+   "2/3"
+  ],
+  "answer": "A",
+  "explanation": "C(6,2)/C(10,2) = 1/3."
+ },
+ {
+  "id": "UPSC-CS-072",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A bag has 4 red and 4 blue balls. Two are drawn without replacement. The probability both are red is",
+  "options": [
+   "3/17",
+   "4/14",
+   "4/8",
+   "3/14"
+  ],
+  "answer": "D",
+  "explanation": "C(4,2)/C(8,2) = 3/14."
+ },
+ {
+  "id": "UPSC-CS-073",
+  "subject": "upsc_csat",
+  "section": "Permutation & Probability",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A bag has 7 red and 3 blue balls. Two are drawn without replacement. The probability both are red is",
+  "options": [
+   "7/15",
+   "7/18",
+   "7/10",
+   "8/15"
+  ],
+  "answer": "A",
+  "explanation": "C(7,2)/C(10,2) = 7/15."
+ },
+ {
+  "id": "UPSC-CS-074",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Find the next term: 7, 12, 19, 28, 39, ?",
+  "options": [
+   "57",
+   "49",
+   "52",
+   "54"
+  ],
+  "answer": "C",
+  "explanation": "n^2 + 3."
+ },
+ {
+  "id": "UPSC-CS-075",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Find the next term: 8, 13, 20, 29, 40, ?",
+  "options": [
+   "55",
+   "50",
+   "58",
+   "53"
+  ],
+  "answer": "D",
+  "explanation": "n^2 + 4."
+ },
+ {
+  "id": "UPSC-CS-076",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Find the next term: 9, 14, 21, 30, 41, ?",
+  "options": [
+   "54",
+   "59",
+   "56",
+   "51"
+  ],
+  "answer": "A",
+  "explanation": "n^2 + 5."
+ },
+ {
+  "id": "UPSC-CS-077",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Find the next term: 10, 15, 22, 31, 42, ?",
+  "options": [
+   "52",
+   "57",
+   "55",
+   "60"
+  ],
+  "answer": "C",
+  "explanation": "n^2 + 6."
+ },
+ {
+  "id": "UPSC-CS-078",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Find the next term: 11, 16, 23, 32, 43, ?",
+  "options": [
+   "56",
+   "58",
+   "53",
+   "61"
+  ],
+  "answer": "A",
+  "explanation": "n^2 + 7."
+ },
+ {
+  "id": "UPSC-CS-079",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Find the next term: 2, 5, 11, 23, 47, ?",
+  "options": [
+   "95",
+   "100",
+   "92",
+   "97"
+  ],
+  "answer": "A",
+  "explanation": "Each term = 2 x previous + 1."
+ },
+ {
+  "id": "UPSC-CS-080",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Find the next term: 3, 7, 15, 31, 63, ?",
+  "options": [
+   "132",
+   "129",
+   "127",
+   "124"
+  ],
+  "answer": "C",
+  "explanation": "Each term = 2 x previous + 1."
+ },
+ {
+  "id": "UPSC-CS-081",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Find the next term: 4, 9, 19, 39, 79, ?",
+  "options": [
+   "159",
+   "164",
+   "156",
+   "161"
+  ],
+  "answer": "A",
+  "explanation": "Each term = 2 x previous + 1."
+ },
+ {
+  "id": "UPSC-CS-082",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Find the next term: 5, 11, 23, 47, 95, ?",
+  "options": [
+   "191",
+   "193",
+   "196",
+   "188"
+  ],
+  "answer": "A",
+  "explanation": "Each term = 2 x previous + 1."
+ },
+ {
+  "id": "UPSC-CS-083",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The angle between the hands of a clock at 3:40 is (degrees)",
+  "options": [
+   "115",
+   "130",
+   "150",
+   "140"
+  ],
+  "answer": "B",
+  "explanation": "|30h - 5.5m| = 130."
+ },
+ {
+  "id": "UPSC-CS-084",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The angle between the hands of a clock at 7:20 is (degrees)",
+  "options": [
+   "85",
+   "120",
+   "100",
+   "110"
+  ],
+  "answer": "C",
+  "explanation": "|30h - 5.5m| = 100."
+ },
+ {
+  "id": "UPSC-CS-085",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The angle between the hands of a clock at 10:10 is (degrees)",
+  "options": [
+   "135",
+   "125",
+   "115",
+   "100"
+  ],
+  "answer": "C",
+  "explanation": "|30h - 5.5m| = 115."
+ },
+ {
+  "id": "UPSC-CS-086",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The angle between the hands of a clock at 2:50 is (degrees)",
+  "options": [
+   "130",
+   "165",
+   "145",
+   "155"
+  ],
+  "answer": "C",
+  "explanation": "|30h - 5.5m| = 145."
+ },
+ {
+  "id": "UPSC-CS-087",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The angle between the hands of a clock at 9:35 is (degrees)",
+  "options": [
+   "87.5",
+   "97.5",
+   "62.5",
+   "77.5"
+  ],
+  "answer": "D",
+  "explanation": "|30h - 5.5m| = 77.5."
+ },
+ {
+  "id": "UPSC-CS-088",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The angle between the hands of a clock at 4:20 is (degrees)",
+  "options": [
+   "15",
+   "10",
+   "30",
+   "20"
+  ],
+  "answer": "B",
+  "explanation": "|30h - 5.5m| = 10."
+ },
+ {
+  "id": "UPSC-CS-089",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A man walks 9 km north, then 4 km east, then 6 km south. His distance from the starting point (km) is",
+  "options": [
+   "7",
+   "8",
+   "5",
+   "4"
+  ],
+  "answer": "C",
+  "explanation": "sqrt(3^2+4^2)."
+ },
+ {
+  "id": "UPSC-CS-090",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A man walks 12 km north, then 8 km east, then 6 km south. His distance from the starting point (km) is",
+  "options": [
+   "10",
+   "12",
+   "9",
+   "13"
+  ],
+  "answer": "A",
+  "explanation": "sqrt(6^2+8^2)."
+ },
+ {
+  "id": "UPSC-CS-091",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A man walks 11 km north, then 12 km east, then 6 km south. His distance from the starting point (km) is",
+  "options": [
+   "13",
+   "16",
+   "15",
+   "12"
+  ],
+  "answer": "A",
+  "explanation": "sqrt(5^2+12^2)."
+ },
+ {
+  "id": "UPSC-CS-092",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A man walks 15 km north, then 12 km east, then 6 km south. His distance from the starting point (km) is",
+  "options": [
+   "18",
+   "15",
+   "17",
+   "14"
+  ],
+  "answer": "B",
+  "explanation": "sqrt(9^2+12^2)."
+ },
+ {
+  "id": "UPSC-CS-093",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A man walks 14 km north, then 15 km east, then 6 km south. His distance from the starting point (km) is",
+  "options": [
+   "19",
+   "17",
+   "20",
+   "16"
+  ],
+  "answer": "B",
+  "explanation": "sqrt(8^2+15^2)."
+ },
+ {
+  "id": "UPSC-CS-094",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Statements: All engineers are graduates. Some graduates are teachers. Conclusions: I. Some engineers are teachers. II. Some teachers are graduates.",
+  "options": [
+   "Only I follows",
+   "Neither follows",
+   "Both follow",
+   "Only II follows"
+  ],
+  "answer": "D",
+  "explanation": "II is the converse of the second statement."
+ },
+ {
+  "id": "UPSC-CS-095",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Statements: No poet is a scientist. All scientists are thinkers. Conclusions: I. No poet is a thinker. II. Some thinkers are not poets.",
+  "options": [
+   "Only II follows",
+   "Both follow",
+   "Only I follows",
+   "Neither follows"
+  ],
+  "answer": "A",
+  "explanation": "Scientists are thinkers and not poets, so some thinkers are not poets."
+ },
+ {
+  "id": "UPSC-CS-096",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Pointing to a man, a woman said, 'He is the son of my mother's only son.' The man is the woman's",
+  "options": [
+   "Brother",
+   "Nephew",
+   "Son",
+   "Cousin"
+  ],
+  "answer": "B",
+  "explanation": "Her mother's only son is her brother; his son is her nephew."
+ },
+ {
+  "id": "UPSC-CS-097",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A is B's sister. C is B's mother. D is C's father. E is D's mother. How is A related to D?",
+  "options": [
+   "Granddaughter",
+   "Niece",
+   "Great-granddaughter",
+   "Daughter"
+  ],
+  "answer": "A",
+  "explanation": "A is C's daughter, C is D's daughter, so A is D's granddaughter."
+ },
+ {
+  "id": "UPSC-CS-098",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "In a row of 40 students, Ravi is 12th from the left and Mohan is 15th from the right. How many are between them?",
+  "options": [
+   "13",
+   "12",
+   "14",
+   "11"
+  ],
+  "answer": "A",
+  "explanation": "40 - (12 + 15) = 13."
+ },
+ {
+  "id": "UPSC-CS-099",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "If 'P + Q' means P is the mother of Q, 'P - Q' means P is the brother of Q, then in 'A + B - C', A is C's",
+  "options": [
+   "Grandmother",
+   "Mother",
+   "Sister",
+   "Aunt"
+  ],
+  "answer": "B",
+  "explanation": "A is B's mother; B is C's brother, so A is the mother of C."
+ },
+ {
+  "id": "UPSC-CS-100",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Which number is the odd one out? 3, 5, 11, 14, 17, 19",
+  "options": [
+   "3",
+   "14",
+   "17",
+   "11"
+  ],
+  "answer": "B",
+  "explanation": "All others are prime."
+ },
+ {
+  "id": "UPSC-CS-101",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Find the missing number: 2, 6, 12, 20, 30, ?",
+  "options": [
+   "36",
+   "44",
+   "40",
+   "42"
+  ],
+  "answer": "D",
+  "explanation": "n(n+1): 2,6,12,20,30,42."
+ },
+ {
+  "id": "UPSC-CS-102",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A is taller than B. C is shorter than B. D is taller than A. Who is the shortest?",
+  "options": [
+   "B",
+   "D",
+   "A",
+   "C"
+  ],
+  "answer": "D",
+  "explanation": "D > A > B > C."
+ },
+ {
+  "id": "UPSC-CS-103",
+  "subject": "upsc_csat",
+  "section": "Logical Reasoning",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "In a code, 'DOG' is written 'FQI'. How is 'CAT' written?",
+  "options": [
+   "EBU",
+   "DBU",
+   "ECU",
+   "ECV"
+  ],
+  "answer": "D",
+  "explanation": "Each letter is shifted two places forward."
+ },
+ {
+  "id": "UPSC-CS-104",
+  "subject": "upsc_csat",
+  "section": "Data Interpretation",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The production of wheat (in lakh tonnes) in five years was: 2019: 40, 2020: 45, 2021: 54, 2022: 60, 2023: 66. The percentage increase from 2020 to 2021 is",
+  "options": [
+   "25%",
+   "18%",
+   "15%",
+   "20%"
+  ],
+  "answer": "D",
+  "explanation": "(54-45)/45 = 20%."
+ },
+ {
+  "id": "UPSC-CS-105",
+  "subject": "upsc_csat",
+  "section": "Data Interpretation",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Using the same data (2019: 40, 2020: 45, 2021: 54, 2022: 60, 2023: 66), the average production over the five years (lakh tonnes) is",
+  "options": [
+   "50",
+   "55",
+   "52",
+   "53"
+  ],
+  "answer": "D",
+  "explanation": "(40+45+54+60+66)/5 = 265/5 = 53."
+ },
+ {
+  "id": "UPSC-CS-106",
+  "subject": "upsc_csat",
+  "section": "Data Interpretation",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "A school has 500 students: 40% are girls, and 60% of the girls are in the science stream. The number of girls in science is",
+  "options": [
+   "140",
+   "100",
+   "120",
+   "150"
+  ],
+  "answer": "C",
+  "explanation": "40% of 500 = 200; 60% of 200 = 120."
+ },
+ {
+  "id": "UPSC-CS-107",
+  "subject": "upsc_csat",
+  "section": "Data Interpretation",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The expenditure of a family is divided: food 30%, rent 25%, education 20%, savings 15%, others 10%. If monthly income is Rs 60,000, the amount spent on rent and education together is",
+  "options": [
+   "Rs 27,000",
+   "Rs 30,000",
+   "Rs 21,000",
+   "Rs 24,000"
+  ],
+  "answer": "A",
+  "explanation": "45% of 60,000 = 27,000."
+ },
+ {
+  "id": "UPSC-CS-108",
+  "subject": "upsc_csat",
+  "section": "Data Interpretation",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "Sales of a shop (in thousands): Jan 20, Feb 25, Mar 30, Apr 24. The ratio of sales in March to that in January is",
+  "options": [
+   "3:2",
+   "2:1",
+   "5:4",
+   "4:3"
+  ],
+  "answer": "A",
+  "explanation": "30:20 = 3:2."
+ },
+ {
+  "id": "UPSC-CS-109",
+  "subject": "upsc_csat",
+  "section": "Data Interpretation",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "In a class test, 30 students scored an average of 60 and 20 students scored an average of 80. The average score of all 50 students is",
+  "options": [
+   "70",
+   "66",
+   "72",
+   "68"
+  ],
+  "answer": "D",
+  "explanation": "(1800+1600)/50 = 68."
+ },
+ {
+  "id": "UPSC-CS-110",
+  "subject": "upsc_csat",
+  "section": "Data Interpretation",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "The population of a village was 8000 in 2020 and 9200 in 2023. The average annual increase (absolute) is",
+  "options": [
+   "400",
+   "500",
+   "600",
+   "300"
+  ],
+  "answer": "A",
+  "explanation": "(9200-8000)/3 = 400."
+ },
+ {
+  "id": "UPSC-CS-111",
+  "subject": "upsc_csat",
+  "section": "Data Interpretation",
+  "source": "Practice question (original, NCERT-based, not an actual UPSC PYQ)",
+  "question": "In a pie chart of 360 degrees, a sector of 54 degrees represents what percent of the total?",
+  "options": [
+   "10%",
+   "15%",
+   "18%",
+   "12%"
+  ],
+  "answer": "B",
+  "explanation": "54/360 = 15%."
+ }
+]

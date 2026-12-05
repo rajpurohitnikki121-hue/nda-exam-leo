@@ -1,0 +1,542 @@
+[
+ {
+  "id": "SSCH-ENG-001",
+  "subject": "ssc_english",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) Each of the players / (B) were given a medal / (C) by the chief guest. / (D) No error",
+  "options": [
+   "(B) were given a medal",
+   "(A) Each of the players",
+   "(C) by the chief guest",
+   "(D) No error"
+  ],
+  "answer": "A",
+  "explanation": "'Each' takes a singular verb: 'was given'."
+ },
+ {
+  "id": "SSCH-ENG-002",
+  "subject": "ssc_english",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) He is one of those / (B) who always speaks / (C) the truth without fear. / (D) No error",
+  "options": [
+   "(B) who always speaks",
+   "(A) He is one of those",
+   "(D) No error",
+   "(C) the truth without fear"
+  ],
+  "answer": "A",
+  "explanation": "'Who' refers to 'those' (plural): 'who always speak'."
+ },
+ {
+  "id": "SSCH-ENG-003",
+  "subject": "ssc_english",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) Hardly had she / (B) entered the room / (C) than the lights went out. / (D) No error",
+  "options": [
+   "(A) Hardly had she",
+   "(D) No error",
+   "(C) than the lights went out",
+   "(B) entered the room"
+  ],
+  "answer": "C",
+  "explanation": "'Hardly ... when', not 'than'."
+ },
+ {
+  "id": "SSCH-ENG-004",
+  "subject": "ssc_english",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) The furniture in the room / (B) were very old / (C) and needed repair. / (D) No error",
+  "options": [
+   "(B) were very old",
+   "(D) No error",
+   "(A) The furniture in the room",
+   "(C) and needed repair"
+  ],
+  "answer": "A",
+  "explanation": "'Furniture' is uncountable and singular: 'was'."
+ },
+ {
+  "id": "SSCH-ENG-005",
+  "subject": "ssc_english",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) She is senior than me / (B) by two years / (C) in the same office. / (D) No error",
+  "options": [
+   "(C) in the same office",
+   "(A) She is senior than me",
+   "(B) by two years",
+   "(D) No error"
+  ],
+  "answer": "B",
+  "explanation": "'Senior to', not 'senior than'."
+ },
+ {
+  "id": "SSCH-ENG-006",
+  "subject": "ssc_english",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) I have been working here / (B) since five years / (C) without a break. / (D) No error",
+  "options": [
+   "(C) without a break",
+   "(A) I have been working here",
+   "(B) since five years",
+   "(D) No error"
+  ],
+  "answer": "C",
+  "explanation": "Use 'for' with a period of time."
+ },
+ {
+  "id": "SSCH-ENG-007",
+  "subject": "ssc_english",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) Neither the teacher / (B) nor the students / (C) was aware of the change. / (D) No error",
+  "options": [
+   "(B) nor the students",
+   "(A) Neither the teacher",
+   "(D) No error",
+   "(C) was aware of the change"
+  ],
+  "answer": "D",
+  "explanation": "The verb agrees with the nearest subject 'students': 'were'."
+ },
+ {
+  "id": "SSCH-ENG-008",
+  "subject": "ssc_english",
+  "section": "Error Spotting",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Find the part of the sentence that has an error. If there is no error, choose (D).\n(A) The sun rises in the east / (B) and sets in the west / (C) every day. / (D) No error",
+  "options": [
+   "(D) No error",
+   "(A) The sun rises in the east",
+   "(B) and sets in the west",
+   "(C) every day"
+  ],
+  "answer": "A",
+  "explanation": "The sentence is correct."
+ },
+ {
+  "id": "SSCH-ENG-009",
+  "subject": "ssc_english",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Despite from the heavy rain, the match continued.",
+   "Despite the heavy rain, the match was continuing on.",
+   "Despite the heavy rain, the match continued.",
+   "Despite of the heavy rain, the match continued."
+  ],
+  "answer": "C",
+  "explanation": "'Despite' is not followed by 'of'."
+ },
+ {
+  "id": "SSCH-ENG-010",
+  "subject": "ssc_english",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The number of student is increasing.",
+   "The number of students is increasing.",
+   "The number of students were increasing.",
+   "The number of students are increasing."
+  ],
+  "answer": "B",
+  "explanation": "'The number of' takes a singular verb."
+ },
+ {
+  "id": "SSCH-ENG-011",
+  "subject": "ssc_english",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "If it rains tomorrow, we will cancel the picnic.",
+   "If it rains tomorrow, we would cancel the picnic.",
+   "If it rained tomorrow, we will cancel the picnic.",
+   "If it will rain tomorrow, we will cancel the picnic."
+  ],
+  "answer": "A",
+  "explanation": "First conditional: if + present, will + verb."
+ },
+ {
+  "id": "SSCH-ENG-012",
+  "subject": "ssc_english",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "By the time we reached the hall, the film had started.",
+   "By the time we reach the hall, the film had started.",
+   "By the time we reached the hall, the film has started.",
+   "By the time we reached the hall, the film starts."
+  ],
+  "answer": "A",
+  "explanation": "Past perfect shows the earlier action."
+ },
+ {
+  "id": "SSCH-ENG-013",
+  "subject": "ssc_english",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the correct passive form: 'Who wrote this letter?'",
+  "options": [
+   "By whom this letter was written?",
+   "Who was this letter written?",
+   "By whom is this letter wrote?",
+   "By whom was this letter written?"
+  ],
+  "answer": "D",
+  "explanation": "Interrogative passive: 'By whom was ... written?'."
+ },
+ {
+  "id": "SSCH-ENG-014",
+  "subject": "ssc_english",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the correct indirect speech: He said to me, 'Where are you going?'",
+  "options": [
+   "He asked me where I was going.",
+   "He asked me where am I going.",
+   "He told me where was I going.",
+   "He asked me where you were going."
+  ],
+  "answer": "A",
+  "explanation": "Reported questions use statement word order and backshift."
+ },
+ {
+  "id": "SSCH-ENG-015",
+  "subject": "ssc_english",
+  "section": "Sentence Correction",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the correct passive form: 'Open the door.'",
+  "options": [
+   "Let the door be opened.",
+   "The door be opened by you.",
+   "The door was opened.",
+   "Let the door opened."
+  ],
+  "answer": "A",
+  "explanation": "Imperative passive uses 'Let ... be + V3'."
+ },
+ {
+  "id": "SSCH-ENG-016",
+  "subject": "ssc_english",
+  "section": "Grammar",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "He is allergic ___ dust.",
+  "options": [
+   "to",
+   "of",
+   "from",
+   "with"
+  ],
+  "answer": "A",
+  "explanation": "'Allergic to'."
+ },
+ {
+  "id": "SSCH-ENG-017",
+  "subject": "ssc_english",
+  "section": "Grammar",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "She is married ___ a doctor.",
+  "options": [
+   "to",
+   "with",
+   "by",
+   "for"
+  ],
+  "answer": "A",
+  "explanation": "'Married to'."
+ },
+ {
+  "id": "SSCH-ENG-018",
+  "subject": "ssc_english",
+  "section": "Grammar",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Beware ___ pickpockets in crowded places.",
+  "options": [
+   "from",
+   "at",
+   "with",
+   "of"
+  ],
+  "answer": "D",
+  "explanation": "'Beware of'."
+ },
+ {
+  "id": "SSCH-ENG-019",
+  "subject": "ssc_english",
+  "section": "Grammar",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the correctly spelt word.",
+  "options": [
+   "Embarrasment",
+   "Embarrassment",
+   "Embarassment",
+   "Embarasment"
+  ],
+  "answer": "B",
+  "explanation": "Double r and double s."
+ },
+ {
+  "id": "SSCH-ENG-020",
+  "subject": "ssc_english",
+  "section": "Grammar",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the correctly spelt word.",
+  "options": [
+   "Occurrance",
+   "Occurence",
+   "Occurrence",
+   "Ocurrence"
+  ],
+  "answer": "C",
+  "explanation": "Double c and double r."
+ },
+ {
+  "id": "SSCH-ENG-021",
+  "subject": "ssc_english",
+  "section": "Grammar",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the correctly spelt word.",
+  "options": [
+   "Conscientious",
+   "Concientious",
+   "Conscientous",
+   "Consciencious"
+  ],
+  "answer": "A",
+  "explanation": "Con-scien-tious."
+ },
+ {
+  "id": "SSCH-ENG-022",
+  "subject": "ssc_english",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the synonym of 'EPHEMERAL'.",
+  "options": [
+   "Brilliant",
+   "Short-lived",
+   "Fragile",
+   "Eternal"
+  ],
+  "answer": "B",
+  "explanation": "Lasting a very short time."
+ },
+ {
+  "id": "SSCH-ENG-023",
+  "subject": "ssc_english",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the antonym of 'PRAGMATIC'.",
+  "options": [
+   "Realistic",
+   "Practical",
+   "Idealistic",
+   "Sensible"
+  ],
+  "answer": "C",
+  "explanation": "Pragmatic means practical."
+ },
+ {
+  "id": "SSCH-ENG-024",
+  "subject": "ssc_english",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the synonym of 'OSTENTATIOUS'.",
+  "options": [
+   "Modest",
+   "Showy",
+   "Hidden",
+   "Humble"
+  ],
+  "answer": "B",
+  "explanation": "Designed to impress."
+ },
+ {
+  "id": "SSCH-ENG-025",
+  "subject": "ssc_english",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the synonym of 'RETICENT'.",
+  "options": [
+   "Talkative",
+   "Eager",
+   "Reserved",
+   "Rebellious"
+  ],
+  "answer": "C",
+  "explanation": "Reticent: not revealing one's thoughts easily."
+ },
+ {
+  "id": "SSCH-ENG-026",
+  "subject": "ssc_english",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Choose the antonym of 'ZENITH'.",
+  "options": [
+   "Peak",
+   "Nadir",
+   "Apex",
+   "Summit"
+  ],
+  "answer": "B",
+  "explanation": "Zenith is the highest point; nadir the lowest."
+ },
+ {
+  "id": "SSCH-ENG-027",
+  "subject": "ssc_english",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "The idiom 'to cry over spilt milk' means",
+  "options": [
+   "To waste food",
+   "To cry loudly",
+   "To regret something that cannot be undone",
+   "To complain about prices"
+  ],
+  "answer": "C",
+  "explanation": "Useless regret."
+ },
+ {
+  "id": "SSCH-ENG-028",
+  "subject": "ssc_english",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "The idiom 'a bolt from the blue' means",
+  "options": [
+   "A thunderstorm",
+   "A sudden unexpected event",
+   "A bright idea",
+   "A blue thunderbolt"
+  ],
+  "answer": "B",
+  "explanation": "Something totally unexpected."
+ },
+ {
+  "id": "SSCH-ENG-029",
+  "subject": "ssc_english",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "One word for 'murder of one's brother'",
+  "options": [
+   "Fratricide",
+   "Patricide",
+   "Matricide",
+   "Regicide"
+  ],
+  "answer": "A",
+  "explanation": "Fratricide = killing a brother (or sister)."
+ },
+ {
+  "id": "SSCH-ENG-030",
+  "subject": "ssc_english",
+  "section": "Vocabulary",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "One word for 'government by a few people'",
+  "options": [
+   "Theocracy",
+   "Autocracy",
+   "Democracy",
+   "Oligarchy"
+  ],
+  "answer": "D",
+  "explanation": "Oligarchy: rule by a small group."
+ },
+ {
+  "id": "SSCH-ENG-031",
+  "subject": "ssc_english",
+  "section": "Reading Comprehension",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Read the passage and answer.\n\nSleep is not a luxury; it is a biological necessity. During sleep, the brain clears away waste products that build up during the day and strengthens the memories formed while awake. Students who sleep less than six hours before an examination often perform worse than those who rest adequately, even when they have studied for fewer hours. Despite this, many young people treat late nights as a sign of dedication.\n\nWhat is the main idea of the passage?",
+  "options": [
+   "Students should study late at night",
+   "Dedication means sleeping less",
+   "Memory depends only on studying",
+   "Sleep is essential for brain function and performance"
+  ],
+  "answer": "D",
+  "explanation": "The passage argues that sleep is a necessity."
+ },
+ {
+  "id": "SSCH-ENG-032",
+  "subject": "ssc_english",
+  "section": "Reading Comprehension",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Read the passage and answer.\n\nSleep is not a luxury; it is a biological necessity. During sleep, the brain clears away waste products that build up during the day and strengthens the memories formed while awake. Students who sleep less than six hours before an examination often perform worse than those who rest adequately, even when they have studied for fewer hours. Despite this, many young people treat late nights as a sign of dedication.\n\nAccording to the passage, students who sleep less than six hours before an exam",
+  "options": [
+   "Study more hours than others",
+   "May perform worse than well-rested students",
+   "Do not forget what they studied",
+   "Always score higher"
+  ],
+  "answer": "B",
+  "explanation": "Stated in the third sentence."
+ },
+ {
+  "id": "SSCH-ENG-033",
+  "subject": "ssc_english",
+  "section": "Reading Comprehension",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Read the passage and answer.\n\nSleep is not a luxury; it is a biological necessity. During sleep, the brain clears away waste products that build up during the day and strengthens the memories formed while awake. Students who sleep less than six hours before an examination often perform worse than those who rest adequately, even when they have studied for fewer hours. Despite this, many young people treat late nights as a sign of dedication.\n\nWhich of the following is NOT mentioned in the passage?",
+  "options": [
+   "Sleep helps in losing weight",
+   "The brain clears waste during sleep",
+   "Sleep strengthens memories",
+   "Late nights are seen as dedication"
+  ],
+  "answer": "A",
+  "explanation": "Weight loss is not discussed."
+ },
+ {
+  "id": "SSCH-ENG-034",
+  "subject": "ssc_english",
+  "section": "Reading Comprehension",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Read the passage and answer.\n\nIndia's monsoon is not a single rain event but a seasonal reversal of winds. In summer, land heats faster than the ocean, drawing moist air from the Indian Ocean towards the subcontinent. Farmers still depend heavily on it, as nearly half of the country's cropped area lacks assured irrigation.\n\nAccording to the passage, the monsoon is caused by",
+  "options": [
+   "Earth's rotation only",
+   "Unequal heating of land and ocean",
+   "Melting of glaciers",
+   "Ocean tides"
+  ],
+  "answer": "B",
+  "explanation": "Land heats faster than the ocean."
+ },
+ {
+  "id": "SSCH-ENG-035",
+  "subject": "ssc_english",
+  "section": "Reading Comprehension",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Read the passage and answer.\n\nIndia's monsoon is not a single rain event but a seasonal reversal of winds. In summer, land heats faster than the ocean, drawing moist air from the Indian Ocean towards the subcontinent. Farmers still depend heavily on it, as nearly half of the country's cropped area lacks assured irrigation.\n\nWhy do farmers still depend on the monsoon?",
+  "options": [
+   "Farmers prefer rain to canals",
+   "Monsoon rain is always sufficient",
+   "There are no rivers in India",
+   "About half the cropped area lacks assured irrigation"
+  ],
+  "answer": "D",
+  "explanation": "Stated in the last sentence."
+ },
+ {
+  "id": "SSCH-ENG-036",
+  "subject": "ssc_english",
+  "section": "Reading Comprehension",
+  "source": "Practice question (original, not an actual PYQ)",
+  "question": "Read the passage and answer.\n\nIndia's monsoon is not a single rain event but a seasonal reversal of winds. In summer, land heats faster than the ocean, drawing moist air from the Indian Ocean towards the subcontinent. Farmers still depend heavily on it, as nearly half of the country's cropped area lacks assured irrigation.\n\n'Seasonal reversal of winds' means that",
+  "options": [
+   "Winds become stronger every year",
+   "Wind direction changes with the season",
+   "Winds blow only in summer",
+   "Winds stop in winter"
+  ],
+  "answer": "B",
+  "explanation": "Winds blow from opposite directions in different seasons."
+ }
+]
