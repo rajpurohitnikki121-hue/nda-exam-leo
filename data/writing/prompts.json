@@ -22,7 +22,8 @@
    "Risks: fake news, fraud, privacy",
    "Conclusion: need for training in schools and villages"
   ],
-  "model": "Digital literacy means the ability to use computers, smartphones and the internet safely and effectively. In today's world it is as important as reading and writing.\n\nIt helps students learn online, find jobs and use services such as banking, ticket booking and government portals from home. Farmers can check market prices and weather reports, and small traders can sell products online.\n\nHowever, a digitally unaware person can easily become a victim of fake news, online fraud and loss of privacy. Therefore people must learn to verify information, protect passwords and avoid sharing OTPs.\n\nThe government and schools should run training programmes, especially in villages. In conclusion, digital literacy is a key skill for a developed and empowered India."
+  "model": "Digital literacy means the ability to use computers, smartphones and the internet safely and effectively. In today's world it is as important as reading and writing.\n\nIt helps students learn online, find jobs and use services such as banking, ticket booking and government portals from home. Farmers can check market prices and weather reports, and small traders can sell products online.\n\nHowever, a digitally unaware person can easily become a victim of fake news, online fraud and loss of privacy. Therefore people must learn to verify information, protect passwords and avoid sharing OTPs.\n\nThe government and schools should run training programmes, especially in villages. In conclusion, digital literacy is a key skill for a developed and empowered India.",
+  "exam": "all"
  },
  {
   "id": "WR-EN-ESSAY-2",
@@ -48,7 +49,8 @@
    "Challenges: quality, access",
    "Conclusion"
   ],
-  "model": "Education is the foundation of a strong nation. It develops the mind, builds character and prepares citizens to contribute to society.\n\nAn educated population raises the economy because skilled workers, scientists and entrepreneurs create jobs and innovation. Education also removes superstition, promotes equality and makes people aware of their rights and duties.\n\nDespite progress, India still faces problems such as dropouts, poor quality in some schools and the gap between rural and urban areas. Teachers need training, and technology should reach every classroom.\n\nIn conclusion, if every child receives quality education, the nation will grow faster and more fairly."
+  "model": "Education is the foundation of a strong nation. It develops the mind, builds character and prepares citizens to contribute to society.\n\nAn educated population raises the economy because skilled workers, scientists and entrepreneurs create jobs and innovation. Education also removes superstition, promotes equality and makes people aware of their rights and duties.\n\nDespite progress, India still faces problems such as dropouts, poor quality in some schools and the gap between rural and urban areas. Teachers need training, and technology should reach every classroom.\n\nIn conclusion, if every child receives quality education, the nation will grow faster and more fairly.",
+  "exam": "all"
  },
  {
   "id": "WR-EN-ESSAY-3",
@@ -73,7 +75,8 @@
    "Solutions: rainwater harvesting, drip irrigation, traditional structures (johad, baori)",
    "Conclusion"
   ],
-  "model": "Water is the source of life, yet fresh water is limited. In dry states like Rajasthan, every drop matters.\n\nGroundwater levels are falling because of over-use in farming and cities. Wasteful habits and pollution make the problem worse.\n\nWe can solve it by rainwater harvesting, repairing traditional structures such as johads, baoris and tankas, and using drip and sprinkler irrigation. At home we should fix leaking taps, reuse water and avoid waste.\n\nIn conclusion, water conservation is the duty of every citizen. If we save water today, our future generations will not be thirsty."
+  "model": "Water is the source of life, yet fresh water is limited. In dry states like Rajasthan, every drop matters.\n\nGroundwater levels are falling because of over-use in farming and cities. Wasteful habits and pollution make the problem worse.\n\nWe can solve it by rainwater harvesting, repairing traditional structures such as johads, baoris and tankas, and using drip and sprinkler irrigation. At home we should fix leaking taps, reuse water and avoid waste.\n\nIn conclusion, water conservation is the duty of every citizen. If we save water today, our future generations will not be thirsty.",
+  "exam": "all"
  },
  {
   "id": "WR-EN-LETTER-1",
@@ -100,7 +103,8 @@
    "Problem, effects, suggestions",
    "Closing: Yours faithfully, name"
   ],
-  "model": "12, Station Road,\nJaipur\n10 December 2026\n\nThe Editor,\nThe Daily News,\nJaipur\n\nSubject: Garbage problem in our locality\n\nSir,\nThrough your newspaper, I wish to draw the attention of the municipal authorities to the heap of garbage in our colony. The waste is not collected for many days, which attracts flies and stray animals and causes a foul smell.\n\nThere is a serious risk of diseases such as dengue and diarrhoea, especially for children. I request the municipality to arrange daily collection, place more dustbins and punish those who throw waste on the road.\n\nResidents should also separate wet and dry waste. I hope you will publish this letter.\n\nYours faithfully,\nRahul Sharma"
+  "model": "12, Station Road,\nJaipur\n10 December 2026\n\nThe Editor,\nThe Daily News,\nJaipur\n\nSubject: Garbage problem in our locality\n\nSir,\nThrough your newspaper, I wish to draw the attention of the municipal authorities to the heap of garbage in our colony. The waste is not collected for many days, which attracts flies and stray animals and causes a foul smell.\n\nThere is a serious risk of diseases such as dengue and diarrhoea, especially for children. I request the municipality to arrange daily collection, place more dustbins and punish those who throw waste on the road.\n\nResidents should also separate wet and dry waste. I hope you will publish this letter.\n\nYours faithfully,\nRahul Sharma",
+  "exam": "all"
  },
  {
   "id": "WR-EN-LETTER-2",
@@ -126,7 +130,8 @@
    "Reason and dates",
    "Thanks; Yours obediently, name, class"
   ],
-  "model": "To,\nThe Principal,\nGovernment Senior Secondary School,\nJaipur\n\nSubject: Application for three days' leave\n\nRespected Sir,\nI beg to state that I am suffering from fever and the doctor has advised me complete rest for three days. Therefore I cannot attend school from 10 December to 12 December 2026.\n\nI kindly request you to grant me leave for these days. I shall be grateful to you.\n\nYours obediently,\nRahul Sharma\nClass XII"
+  "model": "To,\nThe Principal,\nGovernment Senior Secondary School,\nJaipur\n\nSubject: Application for three days' leave\n\nRespected Sir,\nI beg to state that I am suffering from fever and the doctor has advised me complete rest for three days. Therefore I cannot attend school from 10 December to 12 December 2026.\n\nI kindly request you to grant me leave for these days. I shall be grateful to you.\n\nYours obediently,\nRahul Sharma\nClass XII",
+  "exam": "all"
  },
  {
   "id": "WR-EN-LETTER-3",
@@ -151,7 +156,8 @@
    "Body: timetable, subjects, mock tests",
    "Closing: Yours lovingly/sincerely"
   ],
-  "model": "45, Gandhi Nagar,\nKota\n8 December 2026\n\nDear Amit,\nI hope you are doing well. I am writing to tell you how my CET preparation is going.\n\nI study for about eight hours a day. In the morning I revise Rajasthan GK, in the afternoon I practise maths and reasoning, and in the evening I read Hindi and English. I give one mock test every two days and note my mistakes in a notebook.\n\nThis habit has improved my score a lot. You should also join a regular mock test series. Please give my regards to your parents.\n\nYours sincerely,\nRohit"
+  "model": "45, Gandhi Nagar,\nKota\n8 December 2026\n\nDear Amit,\nI hope you are doing well. I am writing to tell you how my CET preparation is going.\n\nI study for about eight hours a day. In the morning I revise Rajasthan GK, in the afternoon I practise maths and reasoning, and in the evening I read Hindi and English. I give one mock test every two days and note my mistakes in a notebook.\n\nThis habit has improved my score a lot. You should also join a regular mock test series. Please give my regards to your parents.\n\nYours sincerely,\nRohit",
+  "exam": "all"
  },
  {
   "id": "WR-EN-PARAGRAPH-1",
@@ -174,7 +180,8 @@
    "What people do",
    "How you feel"
   ],
-  "model": "A rainy day brings joy after a long hot summer. Dark clouds cover the sky and a cool breeze begins to blow. Soon heavy drops fall, and the dry earth gives out a sweet smell. Children run outside with paper boats and dance in the water, while elders enjoy tea and pakoras at home. Farmers are happy because the crops get water. However, roads become muddy and traffic moves slowly. In spite of such small troubles, a rainy day refreshes the mind and fills the heart with happiness."
+  "model": "A rainy day brings joy after a long hot summer. Dark clouds cover the sky and a cool breeze begins to blow. Soon heavy drops fall, and the dry earth gives out a sweet smell. Children run outside with paper boats and dance in the water, while elders enjoy tea and pakoras at home. Farmers are happy because the crops get water. However, roads become muddy and traffic moves slowly. In spite of such small troubles, a rainy day refreshes the mind and fills the heart with happiness.",
+  "exam": "all"
  },
  {
   "id": "WR-EN-PRECIS-1",
@@ -197,7 +204,8 @@
    "Do not add opinions",
    "Write in one paragraph"
   ],
-  "model": "Punctuality means doing every task on time. It saves time, brings respect and success, while lack of it causes lost opportunities and regret. Hence students should develop this habit from childhood."
+  "model": "Punctuality means doing every task on time. It saves time, brings respect and success, while lack of it causes lost opportunities and regret. Hence students should develop this habit from childhood.",
+  "exam": "all"
  },
  {
   "id": "WR-HI-ESSAY-1",
@@ -223,7 +231,8 @@
    "समाधान: कौशल विकास, स्वरोज़गार",
    "उपसंहार"
   ],
-  "model": "भूमिका: बेरोज़गारी आज हमारे देश की गंभीर समस्याओं में से एक है। जब योग्य व्यक्ति को काम नहीं मिलता, तो उसका जीवन कठिन हो जाता है।\n\nकारण: जनसंख्या में तेज़ वृद्धि, रोज़गारपरक शिक्षा की कमी, कौशल का अभाव और उद्योगों का सीमित विकास इसके मुख्य कारण हैं। कई युवा केवल सरकारी नौकरी की प्रतीक्षा करते रहते हैं।\n\nदुष्प्रभाव: बेरोज़गारी से निर्धनता, निराशा और अपराध बढ़ते हैं तथा देश की प्रगति रुकती है।\n\nसमाधान: शिक्षा को कौशल से जोड़ना, लघु एवं कुटीर उद्योगों को प्रोत्साहन देना और स्वरोज़गार के लिए आसान ऋण उपलब्ध कराना आवश्यक है।\n\nउपसंहार: यदि सरकार और युवा मिलकर प्रयास करें, तो इस समस्या पर काबू पाया जा सकता है।"
+  "model": "भूमिका: बेरोज़गारी आज हमारे देश की गंभीर समस्याओं में से एक है। जब योग्य व्यक्ति को काम नहीं मिलता, तो उसका जीवन कठिन हो जाता है।\n\nकारण: जनसंख्या में तेज़ वृद्धि, रोज़गारपरक शिक्षा की कमी, कौशल का अभाव और उद्योगों का सीमित विकास इसके मुख्य कारण हैं। कई युवा केवल सरकारी नौकरी की प्रतीक्षा करते रहते हैं।\n\nदुष्प्रभाव: बेरोज़गारी से निर्धनता, निराशा और अपराध बढ़ते हैं तथा देश की प्रगति रुकती है।\n\nसमाधान: शिक्षा को कौशल से जोड़ना, लघु एवं कुटीर उद्योगों को प्रोत्साहन देना और स्वरोज़गार के लिए आसान ऋण उपलब्ध कराना आवश्यक है।\n\nउपसंहार: यदि सरकार और युवा मिलकर प्रयास करें, तो इस समस्या पर काबू पाया जा सकता है।",
+  "exam": "all"
  },
  {
   "id": "WR-HI-ESSAY-2",
@@ -249,7 +258,8 @@
    "उपाय: वर्षा जल संचयन, पारंपरिक साधन",
    "उपसंहार"
   ],
-  "model": "भूमिका: जल को जीवन कहा गया है। इसके बिना मनुष्य, पशु और पेड़-पौधे जीवित नहीं रह सकते।\n\nआज भूजल का स्तर निरंतर गिर रहा है। अधिक दोहन, प्रदूषण और पानी की बर्बादी इसके मुख्य कारण हैं। राजस्थान जैसे शुष्क प्रदेश में यह समस्या और भी गंभीर है।\n\nउपाय: हमें वर्षा जल का संचयन करना चाहिए, जोहड़, बावड़ी और टाँकों जैसे पारंपरिक साधनों को बचाना चाहिए तथा सिंचाई में टपक पद्धति अपनानी चाहिए। घर में नल को खुला नहीं छोड़ना चाहिए।\n\nउपसंहार: जल बचाना हम सबका कर्तव्य है। यदि आज हम पानी बचाएँगे, तभी हमारा भविष्य सुरक्षित रहेगा।"
+  "model": "भूमिका: जल को जीवन कहा गया है। इसके बिना मनुष्य, पशु और पेड़-पौधे जीवित नहीं रह सकते।\n\nआज भूजल का स्तर निरंतर गिर रहा है। अधिक दोहन, प्रदूषण और पानी की बर्बादी इसके मुख्य कारण हैं। राजस्थान जैसे शुष्क प्रदेश में यह समस्या और भी गंभीर है।\n\nउपाय: हमें वर्षा जल का संचयन करना चाहिए, जोहड़, बावड़ी और टाँकों जैसे पारंपरिक साधनों को बचाना चाहिए तथा सिंचाई में टपक पद्धति अपनानी चाहिए। घर में नल को खुला नहीं छोड़ना चाहिए।\n\nउपसंहार: जल बचाना हम सबका कर्तव्य है। यदि आज हम पानी बचाएँगे, तभी हमारा भविष्य सुरक्षित रहेगा।",
+  "exam": "all"
  },
  {
   "id": "WR-HI-ESSAY-3",
@@ -275,7 +285,8 @@
    "चुनौतियाँ",
    "उपसंहार"
   ],
-  "model": "भूमिका: डिजिटल इंडिया सरकार का वह अभियान है, जिसका उद्देश्य देश को तकनीक से जोड़कर सशक्त बनाना है।\n\nइसके अंतर्गत सरकारी सेवाओं को ऑनलाइन उपलब्ध कराया गया है। यूपीआई से भुगतान, ई-मित्र जैसी सेवाएँ और ऑनलाइन शिक्षा ने लोगों का जीवन सरल बनाया है। इससे समय और धन की बचत होती है तथा भ्रष्टाचार में कमी आती है।\n\nचुनौतियाँ: गाँवों में इंटरनेट की कमी, डिजिटल साक्षरता का अभाव और साइबर ठगी जैसी समस्याएँ अब भी मौजूद हैं।\n\nउपसंहार: यदि इन चुनौतियों को दूर कर लिया जाए, तो डिजिटल इंडिया विकसित भारत के सपने को साकार करेगा।"
+  "model": "भूमिका: डिजिटल इंडिया सरकार का वह अभियान है, जिसका उद्देश्य देश को तकनीक से जोड़कर सशक्त बनाना है।\n\nइसके अंतर्गत सरकारी सेवाओं को ऑनलाइन उपलब्ध कराया गया है। यूपीआई से भुगतान, ई-मित्र जैसी सेवाएँ और ऑनलाइन शिक्षा ने लोगों का जीवन सरल बनाया है। इससे समय और धन की बचत होती है तथा भ्रष्टाचार में कमी आती है।\n\nचुनौतियाँ: गाँवों में इंटरनेट की कमी, डिजिटल साक्षरता का अभाव और साइबर ठगी जैसी समस्याएँ अब भी मौजूद हैं।\n\nउपसंहार: यदि इन चुनौतियों को दूर कर लिया जाए, तो डिजिटल इंडिया विकसित भारत के सपने को साकार करेगा।",
+  "exam": "all"
  },
  {
   "id": "WR-HI-LETTER-1",
@@ -301,7 +312,8 @@
    "कारण और तिथियाँ",
    "आपका आज्ञाकारी शिष्य, नाम, कक्षा, दिनांक"
   ],
-  "model": "सेवा में,\nप्रधानाचार्य महोदय,\nराजकीय उच्च माध्यमिक विद्यालय,\nजयपुर।\n\nविषय: तीन दिन के अवकाश हेतु प्रार्थना-पत्र।\n\nमहोदय,\nसविनय निवेदन है कि मैं पिछले दो दिन से बुखार से पीड़ित हूँ। चिकित्सक ने मुझे तीन दिन आराम करने की सलाह दी है। इसलिए मैं 10 दिसंबर से 12 दिसंबर 2026 तक विद्यालय आने में असमर्थ हूँ।\n\nअतः आपसे प्रार्थना है कि मुझे उपर्युक्त तीन दिन का अवकाश प्रदान करने की कृपा करें।\n\nआपका आज्ञाकारी शिष्य,\nरोहित शर्मा\nकक्षा 12\nदिनांक: 9 दिसंबर 2026"
+  "model": "सेवा में,\nप्रधानाचार्य महोदय,\nराजकीय उच्च माध्यमिक विद्यालय,\nजयपुर।\n\nविषय: तीन दिन के अवकाश हेतु प्रार्थना-पत्र।\n\nमहोदय,\nसविनय निवेदन है कि मैं पिछले दो दिन से बुखार से पीड़ित हूँ। चिकित्सक ने मुझे तीन दिन आराम करने की सलाह दी है। इसलिए मैं 10 दिसंबर से 12 दिसंबर 2026 तक विद्यालय आने में असमर्थ हूँ।\n\nअतः आपसे प्रार्थना है कि मुझे उपर्युक्त तीन दिन का अवकाश प्रदान करने की कृपा करें।\n\nआपका आज्ञाकारी शिष्य,\nरोहित शर्मा\nकक्षा 12\nदिनांक: 9 दिसंबर 2026",
+  "exam": "all"
  },
  {
   "id": "WR-HI-LETTER-2",
@@ -328,7 +340,8 @@
    "समस्या, कारण, सुझाव",
    "भवदीय, नाम"
   ],
-  "model": "सेवा में,\nसंपादक महोदय,\nदैनिक समाचार,\nजयपुर।\n\nविषय: मोहल्ले में गंदगी की समस्या के संबंध में।\n\nमहोदय,\nआपके लोकप्रिय समाचार-पत्र के माध्यम से मैं नगर निगम का ध्यान अपने मोहल्ले की गंदगी की ओर दिलाना चाहता हूँ। कई दिनों से यहाँ कूड़ा नहीं उठाया गया है। इससे दुर्गंध फैल रही है और मच्छर पनप रहे हैं, जिससे बच्चों में बीमारियों का खतरा बढ़ गया है।\n\nमेरा निवेदन है कि प्रतिदिन सफ़ाई की व्यवस्था की जाए और जगह-जगह कूड़ेदान रखे जाएँ। आशा है आप इस पत्र को प्रकाशित करेंगे।\n\nभवदीय,\nसुरेश कुमार\n12, स्टेशन रोड, जयपुर\nदिनांक: 10 दिसंबर 2026"
+  "model": "सेवा में,\nसंपादक महोदय,\nदैनिक समाचार,\nजयपुर।\n\nविषय: मोहल्ले में गंदगी की समस्या के संबंध में।\n\nमहोदय,\nआपके लोकप्रिय समाचार-पत्र के माध्यम से मैं नगर निगम का ध्यान अपने मोहल्ले की गंदगी की ओर दिलाना चाहता हूँ। कई दिनों से यहाँ कूड़ा नहीं उठाया गया है। इससे दुर्गंध फैल रही है और मच्छर पनप रहे हैं, जिससे बच्चों में बीमारियों का खतरा बढ़ गया है।\n\nमेरा निवेदन है कि प्रतिदिन सफ़ाई की व्यवस्था की जाए और जगह-जगह कूड़ेदान रखे जाएँ। आशा है आप इस पत्र को प्रकाशित करेंगे।\n\nभवदीय,\nसुरेश कुमार\n12, स्टेशन रोड, जयपुर\nदिनांक: 10 दिसंबर 2026",
+  "exam": "all"
  },
  {
   "id": "WR-HI-LETTER-3",
@@ -354,7 +367,8 @@
    "तैयारी का विवरण",
    "तुम्हारा मित्र, नाम"
   ],
-  "model": "45, गांधी नगर,\nकोटा।\n8 दिसंबर 2026\n\nप्रिय अमित,\nसप्रेम नमस्ते।\nआशा है तुम सकुशल होगे। मैं तुम्हें अपनी सीईटी की तैयारी के बारे में बताना चाहता हूँ।\n\nमैं प्रतिदिन आठ घंटे पढ़ाई करता हूँ। सुबह राजस्थान सामान्य ज्ञान, दोपहर में गणित और रीज़निंग तथा शाम को हिंदी और अंग्रेज़ी पढ़ता हूँ। हर दूसरे दिन एक मॉक टेस्ट देता हूँ और अपनी गलतियाँ कॉपी में लिख लेता हूँ। इससे मेरे अंकों में काफ़ी सुधार हुआ है।\n\nतुम भी नियमित मॉक टेस्ट दिया करो। अपने माता-पिता को मेरा प्रणाम कहना।\n\nतुम्हारा मित्र,\nरोहित"
+  "model": "45, गांधी नगर,\nकोटा।\n8 दिसंबर 2026\n\nप्रिय अमित,\nसप्रेम नमस्ते।\nआशा है तुम सकुशल होगे। मैं तुम्हें अपनी सीईटी की तैयारी के बारे में बताना चाहता हूँ।\n\nमैं प्रतिदिन आठ घंटे पढ़ाई करता हूँ। सुबह राजस्थान सामान्य ज्ञान, दोपहर में गणित और रीज़निंग तथा शाम को हिंदी और अंग्रेज़ी पढ़ता हूँ। हर दूसरे दिन एक मॉक टेस्ट देता हूँ और अपनी गलतियाँ कॉपी में लिख लेता हूँ। इससे मेरे अंकों में काफ़ी सुधार हुआ है।\n\nतुम भी नियमित मॉक टेस्ट दिया करो। अपने माता-पिता को मेरा प्रणाम कहना।\n\nतुम्हारा मित्र,\nरोहित",
+  "exam": "all"
  },
  {
   "id": "WR-HI-PARAGRAPH-1",
@@ -377,7 +391,8 @@
    "समय के सदुपयोग के लाभ",
    "बर्बादी के नुकसान"
   ],
-  "model": "समय सबसे मूल्यवान धन है। बीता हुआ समय कभी लौटकर नहीं आता। जो व्यक्ति समय का सदुपयोग करता है, वह जीवन में सफलता प्राप्त करता है। विद्यार्थी यदि समय पर पढ़ाई करें, तो परीक्षा में अच्छे अंक पाते हैं। इसके विपरीत आलसी लोग समय गँवाकर बाद में पछताते हैं। इसलिए हमें हर काम निश्चित समय पर करना चाहिए। कहा भी गया है कि \"का बरखा जब कृषि सुखाने\"। समय की कद्र करने वाला ही आगे बढ़ता है।"
+  "model": "समय सबसे मूल्यवान धन है। बीता हुआ समय कभी लौटकर नहीं आता। जो व्यक्ति समय का सदुपयोग करता है, वह जीवन में सफलता प्राप्त करता है। विद्यार्थी यदि समय पर पढ़ाई करें, तो परीक्षा में अच्छे अंक पाते हैं। इसके विपरीत आलसी लोग समय गँवाकर बाद में पछताते हैं। इसलिए हमें हर काम निश्चित समय पर करना चाहिए। कहा भी गया है कि \"का बरखा जब कृषि सुखाने\"। समय की कद्र करने वाला ही आगे बढ़ता है।",
+  "exam": "all"
  },
  {
   "id": "WR-HI-PARAGRAPH-2",
@@ -400,7 +415,8 @@
    "कैसे मनाते हैं",
    "संदेश"
   ],
-  "model": "मेरा प्रिय त्योहार दीपावली है। यह कार्तिक मास की अमावस्या को मनाया जाता है। इस दिन लोग अपने घरों की सफ़ाई करते हैं, दीप जलाते हैं और रंगोली बनाते हैं। शाम को लक्ष्मी-पूजन होता है और सब एक-दूसरे को मिठाई बाँटकर शुभकामनाएँ देते हैं। बच्चे फुलझड़ियाँ जलाकर खुश होते हैं। यह त्योहार हमें सिखाता है कि अंधकार पर प्रकाश की और बुराई पर अच्छाई की जीत होती है। इसी कारण मुझे यह पर्व सबसे अधिक प्रिय है।"
+  "model": "मेरा प्रिय त्योहार दीपावली है। यह कार्तिक मास की अमावस्या को मनाया जाता है। इस दिन लोग अपने घरों की सफ़ाई करते हैं, दीप जलाते हैं और रंगोली बनाते हैं। शाम को लक्ष्मी-पूजन होता है और सब एक-दूसरे को मिठाई बाँटकर शुभकामनाएँ देते हैं। बच्चे फुलझड़ियाँ जलाकर खुश होते हैं। यह त्योहार हमें सिखाता है कि अंधकार पर प्रकाश की और बुराई पर अच्छाई की जीत होती है। इसी कारण मुझे यह पर्व सबसे अधिक प्रिय है।",
+  "exam": "all"
  },
  {
   "id": "WR-HI-PRECIS-1",
@@ -421,6 +437,163 @@
    "अपने शब्दों में लिखें",
    "एक अनुच्छेद"
   ],
-  "model": "परिश्रम सफलता का मूल मंत्र है। परिश्रमी व्यक्ति कभी निराश नहीं होता, जबकि आलसी भाग्य के सहारे अवसर खो देता है। महान लोगों की सफलता परिश्रम से ही मिली, इसलिए हमें सदा परिश्रम करना चाहिए।"
+  "model": "परिश्रम सफलता का मूल मंत्र है। परिश्रमी व्यक्ति कभी निराश नहीं होता, जबकि आलसी भाग्य के सहारे अवसर खो देता है। महान लोगों की सफलता परिश्रम से ही मिली, इसलिए हमें सदा परिश्रम करना चाहिए।",
+  "exam": "all"
+ },
+ {
+  "id": "WR-EN-UPSC-ANSWER-1",
+  "exam": "upsc",
+  "lang": "en",
+  "type": "answer",
+  "title": "GS: Panchayati Raj",
+  "prompt": "Discuss the significance of Panchayati Raj Institutions in strengthening Indian democracy. (70-150 words)",
+  "min_words": 70,
+  "max_words": 150,
+  "keywords": [
+   "panchayat",
+   "73rd",
+   "local",
+   "democracy",
+   "grassroots",
+   "participation",
+   "women"
+  ],
+  "points": [
+   "Introduction: 73rd Amendment, three-tier system",
+   "Significance: grassroots democracy, participation, women's reservation",
+   "Challenges: funds, functions, functionaries",
+   "Conclusion / way forward"
+  ],
+  "model": "The 73rd Constitutional Amendment (1992) gave constitutional status to Panchayati Raj Institutions (PRIs), creating a three-tier structure of gram, block and district panchayats.\n\nPRIs bring democracy to the grassroots by involving citizens in local planning. Reservation of seats for women, SCs and STs has widened participation and leadership. They also make delivery of schemes such as MGNREGA more accountable.\n\nHowever, PRIs face a shortage of funds, functions and functionaries, and states often hesitate to devolve real powers.\n\nTo strengthen them, states should transfer funds and powers as per the Eleventh Schedule, build capacity and empower the Gram Sabha. Strong panchayats are essential for inclusive local democracy."
+ },
+ {
+  "id": "WR-EN-UPSC-ANSWER-2",
+  "exam": "upsc",
+  "lang": "en",
+  "type": "answer",
+  "title": "GS: Climate change and agriculture",
+  "prompt": "Examine the impact of climate change on Indian agriculture and suggest measures. (70-150 words)",
+  "min_words": 70,
+  "max_words": 150,
+  "keywords": [
+   "climate",
+   "monsoon",
+   "crop",
+   "agriculture",
+   "temperature",
+   "irrigation",
+   "adaptation"
+  ],
+  "points": [
+   "Impact: erratic monsoon, heat stress, floods and droughts, lower yields",
+   "Impact on farmers' income and food security",
+   "Measures: climate-resilient crops, micro-irrigation, insurance, soil health",
+   "Conclusion"
+  ],
+  "model": "Indian agriculture depends heavily on the monsoon, so climate change affects it deeply. Rising temperatures reduce wheat and rice yields, while erratic rainfall causes droughts and floods that destroy crops.\n\nThis lowers farmers' income, increases debt and threatens food security. Groundwater depletion and pest attacks add to the stress.\n\nMeasures include climate-resilient and short-duration crop varieties, micro-irrigation, crop diversification, soil health management and wider crop insurance. Early warning systems and farmer training are also needed.\n\nA climate-smart approach can protect both farmers and the nation's food supply."
+ },
+ {
+  "id": "WR-EN-UPSC-ESSAY-1",
+  "exam": "upsc",
+  "lang": "en",
+  "type": "essay",
+  "title": "Essay: Education and character",
+  "prompt": "Write an essay (70-150 words): 'Education is not the filling of a pail, but the lighting of a fire.'",
+  "min_words": 70,
+  "max_words": 150,
+  "keywords": [
+   "education",
+   "fire",
+   "curiosity",
+   "learning",
+   "teacher",
+   "character",
+   "mind"
+  ],
+  "points": [
+   "Meaning of the quote",
+   "Examples: curiosity, critical thinking",
+   "Role of teachers and society",
+   "Conclusion"
+  ],
+  "model": "This quote means that real education does not simply pour facts into a student's mind; it awakens curiosity and the desire to learn for life.\n\nA student who memorises answers may pass exams but cannot solve new problems. A curious learner questions, experiments and grows. History shows that great scientists and reformers were driven by a spark of wonder, not just by information.\n\nTeachers must therefore encourage questions, creativity and critical thinking, and schools should build character along with knowledge. Parents and society also have to value learning above marks.\n\nIn conclusion, an education that lights a fire creates thoughtful citizens who can shape a better nation."
+ },
+ {
+  "id": "WR-HI-UPSC-ANSWER-1",
+  "exam": "upsc",
+  "lang": "hi",
+  "type": "answer",
+  "title": "GS: पंचायती राज",
+  "prompt": "भारतीय लोकतंत्र को सशक्त बनाने में पंचायती राज संस्थाओं के महत्त्व की विवेचना कीजिए। (70-150 शब्द)",
+  "min_words": 70,
+  "max_words": 150,
+  "keywords": [
+   "पंचायत",
+   "73",
+   "स्थानीय",
+   "लोकतंत्र",
+   "भागीदारी",
+   "महिला",
+   "ग्राम सभा"
+  ],
+  "points": [
+   "भूमिका: 73वाँ संशोधन, त्रिस्तरीय व्यवस्था",
+   "महत्त्व: ज़मीनी लोकतंत्र, भागीदारी, महिला आरक्षण",
+   "चुनौतियाँ: धन, कार्य, कार्मिक",
+   "निष्कर्ष / सुझाव"
+  ],
+  "model": "73वें संविधान संशोधन (1992) ने पंचायती राज संस्थाओं को संवैधानिक दर्जा दिया और ग्राम, खंड तथा जिला स्तर पर त्रिस्तरीय व्यवस्था बनाई।\n\nये संस्थाएँ लोकतंत्र को ज़मीनी स्तर तक पहुँचाती हैं और स्थानीय योजना में जनता की भागीदारी बढ़ाती हैं। महिलाओं, अनुसूचित जातियों और जनजातियों के लिए आरक्षण से नेतृत्व का दायरा बढ़ा है। मनरेगा जैसी योजनाओं में जवाबदेही भी बढ़ी है।\n\nफिर भी धन, कार्य और कार्मिकों की कमी तथा राज्यों द्वारा अधिकारों का अपर्याप्त हस्तांतरण इनकी बड़ी चुनौतियाँ हैं।\n\nग्यारहवीं अनुसूची के अनुसार अधिकार और वित्त देकर तथा ग्राम सभा को सशक्त बनाकर इन्हें मज़बूत किया जाना चाहिए।"
+ },
+ {
+  "id": "WR-HI-UPSC-ANSWER-2",
+  "exam": "upsc",
+  "lang": "hi",
+  "type": "answer",
+  "title": "GS: जलवायु परिवर्तन और कृषि",
+  "prompt": "भारतीय कृषि पर जलवायु परिवर्तन के प्रभावों का परीक्षण कीजिए और उपाय सुझाइए। (70-150 शब्द)",
+  "min_words": 70,
+  "max_words": 150,
+  "keywords": [
+   "जलवायु",
+   "मानसून",
+   "फसल",
+   "कृषि",
+   "तापमान",
+   "सिंचाई",
+   "किसान"
+  ],
+  "points": [
+   "प्रभाव: अनियमित मानसून, गर्मी, बाढ़-सूखा",
+   "किसानों की आय और खाद्य सुरक्षा पर असर",
+   "उपाय: जलवायु-सहिष्णु फसलें, सूक्ष्म सिंचाई, बीमा",
+   "निष्कर्ष"
+  ],
+  "model": "भारतीय कृषि मानसून पर बहुत निर्भर है, इसलिए जलवायु परिवर्तन का इस पर गहरा असर पड़ता है। बढ़ते तापमान से गेहूँ और चावल की पैदावार घटती है, जबकि अनियमित वर्षा से सूखा और बाढ़ फसलों को नष्ट कर देते हैं।\n\nइससे किसानों की आय घटती है, कर्ज़ बढ़ता है और खाद्य सुरक्षा खतरे में पड़ती है। भूजल का गिरता स्तर और कीटों का प्रकोप समस्या को और बढ़ाते हैं।\n\nउपायों में जलवायु-सहिष्णु व कम अवधि वाली फसलें, सूक्ष्म सिंचाई, फसल विविधीकरण, मृदा स्वास्थ्य प्रबंधन और फसल बीमा का विस्तार शामिल हैं। पूर्व चेतावनी प्रणाली और किसान प्रशिक्षण भी ज़रूरी हैं।\n\nजलवायु-अनुकूल कृषि से किसानों और देश की खाद्य आपूर्ति दोनों की रक्षा संभव है।"
+ },
+ {
+  "id": "WR-HI-UPSC-ESSAY-1",
+  "exam": "upsc",
+  "lang": "hi",
+  "type": "essay",
+  "title": "निबंध: शिक्षा और चरित्र निर्माण",
+  "prompt": "'शिक्षा केवल जानकारी नहीं, चरित्र का निर्माण भी है' विषय पर निबंध लिखिए। (70-150 शब्द)",
+  "min_words": 70,
+  "max_words": 150,
+  "keywords": [
+   "शिक्षा",
+   "चरित्र",
+   "ज्ञान",
+   "शिक्षक",
+   "समाज",
+   "मूल्य",
+   "विद्यार्थी"
+  ],
+  "points": [
+   "भूमिका",
+   "शिक्षा और चरित्र का संबंध",
+   "शिक्षक, परिवार और समाज की भूमिका",
+   "उपसंहार"
+  ],
+  "model": "शिक्षा का उद्देश्य केवल पुस्तकीय ज्ञान देना नहीं, बल्कि अच्छे चरित्र का निर्माण करना भी है। ज्ञान के साथ यदि ईमानदारी, अनुशासन और संवेदनशीलता न हो, तो शिक्षा अधूरी रहती है।\n\nएक विद्यार्थी जो अंक तो अच्छे लाता है पर दूसरों का सम्मान नहीं करता, वह समाज के लिए उपयोगी नागरिक नहीं बन पाता। इसके विपरीत, मूल्यों से युक्त शिक्षित व्यक्ति परिवार और राष्ट्र दोनों का भला करता है।\n\nइसमें शिक्षकों, माता-पिता और समाज की बड़ी भूमिका है। विद्यालयों में नैतिक शिक्षा और सेवा-कार्यों को भी स्थान मिलना चाहिए।\n\nनिष्कर्षतः, चरित्रवान और शिक्षित नागरिक ही देश को सच्ची प्रगति की ओर ले जा सकते हैं।"
  }
 ]

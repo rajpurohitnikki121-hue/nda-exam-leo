@@ -29,6 +29,8 @@ LETTERS = "ABCD"
 EXAM_PREFIX = {"ssc": "SSC ", "bank": "Banking ", "cet": "Rajasthan CET ", "upsc": "UPSC "}
 EXTRA_EXAMS = ("ssc", "bank", "cet", "upsc")
 COUNT_CHOICES = (10, 25, 50)
+LANG_CODE = {"e": "en", "h": "hi", "b": "both"}
+LANG_NAME = {"en": "🇬🇧 English", "hi": "🇮🇳 हिंदी", "both": "🌐 Hindi + English"}
 
 # One active test per user. LAST keeps the finished test for "Review mistakes".
 ACTIVE: Dict[int, engine.ExamSession] = {}
@@ -124,6 +126,7 @@ def _home_kb() -> InlineKeyboardMarkup:
     b.row(InlineKeyboardButton(text="🧠 GAT", callback_data=NdaCB(a="paper", v="gat").pack()))
     b.row(InlineKeyboardButton(text="🔀 Mixed (Maths + GAT)", callback_data=NdaCB(a="paper", v="mixed").pack()))
     b.row(InlineKeyboardButton(text="📚 Section-wise (Science, GK, Reasoning...)", callback_data=NdaCB(a="secs").pack()))
+    b.row(InlineKeyboardButton(text="✍️ Written type (Hindi/English)", callback_data=NdaCB(a="wr", v="n").pack()))
     b.row(InlineKeyboardButton(text="📊 Marking scheme", callback_data=NdaCB(a="info").pack()))
     b.row(InlineKeyboardButton(text="🏠 Main Menu", callback_data=NavCB(to="menu").pack()))
     return b.as_markup()
@@ -161,21 +164,21 @@ def _count_kb(paper: str) -> InlineKeyboardMarkup:
     return b.as_markup()
 
 
-def _neg_kb(paper: str, count: int) -> InlineKeyboardMarkup:
+def _neg_kb(paper: str, count: int, lang: str = "e") -> InlineKeyboardMarkup:
     b = InlineKeyboardBuilder()
     b.row(
         InlineKeyboardButton(
             text="✅ Negative marking ON (NDA style)",
-            callback_data=NdaCB(a="go", v=f"{paper}-{count}-1").pack(),
+            callback_data=NdaCB(a="go", v=f"{paper}-{count}-1-{lang}").pack(),
         )
     )
     b.row(
         InlineKeyboardButton(
             text="🚫 Negative marking OFF",
-            callback_data=NdaCB(a="go", v=f"{paper}-{count}-0").pack(),
+            callback_data=NdaCB(a="go", v=f"{paper}-{count}-0-{lang}").pack(),
         )
     )
-    b.row(InlineKeyboardButton(text="⬅️ Back", callback_data=NdaCB(a="paper", v=paper).pack()))
+    b.row(InlineKeyboardButton(text="⬅️ Back", callback_data=NdaCB(a="cnt", v=f"{paper}-{count}").pack()))
     return b.as_markup()
 
 
@@ -230,6 +233,7 @@ def _ssc_home_kb() -> InlineKeyboardMarkup:
         InlineKeyboardButton(text="📝 English", callback_data=NdaCB(a="paper", v="sscenglish").pack()),
     )
     b.row(InlineKeyboardButton(text="📚 Topic-wise", callback_data=NdaCB(a="secs", v="ssc").pack()))
+    b.row(InlineKeyboardButton(text="✍️ Written type (Hindi/English)", callback_data=NdaCB(a="wr", v="s").pack()))
     b.row(InlineKeyboardButton(text="📊 Marking scheme", callback_data=NdaCB(a="info", v="ssc").pack()))
     b.row(InlineKeyboardButton(text="🏠 Main Menu", callback_data=NavCB(to="menu").pack()))
     return b.as_markup()
@@ -287,6 +291,7 @@ def _bank_home_kb() -> InlineKeyboardMarkup:
         InlineKeyboardButton(text="🏦 Banking & GA", callback_data=NdaCB(a="paper", v="bankga").pack()),
     )
     b.row(InlineKeyboardButton(text="📚 Topic-wise", callback_data=NdaCB(a="secs", v="bank").pack()))
+    b.row(InlineKeyboardButton(text="✍️ Written type (Hindi/English)", callback_data=NdaCB(a="wr", v="b").pack()))
     b.row(InlineKeyboardButton(text="📊 Marking scheme", callback_data=NdaCB(a="info", v="bank").pack()))
     b.row(InlineKeyboardButton(text="🏠 Main Menu", callback_data=NavCB(to="menu").pack()))
     return b.as_markup()
@@ -348,6 +353,7 @@ def _cet_home_kb() -> InlineKeyboardMarkup:
         InlineKeyboardButton(text="💻 Computer", callback_data=NdaCB(a="paper", v="cetcomputer").pack()),
     )
     b.row(InlineKeyboardButton(text="📚 Topic-wise", callback_data=NdaCB(a="secs", v="cet").pack()))
+    b.row(InlineKeyboardButton(text="✍️ Written type (Hindi/English)", callback_data=NdaCB(a="wr", v="c").pack()))
     b.row(InlineKeyboardButton(text="📊 Marking scheme", callback_data=NdaCB(a="info", v="cet").pack()))
     b.row(InlineKeyboardButton(text="🏠 Main Menu", callback_data=NavCB(to="menu").pack()))
     return b.as_markup()
@@ -383,6 +389,7 @@ def _upsc_home_kb() -> InlineKeyboardMarkup:
     b.row(InlineKeyboardButton(text="🇮🇳 GS Paper I (100 Q · 2 hr)", callback_data=NdaCB(a="paper", v="upscgs").pack()))
     b.row(InlineKeyboardButton(text="🧮 CSAT Paper II (80 Q · 2 hr)", callback_data=NdaCB(a="paper", v="upsccsat").pack()))
     b.row(InlineKeyboardButton(text="📚 Topic-wise (NCERT chapters)", callback_data=NdaCB(a="secs", v="upsc").pack()))
+    b.row(InlineKeyboardButton(text="✍️ Written type (Hindi/English)", callback_data=NdaCB(a="wr", v="u").pack()))
     b.row(InlineKeyboardButton(text="📊 Marking scheme", callback_data=NdaCB(a="info", v="upsc").pack()))
     b.row(InlineKeyboardButton(text="🏠 Main Menu", callback_data=NavCB(to="menu").pack()))
     return b.as_markup()
@@ -523,8 +530,36 @@ async def cb_count(cb: types.CallbackQuery, callback_data: NdaCB) -> None:
         await cb.answer()
         return
     label = ("Saare questions" if engine.is_section_paper(paper) else "Full paper") if count == 0 else f"{count} questions"
+    b = InlineKeyboardBuilder()
+    b.row(
+        InlineKeyboardButton(text="🇬🇧 English", callback_data=NdaCB(a="lng", v=f"{paper}-{count}-e").pack()),
+        InlineKeyboardButton(text="🇮🇳 हिंदी", callback_data=NdaCB(a="lng", v=f"{paper}-{count}-h").pack()),
+    )
+    b.row(InlineKeyboardButton(text="🌐 Hindi + English dono", callback_data=NdaCB(a="lng", v=f"{paper}-{count}-b").pack()))
+    b.row(InlineKeyboardButton(text="⬅️ Back", callback_data=NdaCB(a="paper", v=paper).pack()))
     text = (
         f"<b>{_plabel(paper)}</b> · {label}\n\n"
+        "Questions kis bhasha me chahiye?\n"
+        f"<i>🇮🇳 Hindi me abhi {bank.hindi_count()} questions available hain, jo question Hindi me nahi hai wo English me aayega.</i>"
+    )
+    await _edit(cb, text, b.as_markup())
+    await cb.answer()
+
+
+@router.callback_query(NdaCB.filter(F.a == "lng"))
+async def cb_language(cb: types.CallbackQuery, callback_data: NdaCB) -> None:
+    try:
+        paper, count_s, lcode = callback_data.v.split("-")
+        count = int(count_s)
+    except ValueError:
+        await cb.answer()
+        return
+    if not engine.is_valid_paper(bank, paper) or lcode not in LANG_CODE:
+        await cb.answer()
+        return
+    label = ("Saare questions" if engine.is_section_paper(paper) else "Full paper") if count == 0 else f"{count} questions"
+    text = (
+        f"<b>{_plabel(paper)}</b> · {label} · {LANG_NAME[LANG_CODE[lcode]]}\n\n"
         "Negative marking chahiye?\n"
         + {
             "ssc": "<i>ON: har galat answer pe −0.50 marks kat-te hain (SSC pattern).</i>",
@@ -534,7 +569,7 @@ async def cb_count(cb: types.CallbackQuery, callback_data: NdaCB) -> None:
             "nda": "<i>ON: galat answer pe marks kat-te hain (Maths −0.83, GAT −1.33).</i>",
         }[engine.exam_of_paper(paper)]
     )
-    await _edit(cb, text, _neg_kb(paper, count))
+    await _edit(cb, text, _neg_kb(paper, count, lcode))
     await cb.answer()
 
 
@@ -544,10 +579,12 @@ async def cb_count(cb: types.CallbackQuery, callback_data: NdaCB) -> None:
 @router.callback_query(NdaCB.filter(F.a == "go"))
 async def cb_go(cb: types.CallbackQuery, callback_data: NdaCB, bot: Bot) -> None:
     try:
-        paper, count_s, neg_s = callback_data.v.split("-")
+        parts = callback_data.v.split("-")
+        paper, count_s, neg_s = parts[0], parts[1], parts[2]
         count = int(count_s)
         negative = neg_s == "1"
-    except ValueError:
+        lang = LANG_CODE.get(parts[3] if len(parts) > 3 else "e", "en")
+    except (ValueError, IndexError):
         await cb.answer()
         return
     if not engine.is_valid_paper(bank, paper):
@@ -557,7 +594,7 @@ async def cb_go(cb: types.CallbackQuery, callback_data: NdaCB, bot: Bot) -> None
     bank.ensure_loaded()
     uid = cb.from_user.id
     seen = await nda_seen.get_seen(uid)
-    plan = engine.build_plan(bank, paper, count, seen=seen)
+    plan = engine.build_plan(bank, paper, count, seen=seen, lang=lang)
     if not plan.questions:
         await cb.answer("Is paper ke questions abhi bank me nahi hain.", show_alert=True)
         return
@@ -566,6 +603,7 @@ async def cb_go(cb: types.CallbackQuery, callback_data: NdaCB, bot: Bot) -> None
     _discard_active(uid)
 
     session = engine.new_session(uid, paper, negative, plan)
+    session.lang = lang
     session.chat_id = cb.message.chat.id
     session.message_id = cb.message.message_id
     ACTIVE[uid] = session
@@ -574,8 +612,12 @@ async def cb_go(cb: types.CallbackQuery, callback_data: NdaCB, bot: Bot) -> None
     intro = (
         f"🚀 <b>Test shuru!</b>  {_plabel(paper)} · {session.total} Q · "
         f"⏱ {engine.format_duration(session.duration_s)} · "
-        f"Negative marking {'ON' if negative else 'OFF'}"
+        f"Negative marking {'ON' if negative else 'OFF'} · {LANG_NAME[lang]}"
     )
+    if lang == "hi":
+        miss = sum(1 for q in plan.questions if not q.hindi_ok)
+        if miss:
+            intro += f"\n🇮🇳 <i>{miss} question abhi sirf English me hain (baaki Hindi me).</i>"
     if plan.shortage:
         intro += (
             f"\n⚠️ <i>Bank me sirf {session.total} question mile "
@@ -641,8 +683,9 @@ def _render_question(session: engine.ExamSession) -> tuple:
         f"⏳ {engine.format_duration(session.remaining())} left · "
         f"✅ {len(session.answers)}/{session.total} answered"
     )
-    options = "\n".join(f"<b>{LETTERS[i]})</b> {_e(opt)}" for i, opt in enumerate(q.options))
-    text = f"{header}\n{status}\n\n{_e(q.question)}\n\n{options}"
+    q_text, q_opts, _ = q.render(session.lang)
+    options = "\n".join(f"<b>{LETTERS[i]})</b> {_e(opt)}" for i, opt in enumerate(q_opts))
+    text = f"{header}\n{status}\n\n{_e(q_text)}\n\n{options}"
 
     b = InlineKeyboardBuilder()
     b.row(
@@ -868,14 +911,15 @@ async def cb_review(cb: types.CallbackQuery) -> None:
     for idx in res.missed_indices[:MAX_ITEMS]:
         q = session.questions[idx]
         chosen = session.answers.get(idx)
-        options = "\n".join(f"{LETTERS[i]}) {_e(o)}" for i, o in enumerate(q.options))
+        q_text, q_opts, q_expl = q.render(session.lang)
+        options = "\n".join(f"{LETTERS[i]}) {_e(o)}" for i, o in enumerate(q_opts))
         yours = "⏭ Skipped" if chosen is None else f"{LETTERS[chosen]} ❌"
         block = (
-            f"<b>Q{idx + 1}.</b> {_e(q.question)}\n{options}\n"
+            f"<b>Q{idx + 1}.</b> {_e(q_text)}\n{options}\n"
             f"Tumhara answer: {yours} · Sahi: <b>{LETTERS[q.answer]} ✅</b>"
         )
-        if q.explanation:
-            block += f"\n💡 {_e(q.explanation)}"
+        if q_expl:
+            block += f"\n💡 {_e(q_expl)}"
         blocks.append(block[:3800])
 
     chunks: List[str] = []

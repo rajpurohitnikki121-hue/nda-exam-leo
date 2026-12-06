@@ -22,8 +22,10 @@ TYPE_LABEL = {
     "letter": {"hi": "पत्र / प्रार्थना-पत्र", "en": "Letter / Application"},
     "paragraph": {"hi": "अनुच्छेद", "en": "Paragraph"},
     "precis": {"hi": "संक्षेपण", "en": "Precis"},
+    "answer": {"hi": "उत्तर लेखन (GS)", "en": "Answer writing (GS)"},
 }
-TYPE_ORDER = ("essay", "letter", "paragraph", "precis")
+TYPE_ORDER = ("answer", "essay", "letter", "paragraph", "precis")
+EXAM_CODE = {"n": "nda", "s": "ssc", "b": "bank", "c": "cet", "u": "upsc"}
 
 _EN_SALUTE = ("sir", "madam", "dear", "respected")
 _EN_CLOSE = ("yours faithfully", "yours sincerely", "yours obediently", "yours lovingly", "yours truly", "yours affectionately")
@@ -46,6 +48,7 @@ class Prompt:
     keywords: List[str]
     points: List[str]
     model: str
+    exam: str = "all"  # "all" or one exam name (e.g. "upsc")
 
 
 @dataclass
@@ -76,6 +79,7 @@ class PromptBank:
                         pid=r["id"], lang=r["lang"], type=r["type"], title=r["title"], prompt=r["prompt"],
                         min_words=int(r["min_words"]), max_words=int(r["max_words"]),
                         keywords=list(r.get("keywords", [])), points=list(r.get("points", [])), model=r["model"],
+                        exam=str(r.get("exam", "all")),
                     )
                 )
             except Exception as exc:
@@ -102,15 +106,19 @@ class PromptBank:
         items = self.all()
         return items[idx] if 0 <= idx < len(items) else None
 
-    def count(self, lang: str, typ: str) -> int:
-        return sum(1 for p in self.all() if p.lang == lang and p.type == typ)
+    @staticmethod
+    def _fits(p: Prompt, exam: str) -> bool:
+        return p.exam in ("all", exam)
 
-    def types_for(self, lang: str) -> List[str]:
-        return [t for t in TYPE_ORDER if self.count(lang, t)]
+    def count(self, lang: str, typ: str, exam: str = "nda") -> int:
+        return sum(1 for p in self.all() if p.lang == lang and p.type == typ and self._fits(p, exam))
 
-    def pick(self, lang: str, typ: str, rng: Optional[random.Random] = None, avoid: Optional[int] = None) -> Optional[int]:
+    def types_for(self, lang: str, exam: str = "nda") -> List[str]:
+        return [t for t in TYPE_ORDER if self.count(lang, t, exam)]
+
+    def pick(self, lang: str, typ: str, rng: Optional[random.Random] = None, avoid: Optional[int] = None, exam: str = "nda") -> Optional[int]:
         rng = rng or random.Random()
-        idxs = [i for i, p in enumerate(self.all()) if p.lang == lang and p.type == typ]
+        idxs = [i for i, p in enumerate(self.all()) if p.lang == lang and p.type == typ and self._fits(p, exam)]
         if len(idxs) > 1 and avoid in idxs:
             idxs.remove(avoid)
         return rng.choice(idxs) if idxs else None
@@ -163,7 +171,7 @@ def evaluate(p: Prompt, text: str) -> Feedback:
     # 3) structure (2)
     paras = [x for x in re.split(r"\n\s*\n", text) if x.strip()]
     low = text.lower()
-    if p.type == "essay":
+    if p.type in ("essay", "answer"):
         if len(paras) >= 3:
             score += 2
             lines.append(f"✅ Structure: {len(paras)} paragraphs (intro, body, conclusion).")

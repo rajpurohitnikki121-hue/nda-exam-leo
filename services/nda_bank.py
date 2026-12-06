@@ -35,7 +35,8 @@ logger = logging.getLogger(__name__)
 
 _DATA_ROOT = Path(__file__).resolve().parent.parent / "data"
 DATA_DIR = _DATA_ROOT / "nda"  # NDA questions
-DATA_DIRS = (_DATA_ROOT / "nda", _DATA_ROOT / "ssc", _DATA_ROOT / "banking", _DATA_ROOT / "rajasthan", _DATA_ROOT / "upsc")  # every *.json in these folders is loaded
+DATA_DIRS = (_DATA_ROOT / "nda", _DATA_ROOT / "ssc", _DATA_ROOT / "banking", _DATA_ROOT / "rajasthan", _DATA_ROOT / "upsc")
+HI_DIR = _DATA_ROOT / "hi"  # Hindi translations: {id: {"q":..., "o":[4], "e":...}}  # every *.json in these folders is loaded
 # NDA: maths, gat | SSC: ssc_* | Banking: bank_english, bank_quant, bank_reasoning, bank_ga
 VALID_SUBJECTS = (
     "maths", "gat",
@@ -59,10 +60,30 @@ class NdaQuestion:
     options: Tuple[str, ...]
     answer: int
     explanation: str
+    q_hi: str = ""
+    options_hi: Tuple[str, ...] = ()
+    expl_hi: str = ""
 
     @property
     def is_sample(self) -> bool:
         return self.source.upper().startswith("SAMPLE")
+
+    @property
+    def hindi_ok(self) -> bool:
+        """True if the question can be shown in Hindi (translated, or already written in Hindi)."""
+        return bool(self.q_hi) or any("\u0900" <= ch <= "\u097f" for ch in self.question)
+
+    def render(self, lang: str = "en") -> Tuple[str, List[str], str]:
+        """(question, 4 options, explanation) for lang: 'en' | 'hi' | 'both'. Falls back to English."""
+        if lang in ("hi", "both") and self.q_hi and len(self.options_hi) == 4:
+            if lang == "hi":
+                return self.q_hi, list(self.options_hi), self.expl_hi or self.explanation
+            return (
+                f"{self.question}\n🇮🇳 {self.q_hi}",
+                [f"{e} / {h}" if e != h else e for e, h in zip(self.options, self.options_hi)],
+                (f"{self.explanation}\n🇮🇳 {self.expl_hi}" if self.expl_hi else self.explanation),
+            )
+        return self.question, list(self.options), self.explanation
 
 
 def _parse_answer(raw) -> Optional[int]:
@@ -164,10 +185,40 @@ class NdaBank:
                     continue
                 questions[q.qid] = q
 
+        self._apply_hindi(questions)
         self._questions = questions
         self.loaded = True
         logger.info("NDA question bank loaded: %d questions", len(questions))
         return len(questions)
+
+    @staticmethod
+    def _apply_hindi(questions: Dict[str, "NdaQuestion"]) -> None:
+        """Attach Hindi translations from data/hi/*.json (missing ones simply stay English-only)."""
+        from dataclasses import replace
+
+        if not HI_DIR.exists():
+            return
+        done = 0
+        for path in sorted(HI_DIR.glob("*.json")):
+            try:
+                payload = json.loads(path.read_text(encoding="utf-8"))
+            except Exception as exc:
+                logger.error("Could not read Hindi file %s: %s", path.name, exc)
+                continue
+            for qid, t in (payload.items() if isinstance(payload, dict) else []):
+                q = questions.get(qid)
+                opts = t.get("o") if isinstance(t, dict) else None
+                if q is None or not t.get("q") or not isinstance(opts, list) or len(opts) != 4:
+                    continue
+                questions[qid] = replace(
+                    q, q_hi=str(t["q"]).strip(), options_hi=tuple(str(o).strip() for o in opts),
+                    expl_hi=str(t.get("e", "")).strip(),
+                )
+                done += 1
+        logger.info("Hindi translations attached: %d", done)
+
+    def hindi_count(self) -> int:
+        return sum(1 for q in self.all() if q.q_hi)
 
     def ensure_loaded(self) -> None:
         if not self.loaded:

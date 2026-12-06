@@ -1,15 +1,18 @@
-"""Writing practice (Hindi / English): the bot gives a topic, the user sends the text, the bot gives
-feedback (length, format, topic words) and the model answer.
+"""Written (descriptive) practice, Hindi / English. Opened from every exam's home screen
+("Written" type), next to the normal MCQ type.
 
-Works in private chat and in groups. In a group, reply to the bot's topic message so the bot can see
-the answer even when Telegram privacy mode is on.
+The bot gives a topic, the user sends the text, the bot gives feedback (length, format, topic words)
+and the model answer. Works in groups too: reply to the bot's topic message there.
+
+Callback values (NdaCB a="wr"): "<x>" language menu, "<x>_hi" types, "<x>_hi_essay[_n<idx>]" topic,
+"m<idx>" model answer. <x> = exam code: n(da) s(sc) b(ank) c(et) u(psc).
 """
 
 import html
 import logging
 
 from aiogram import F, Router, types
-from aiogram.filters import Command, StateFilter
+from aiogram.filters import Command
 from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
@@ -20,6 +23,9 @@ from services import writing
 
 logger = logging.getLogger(__name__)
 router = Router(name="writing_router")
+
+HOME_CB = {"n": "home", "s": "ssc", "b": "bnk", "c": "cet", "u": "upsc"}
+EXAM_TITLE = {"n": "NDA", "s": "SSC", "b": "Banking", "c": "Rajasthan CET", "u": "UPSC"}
 
 
 class WritingStates(StatesGroup):
@@ -37,60 +43,55 @@ async def _edit(cb: types.CallbackQuery, text: str, kb: InlineKeyboardMarkup) ->
         await cb.message.answer(text, reply_markup=kb)
 
 
-def _home_text() -> str:
+def _home_text(x: str) -> str:
     writing.prompts.ensure_loaded()
-    n = len(writing.prompts.all())
+    exam = writing.EXAM_CODE[x]
+    n = sum(1 for p in writing.prompts.all() if p.exam in ("all", exam))
     return (
-        "✍️ <b>Writing Practice</b>\n"
-        "Essay, letter, paragraph ya precis: bot topic dega, tum likhkar bhejo, bot feedback aur model answer dega.\n\n"
-        f"📚 Topics in bank: <b>{n}</b>\n"
-        "<i>Feedback rule-based hai (length, format, topic words). Ye teacher ki jagah nahi leta, "
-        "model answer se apna answer zaroor compare karo.</i>\n\n"
+        f"✍️ <b>{EXAM_TITLE[x]} · Written (descriptive) practice</b>\n"
+        "Bot topic dega, tum likhkar bhejo, bot feedback aur model answer dega.\n\n"
+        f"📚 Topics: <b>{n}</b>\n"
+        "<i>Feedback rule-based hai (length, format, topic words); ye teacher ki jagah nahi leta. "
+        "Model answer se apna answer zaroor compare karo. Written me negative marking nahi hoti.</i>\n\n"
         "👇 Bhasha choose karo:"
     )
 
 
-def _home_kb() -> InlineKeyboardMarkup:
+def _home_kb(x: str) -> InlineKeyboardMarkup:
     b = InlineKeyboardBuilder()
     b.row(
-        InlineKeyboardButton(text="🇮🇳 हिंदी", callback_data=NdaCB(a="wr", v="hi").pack()),
-        InlineKeyboardButton(text="🔤 English", callback_data=NdaCB(a="wr", v="en").pack()),
+        InlineKeyboardButton(text="🇮🇳 हिंदी", callback_data=NdaCB(a="wr", v=f"{x}_hi").pack()),
+        InlineKeyboardButton(text="🇬🇧 English", callback_data=NdaCB(a="wr", v=f"{x}_en").pack()),
     )
-    b.row(InlineKeyboardButton(text="🏠 Main Menu", callback_data=NavCB(to="menu").pack()))
+    b.row(InlineKeyboardButton(text="⬅️ Back (MCQ / exam home)", callback_data=NdaCB(a=HOME_CB[x]).pack()))
     return b.as_markup()
 
 
-def _types_kb(lang: str) -> InlineKeyboardMarkup:
+def _types_kb(x: str, lang: str) -> InlineKeyboardMarkup:
+    exam = writing.EXAM_CODE[x]
     b = InlineKeyboardBuilder()
-    for t in writing.prompts.types_for(lang):
+    for t in writing.prompts.types_for(lang, exam):
         b.row(
             InlineKeyboardButton(
-                text=f"{writing.TYPE_LABEL[t][lang]} ({writing.prompts.count(lang, t)})",
-                callback_data=NdaCB(a="wr", v=f"{lang}-{t}").pack(),
+                text=f"{writing.TYPE_LABEL[t][lang]} ({writing.prompts.count(lang, t, exam)})",
+                callback_data=NdaCB(a="wr", v=f"{x}_{lang}_{t}").pack(),
             )
         )
-    b.row(InlineKeyboardButton(text="⬅️ Back", callback_data=NdaCB(a="wr").pack()))
+    b.row(InlineKeyboardButton(text="⬅️ Back", callback_data=NdaCB(a="wr", v=x).pack()))
     return b.as_markup()
 
 
 @router.message(Command("writing"))
 async def cmd_writing(message: types.Message, state: FSMContext) -> None:
     await state.clear()
-    await message.answer(_home_text(), reply_markup=_home_kb())
+    await message.answer(_home_text("n"), reply_markup=_home_kb("n"))
 
 
 @router.callback_query(NdaCB.filter(F.a == "wr"))
 async def cb_writing(cb: types.CallbackQuery, callback_data: NdaCB, state: FSMContext) -> None:
     writing.prompts.ensure_loaded()
-    v = callback_data.v
-    if v == "":
-        await state.clear()
-        await _edit(cb, _home_text(), _home_kb())
-    elif v in ("hi", "en"):
-        await state.clear()
-        label = "हिंदी" if v == "hi" else "English"
-        await _edit(cb, f"✍️ <b>{label} writing</b>\nKya likhna hai?", _types_kb(v))
-    elif v.startswith("m") and v[1:].isdigit():  # model answer
+    v = callback_data.v or "n"
+    if v.startswith("m") and v[1:].isdigit():  # model answer
         p = writing.prompts.get(int(v[1:]))
         if p:
             pts = "\n".join(f"• {_e(x)}" for x in p.points)
@@ -99,36 +100,49 @@ async def cb_writing(cb: types.CallbackQuery, callback_data: NdaCB, state: FSMCo
                 f"<b>Sample:</b>\n{_e(p.model)}"
             )
             b = InlineKeyboardBuilder()
-            b.row(InlineKeyboardButton(text="🔁 Naya topic", callback_data=NdaCB(a="wr", v=f"{p.lang}-{p.type}-n{writing.prompts.index_of(p.pid)}").pack()))
             b.row(InlineKeyboardButton(text="🏠 Main Menu", callback_data=NavCB(to="menu").pack()))
             await cb.message.answer(text[:4000], reply_markup=b.as_markup())
-    else:
-        parts = v.split("-")
-        if len(parts) >= 2 and parts[0] in ("hi", "en") and parts[1] in writing.TYPE_LABEL:
-            lang, typ = parts[0], parts[1]
-            avoid = int(parts[2][1:]) if len(parts) == 3 and parts[2][1:].isdigit() else None
-            idx = writing.prompts.pick(lang, typ, avoid=avoid)
-            if idx is None:
-                await cb.answer("Is type ke topics abhi nahi hain.", show_alert=True)
-                return
-            p = writing.prompts.get(idx)
-            await state.set_state(WritingStates.waiting)
-            await state.update_data(idx=idx)
-            hint = ""
-            if cb.message.chat.type != "private":
-                hint = "\n\n👥 <i>Group me ho to is message ko <b>Reply</b> karke apna answer bhejo.</i>"
-            text = (
-                f"✍️ <b>{_e(p.title)}</b>\n\n{_e(p.prompt)}\n\n"
-                "👇 <b>Ab apna answer type karke bhejo</b> (paragraphs ke beech khali line chhodo)."
-                f"{hint}"
-            )
-            b = InlineKeyboardBuilder()
-            b.row(
-                InlineKeyboardButton(text="👀 Model answer", callback_data=NdaCB(a="wr", v=f"m{idx}").pack()),
-                InlineKeyboardButton(text="🔁 Dusra topic", callback_data=NdaCB(a="wr", v=f"{lang}-{typ}-n{idx}").pack()),
-            )
-            b.row(InlineKeyboardButton(text="❌ Cancel", callback_data=NdaCB(a="wr", v=lang).pack()))
-            await _edit(cb, text, b.as_markup())
+        await cb.answer()
+        return
+
+    parts = v.split("_")
+    x = parts[0]
+    if x not in writing.EXAM_CODE:
+        await cb.answer()
+        return
+    exam = writing.EXAM_CODE[x]
+    if len(parts) == 1:
+        await state.clear()
+        await _edit(cb, _home_text(x), _home_kb(x))
+    elif len(parts) == 2 and parts[1] in ("hi", "en"):
+        await state.clear()
+        label = "हिंदी" if parts[1] == "hi" else "English"
+        await _edit(cb, f"✍️ <b>{label} · {EXAM_TITLE[x]} written</b>\nKya likhna hai?", _types_kb(x, parts[1]))
+    elif len(parts) >= 3 and parts[1] in ("hi", "en") and parts[2] in writing.TYPE_LABEL:
+        lang, typ = parts[1], parts[2]
+        avoid = int(parts[3][1:]) if len(parts) == 4 and parts[3][1:].isdigit() else None
+        idx = writing.prompts.pick(lang, typ, avoid=avoid, exam=exam)
+        if idx is None:
+            await cb.answer("Is type ke topics abhi nahi hain.", show_alert=True)
+            return
+        p = writing.prompts.get(idx)
+        await state.set_state(WritingStates.waiting)
+        await state.update_data(idx=idx)
+        hint = ""
+        if cb.message.chat.type != "private":
+            hint = "\n\n👥 <i>Group me ho to is message ko <b>Reply</b> karke apna answer bhejo.</i>"
+        text = (
+            f"✍️ <b>{_e(p.title)}</b>\n\n{_e(p.prompt)}\n\n"
+            "👇 <b>Ab apna answer type karke bhejo</b> (paragraphs ke beech khali line chhodo)."
+            f"{hint}"
+        )
+        b = InlineKeyboardBuilder()
+        b.row(
+            InlineKeyboardButton(text="👀 Model answer", callback_data=NdaCB(a="wr", v=f"m{idx}").pack()),
+            InlineKeyboardButton(text="🔁 Dusra topic", callback_data=NdaCB(a="wr", v=f"{x}_{lang}_{typ}_n{idx}").pack()),
+        )
+        b.row(InlineKeyboardButton(text="❌ Cancel", callback_data=NdaCB(a="wr", v=f"{x}_{lang}").pack()))
+        await _edit(cb, text, b.as_markup())
     await cb.answer()
 
 
@@ -151,10 +165,11 @@ async def on_answer(message: types.Message, state: FSMContext) -> None:
         "<i>Ye automatic check hai. Model answer se apna answer compare karo.</i>"
     )
     idx = writing.prompts.index_of(p.pid)
+    code = next((k for k, v in writing.EXAM_CODE.items() if v == p.exam), "n")
     b = InlineKeyboardBuilder()
     b.row(
         InlineKeyboardButton(text="📖 Model answer", callback_data=NdaCB(a="wr", v=f"m{idx}").pack()),
-        InlineKeyboardButton(text="🔁 Naya topic", callback_data=NdaCB(a="wr", v=f"{p.lang}-{p.type}-n{idx}").pack()),
+        InlineKeyboardButton(text="🔁 Naya topic", callback_data=NdaCB(a="wr", v=f"{code}_{p.lang}_{p.type}_n{idx}").pack()),
     )
     b.row(InlineKeyboardButton(text="🏠 Main Menu", callback_data=NavCB(to="menu").pack()))
     await message.reply(text, reply_markup=b.as_markup())

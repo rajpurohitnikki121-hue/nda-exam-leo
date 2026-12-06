@@ -314,10 +314,14 @@ def build_plan(
     count: int,
     rng: Optional[random.Random] = None,
     seen=None,
+    lang: str = "en",
 ) -> PaperPlan:
-    """Pick questions for a test. `seen` = question ids this user already got (they are avoided)."""
+    """Pick questions for a test. `lang`: en | hi | both (hi prefers Hindi-available questions). `seen` = question ids this user already got (they are avoided)."""
     seen = frozenset(seen or ())
-    plan = _build_plan(bank, paper, count, rng, seen)
+    pick_seen = seen
+    if lang == "hi":  # prefer questions that exist in Hindi: treat the others as "already seen"
+        pick_seen = seen | frozenset(q.qid for q in bank.all() if not q.hindi_ok)
+    plan = _build_plan(bank, paper, count, rng, pick_seen)
     plan.repeated = sum(1 for q in plan.questions if q.qid in seen)
     return plan
 
@@ -416,6 +420,7 @@ class ExamSession:
     pos: int = 0
     chat_id: int = 0
     message_id: int = 0
+    lang: str = "en"  # question language: en | hi | both
     user_name: str = ""  # shown in group chats so results are clearly whose they are
     started_at: float = field(default_factory=time.monotonic)
     ended_at: Optional[float] = None
