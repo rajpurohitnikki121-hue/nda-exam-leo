@@ -1,0 +1,1577 @@
+[
+ {
+  "id": "RBI-ESI-001",
+  "subject": "rbi_esi",
+  "section": "National Income",
+  "source": "Practice (original)",
+  "question": "GDP at market prices equals GDP at factor cost plus:",
+  "options": [
+   "Direct taxes minus subsidies",
+   "Net factor income from abroad",
+   "Subsidies minus indirect taxes",
+   "Indirect taxes minus subsidies"
+  ],
+  "answer": "D",
+  "explanation": "GDP(MP) = GDP(FC) + indirect taxes − subsidies."
+ },
+ {
+  "id": "RBI-ESI-002",
+  "subject": "rbi_esi",
+  "section": "National Income",
+  "source": "Practice (original)",
+  "question": "The current GDP series introduced in India in 2015 uses which base year?",
+  "options": [
+   "2011-12",
+   "2014-15",
+   "1999-2000",
+   "2004-05"
+  ],
+  "answer": "A",
+  "explanation": "The 2015 revision moved the base year to 2011-12."
+ },
+ {
+  "id": "RBI-ESI-003",
+  "subject": "rbi_esi",
+  "section": "National Income",
+  "source": "Practice (original)",
+  "question": "In India, national income and GDP estimates are released by:",
+  "options": [
+   "National Statistics Office (MoSPI)",
+   "RBI",
+   "NITI Aayog",
+   "Finance Commission"
+  ],
+  "answer": "A",
+  "explanation": "NSO under the Ministry of Statistics and Programme Implementation publishes GDP data."
+ },
+ {
+  "id": "RBI-ESI-004",
+  "subject": "rbi_esi",
+  "section": "National Income",
+  "source": "Practice (original)",
+  "question": "Which sector contributes the largest share of India's GVA?",
+  "options": [
+   "Mining",
+   "Industry",
+   "Services",
+   "Agriculture"
+  ],
+  "answer": "C",
+  "explanation": "The services sector accounts for more than half of India's GVA."
+ },
+ {
+  "id": "RBI-ESI-005",
+  "subject": "rbi_esi",
+  "section": "Monetary Policy",
+  "source": "Practice (original)",
+  "question": "The rate at which RBI lends short-term funds to banks against government securities is the:",
+  "options": [
+   "Bank rate",
+   "CRR",
+   "Reverse repo rate",
+   "Repo rate"
+  ],
+  "answer": "D",
+  "explanation": "Repo = repurchase agreement; RBI lends against G-secs."
+ },
+ {
+  "id": "RBI-ESI-006",
+  "subject": "rbi_esi",
+  "section": "Monetary Policy",
+  "source": "Practice (original)",
+  "question": "CRR is the share of a bank's NDTL that must be kept:",
+  "options": [
+   "In gold with the bank",
+   "In government securities",
+   "With the RBI in cash",
+   "With other commercial banks"
+  ],
+  "answer": "C",
+  "explanation": "CRR balances are held with RBI and earn no interest."
+ },
+ {
+  "id": "RBI-ESI-007",
+  "subject": "rbi_esi",
+  "section": "Monetary Policy",
+  "source": "Practice (original)",
+  "question": "SLR can be maintained in:",
+  "options": [
+   "Foreign currency only",
+   "Only cash with RBI",
+   "Cash, gold or approved securities",
+   "Only government securities"
+  ],
+  "answer": "C",
+  "explanation": "SLR is maintained with the bank itself in liquid assets."
+ },
+ {
+  "id": "RBI-ESI-008",
+  "subject": "rbi_esi",
+  "section": "Monetary Policy",
+  "source": "Practice (original)",
+  "question": "The Monetary Policy Committee of RBI has how many members?",
+  "options": [
+   "Six",
+   "Nine",
+   "Four",
+   "Five"
+  ],
+  "answer": "A",
+  "explanation": "Three from RBI (incl. Governor as chair) and three external members."
+ },
+ {
+  "id": "RBI-ESI-009",
+  "subject": "rbi_esi",
+  "section": "Monetary Policy",
+  "source": "Practice (original)",
+  "question": "India's flexible inflation target (CPI) is:",
+  "options": [
+   "2% with a band of ±1%",
+   "4% with a band of ±2%",
+   "5% with a band of ±2%",
+   "6% with no band"
+  ],
+  "answer": "B",
+  "explanation": "The target is 4% with a tolerance band of 2%-6%."
+ },
+ {
+  "id": "RBI-ESI-010",
+  "subject": "rbi_esi",
+  "section": "Monetary Policy",
+  "source": "Practice (original)",
+  "question": "MSF rate is fixed at what level relative to the repo rate?",
+  "options": [
+   "Equal to the repo rate",
+   "25 bps below the repo rate",
+   "25 bps above the repo rate",
+   "50 bps above the repo rate"
+  ],
+  "answer": "C",
+  "explanation": "MSF = repo + 0.25 percentage points."
+ },
+ {
+  "id": "RBI-ESI-011",
+  "subject": "rbi_esi",
+  "section": "Inflation",
+  "source": "Practice (original)",
+  "question": "A situation of high inflation together with low growth and high unemployment is called:",
+  "options": [
+   "Hyperinflation",
+   "Stagflation",
+   "Deflation",
+   "Disinflation"
+  ],
+  "answer": "B",
+  "explanation": "Stagflation = stagnation + inflation."
+ },
+ {
+  "id": "RBI-ESI-012",
+  "subject": "rbi_esi",
+  "section": "Inflation",
+  "source": "Practice (original)",
+  "question": "The Phillips curve shows a trade-off between:",
+  "options": [
+   "Exports and imports",
+   "Tax rate and revenue",
+   "Inflation and unemployment",
+   "Income and inequality"
+  ],
+  "answer": "C",
+  "explanation": "Short-run inverse relation between inflation and unemployment."
+ },
+ {
+  "id": "RBI-ESI-013",
+  "subject": "rbi_esi",
+  "section": "Inflation",
+  "source": "Practice (original)",
+  "question": "Inflation caused by rise in aggregate demand beyond supply is called:",
+  "options": [
+   "Demand-pull inflation",
+   "Imported inflation",
+   "Cost-push inflation",
+   "Structural inflation"
+  ],
+  "answer": "A",
+  "explanation": "Too much money chasing too few goods."
+ },
+ {
+  "id": "RBI-ESI-014",
+  "subject": "rbi_esi",
+  "section": "Inflation",
+  "source": "Practice (original)",
+  "question": "The inflation measure used by RBI for its inflation targeting is:",
+  "options": [
+   "Index of Industrial Production",
+   "GDP deflator",
+   "WPI",
+   "CPI (Combined)"
+  ],
+  "answer": "D",
+  "explanation": "The statutory target is defined on CPI-Combined."
+ },
+ {
+  "id": "RBI-ESI-015",
+  "subject": "rbi_esi",
+  "section": "Fiscal Policy",
+  "source": "Practice (original)",
+  "question": "Fiscal deficit equals total expenditure minus:",
+  "options": [
+   "Tax revenue only",
+   "Revenue receipts only",
+   "Total receipts including borrowings",
+   "Total receipts excluding borrowings"
+  ],
+  "answer": "D",
+  "explanation": "Fiscal deficit = borrowing requirement of the government."
+ },
+ {
+  "id": "RBI-ESI-016",
+  "subject": "rbi_esi",
+  "section": "Fiscal Policy",
+  "source": "Practice (original)",
+  "question": "Primary deficit is:",
+  "options": [
+   "Fiscal deficit minus interest payments",
+   "Fiscal deficit plus interest payments",
+   "Revenue deficit minus capital receipts",
+   "Fiscal deficit minus subsidies"
+  ],
+  "answer": "A",
+  "explanation": "It shows borrowing excluding interest burden."
+ },
+ {
+  "id": "RBI-ESI-017",
+  "subject": "rbi_esi",
+  "section": "Fiscal Policy",
+  "source": "Practice (original)",
+  "question": "The FRBM Act was enacted in:",
+  "options": [
+   "2003",
+   "1991",
+   "1998",
+   "2008"
+  ],
+  "answer": "A",
+  "explanation": "Fiscal Responsibility and Budget Management Act, 2003."
+ },
+ {
+  "id": "RBI-ESI-018",
+  "subject": "rbi_esi",
+  "section": "Fiscal Policy",
+  "source": "Practice (original)",
+  "question": "The GST Council is chaired by the:",
+  "options": [
+   "Prime Minister",
+   "Chief Economic Adviser",
+   "RBI Governor",
+   "Union Finance Minister"
+  ],
+  "answer": "D",
+  "explanation": "The Union Finance Minister is the Chairperson."
+ },
+ {
+  "id": "RBI-ESI-019",
+  "subject": "rbi_esi",
+  "section": "Fiscal Policy",
+  "source": "Practice (original)",
+  "question": "Finance Commission is constituted under Article:",
+  "options": [
+   "324",
+   "265",
+   "280",
+   "246"
+  ],
+  "answer": "C",
+  "explanation": "Article 280 provides for the Finance Commission every five years."
+ },
+ {
+  "id": "RBI-ESI-020",
+  "subject": "rbi_esi",
+  "section": "External Sector",
+  "source": "Practice (original)",
+  "question": "The current account of the Balance of Payments does NOT include:",
+  "options": [
+   "Trade in services",
+   "Foreign direct investment",
+   "Trade in goods",
+   "Remittances"
+  ],
+  "answer": "B",
+  "explanation": "FDI is a capital/financial account item."
+ },
+ {
+  "id": "RBI-ESI-021",
+  "subject": "rbi_esi",
+  "section": "External Sector",
+  "source": "Practice (original)",
+  "question": "SDR is a reserve asset created by the:",
+  "options": [
+   "World Bank",
+   "WTO",
+   "IMF",
+   "BIS"
+  ],
+  "answer": "C",
+  "explanation": "Special Drawing Rights supplement member countries' reserves."
+ },
+ {
+  "id": "RBI-ESI-022",
+  "subject": "rbi_esi",
+  "section": "External Sector",
+  "source": "Practice (original)",
+  "question": "The 'World Economic Outlook' report is published by:",
+  "options": [
+   "IMF",
+   "World Bank",
+   "OECD",
+   "UNCTAD"
+  ],
+  "answer": "A",
+  "explanation": "IMF publishes WEO twice a year."
+ },
+ {
+  "id": "RBI-ESI-023",
+  "subject": "rbi_esi",
+  "section": "External Sector",
+  "source": "Practice (original)",
+  "question": "Fall in the value of a currency under a floating exchange rate system is called:",
+  "options": [
+   "Depreciation",
+   "Devaluation",
+   "Appreciation",
+   "Revaluation"
+  ],
+  "answer": "A",
+  "explanation": "Devaluation is a deliberate act under a fixed/pegged regime."
+ },
+ {
+  "id": "RBI-ESI-024",
+  "subject": "rbi_esi",
+  "section": "Development",
+  "source": "Practice (original)",
+  "question": "The Human Development Index is published by:",
+  "options": [
+   "UNDP",
+   "World Bank",
+   "WEF",
+   "IMF"
+  ],
+  "answer": "A",
+  "explanation": "UNDP's HDR covers health, education and income."
+ },
+ {
+  "id": "RBI-ESI-025",
+  "subject": "rbi_esi",
+  "section": "Development",
+  "source": "Practice (original)",
+  "question": "Gini coefficient measures:",
+  "options": [
+   "Inflation",
+   "Income inequality",
+   "Poverty line",
+   "Unemployment"
+  ],
+  "answer": "B",
+  "explanation": "0 = perfect equality, 1 = perfect inequality."
+ },
+ {
+  "id": "RBI-ESI-026",
+  "subject": "rbi_esi",
+  "section": "Development",
+  "source": "Practice (original)",
+  "question": "The Lorenz curve is used to show:",
+  "options": [
+   "Inflation and output",
+   "Distribution of income",
+   "Relation of tax and revenue",
+   "Demand and supply"
+  ],
+  "answer": "B",
+  "explanation": "The farther from the line of equality, the higher the inequality."
+ },
+ {
+  "id": "RBI-ESI-027",
+  "subject": "rbi_esi",
+  "section": "Development",
+  "source": "Practice (original)",
+  "question": "Okun's law relates:",
+  "options": [
+   "Money and prices",
+   "Inflation and interest",
+   "Tax and revenue",
+   "Unemployment and output growth"
+  ],
+  "answer": "D",
+  "explanation": "Higher unemployment is associated with lower GDP growth."
+ },
+ {
+  "id": "RBI-ESI-028",
+  "subject": "rbi_esi",
+  "section": "Development",
+  "source": "Practice (original)",
+  "question": "MGNREGA guarantees how many days of wage employment per rural household?",
+  "options": [
+   "150",
+   "100",
+   "50",
+   "200"
+  ],
+  "answer": "B",
+  "explanation": "MGNREGA, 2005: 100 days of unskilled manual work."
+ },
+ {
+  "id": "RBI-ESI-029",
+  "subject": "rbi_esi",
+  "section": "Development",
+  "source": "Practice (original)",
+  "question": "The national Multidimensional Poverty Index for India is prepared by:",
+  "options": [
+   "NITI Aayog",
+   "RBI",
+   "Finance Ministry",
+   "NSO"
+  ],
+  "answer": "A",
+  "explanation": "NITI Aayog's national MPI uses health, education and living standards."
+ },
+ {
+  "id": "RBI-ESI-030",
+  "subject": "rbi_esi",
+  "section": "Development",
+  "source": "Practice (original)",
+  "question": "The Pradhan Mantri Jan Dhan Yojana was launched in:",
+  "options": [
+   "2014",
+   "2011",
+   "2016",
+   "2018"
+  ],
+  "answer": "A",
+  "explanation": "Launched in August 2014 for financial inclusion."
+ },
+ {
+  "id": "RBIH-ESI-001",
+  "subject": "rbi_esi",
+  "section": "Macroeconomics",
+  "source": "Practice (original)",
+  "question": "The 'impossible trinity' states that a country cannot simultaneously have:",
+  "options": [
+   "Low inflation, low unemployment and high growth",
+   "Free capital flows, fixed exchange rate and independent monetary policy",
+   "Fiscal surplus, trade surplus and stable prices",
+   "Free trade, free capital and free labour movement"
+  ],
+  "answer": "B",
+  "explanation": "Only two of the three can be had at a time."
+ },
+ {
+  "id": "RBIH-ESI-002",
+  "subject": "rbi_esi",
+  "section": "Macroeconomics",
+  "source": "Practice (original)",
+  "question": "The Marshall-Lerner condition says devaluation improves the trade balance if:",
+  "options": [
+   "Sum of export and import demand elasticities exceeds one",
+   "Domestic inflation is zero",
+   "Export elasticity is less than one",
+   "Import demand is perfectly inelastic"
+  ],
+  "answer": "A",
+  "explanation": "Elasticities sum > 1."
+ },
+ {
+  "id": "RBIH-ESI-003",
+  "subject": "rbi_esi",
+  "section": "Macroeconomics",
+  "source": "Practice (original)",
+  "question": "The J-curve effect describes:",
+  "options": [
+   "Output rising then falling in a boom",
+   "Inflation rising then falling after a rate hike",
+   "Income inequality rising then falling",
+   "Trade balance worsening first and improving later after depreciation"
+  ],
+  "answer": "D",
+  "explanation": "Quantities adjust slowly while prices adjust fast."
+ },
+ {
+  "id": "RBIH-ESI-004",
+  "subject": "rbi_esi",
+  "section": "Macroeconomics",
+  "source": "Practice (original)",
+  "question": "'Crowding out' refers to:",
+  "options": [
+   "Banks refusing to lend to small firms",
+   "Foreign investors replacing domestic investors",
+   "Government borrowing raising interest rates and reducing private investment",
+   "Tax cuts reducing government revenue"
+  ],
+  "answer": "C",
+  "explanation": "Higher G borrowing lifts the interest rate."
+ },
+ {
+  "id": "RBIH-ESI-005",
+  "subject": "rbi_esi",
+  "section": "Macroeconomics",
+  "source": "Practice (original)",
+  "question": "A liquidity trap exists when:",
+  "options": [
+   "Inflation is above the target",
+   "Banks hold excess SLR",
+   "Monetary expansion fails to lower interest rates further",
+   "The exchange rate is fixed"
+  ],
+  "answer": "C",
+  "explanation": "Interest rates are near zero and demand for money is highly elastic."
+ },
+ {
+  "id": "RBIH-ESI-006",
+  "subject": "rbi_esi",
+  "section": "Macroeconomics",
+  "source": "Practice (original)",
+  "question": "The Harrod-Domar growth rate is given by:",
+  "options": [
+   "Population growth plus technology growth",
+   "Saving rate divided by capital-output ratio",
+   "Capital-output ratio divided by saving rate",
+   "Investment minus depreciation"
+  ],
+  "answer": "B",
+  "explanation": "g = s/v."
+ },
+ {
+  "id": "RBIH-ESI-007",
+  "subject": "rbi_esi",
+  "section": "Macroeconomics",
+  "source": "Practice (original)",
+  "question": "In the Solow model, sustained long-run growth of income per capita comes from:",
+  "options": [
+   "Technological progress",
+   "Higher capital depreciation",
+   "Population growth",
+   "Higher saving rate alone"
+  ],
+  "answer": "A",
+  "explanation": "Capital accumulation faces diminishing returns."
+ },
+ {
+  "id": "RBIH-ESI-008",
+  "subject": "rbi_esi",
+  "section": "Macroeconomics",
+  "source": "Practice (original)",
+  "question": "Ricardian equivalence suggests that:",
+  "options": [
+   "Inflation cannot be controlled by rates",
+   "Debt-financed tax cuts do not change aggregate demand",
+   "Imports equal exports in the long run",
+   "Deficits always raise growth"
+  ],
+  "answer": "B",
+  "explanation": "Households save to pay future taxes."
+ },
+ {
+  "id": "RBIH-ESI-009",
+  "subject": "rbi_esi",
+  "section": "Macroeconomics",
+  "source": "Practice (original)",
+  "question": "The Fisher effect states that nominal interest rate equals:",
+  "options": [
+   "Repo rate plus CRR",
+   "Real rate minus expected inflation",
+   "Inflation minus growth",
+   "Real interest rate plus expected inflation"
+  ],
+  "answer": "D",
+  "explanation": "i = r + πe."
+ },
+ {
+  "id": "RBIH-ESI-010",
+  "subject": "rbi_esi",
+  "section": "Macroeconomics",
+  "source": "Practice (original)",
+  "question": "NAIRU stands for:",
+  "options": [
+   "National Average Interest Rate of Unemployment",
+   "Non-Adjusted Index of Real Unemployment",
+   "Net Annual Inflation Rate of Unemployment",
+   "Non-Accelerating Inflation Rate of Unemployment"
+  ],
+  "answer": "D",
+  "explanation": "Unemployment rate at which inflation is stable."
+ },
+ {
+  "id": "RBIH-ESI-011",
+  "subject": "rbi_esi",
+  "section": "Macroeconomics",
+  "source": "Practice (original)",
+  "question": "'Dutch disease' is the:",
+  "options": [
+   "Rise in unemployment from automation",
+   "Fall in exports from sanctions",
+   "Decline of manufacturing due to currency appreciation from a resource boom",
+   "Rise of inflation from wage growth"
+  ],
+  "answer": "C",
+  "explanation": "Natural resource exports appreciate the currency."
+ },
+ {
+  "id": "RBIH-ESI-012",
+  "subject": "rbi_esi",
+  "section": "Macroeconomics",
+  "source": "Practice (original)",
+  "question": "Seigniorage is:",
+  "options": [
+   "Profit earned by the issuer of currency",
+   "Tax on foreign income",
+   "Fee on foreign exchange",
+   "Interest on government bonds"
+  ],
+  "answer": "A",
+  "explanation": "Difference between face value and cost of producing money."
+ },
+ {
+  "id": "RBIH-ESI-013",
+  "subject": "rbi_esi",
+  "section": "External Sector",
+  "source": "Practice (original)",
+  "question": "Sterilisation by a central bank means:",
+  "options": [
+   "Freezing the foreign exchange reserves",
+   "Raising the CRR permanently",
+   "Offsetting the monetary effect of forex intervention",
+   "Cancelling old currency notes"
+  ],
+  "answer": "C",
+  "explanation": "Typically done via OMOs or MSS bonds."
+ },
+ {
+  "id": "RBIH-ESI-014",
+  "subject": "rbi_esi",
+  "section": "External Sector",
+  "source": "Practice (original)",
+  "question": "The Real Effective Exchange Rate (REER) is:",
+  "options": [
+   "Rupee-dollar rate adjusted for interest",
+   "Trade-weighted exchange rate adjusted for relative prices",
+   "Forward premium on the rupee",
+   "Average of spot and forward rates"
+  ],
+  "answer": "B",
+  "explanation": "A REER rise signals loss of competitiveness."
+ },
+ {
+  "id": "RBIH-ESI-015",
+  "subject": "rbi_esi",
+  "section": "External Sector",
+  "source": "Practice (original)",
+  "question": "'Terms of trade' is the ratio of:",
+  "options": [
+   "Exports to GDP",
+   "Export price index to import price index",
+   "Imports to GDP",
+   "Exports to imports in value"
+  ],
+  "answer": "B",
+  "explanation": "A rise means exports fetch more imports."
+ },
+ {
+  "id": "RBIH-ESI-016",
+  "subject": "rbi_esi",
+  "section": "Institutions",
+  "source": "Practice (original)",
+  "question": "The N.K. Singh Committee (2017) reviewed:",
+  "options": [
+   "Banking licences",
+   "Priority sector lending",
+   "The FRBM Act",
+   "GST rates"
+  ],
+  "answer": "C",
+  "explanation": "It proposed a debt-to-GDP anchor and a Fiscal Council."
+ },
+ {
+  "id": "RBIH-ESI-017",
+  "subject": "rbi_esi",
+  "section": "Institutions",
+  "source": "Practice (original)",
+  "question": "The Urjit Patel Committee (2014) recommended:",
+  "options": [
+   "Creation of payments banks",
+   "Privatisation of RBI",
+   "CPI as the nominal anchor for monetary policy",
+   "Merger of public sector banks"
+  ],
+  "answer": "C",
+  "explanation": "Led to flexible inflation targeting."
+ },
+ {
+  "id": "RBIH-ESI-018",
+  "subject": "rbi_esi",
+  "section": "Institutions",
+  "source": "Practice (original)",
+  "question": "The 16th Finance Commission is chaired by:",
+  "options": [
+   "Y.V. Reddy",
+   "Arvind Panagariya",
+   "N.K. Singh",
+   "Vijay Kelkar"
+  ],
+  "answer": "B",
+  "explanation": "Constituted in December 2023."
+ },
+ {
+  "id": "RBIH-ESI-019",
+  "subject": "rbi_esi",
+  "section": "Institutions",
+  "source": "Practice (original)",
+  "question": "NITI Aayog replaced the Planning Commission in:",
+  "options": [
+   "2014",
+   "2015",
+   "2017",
+   "2012"
+  ],
+  "answer": "B",
+  "explanation": "Set up on 1 January 2015."
+ },
+ {
+  "id": "RBIH-ESI-020",
+  "subject": "rbi_esi",
+  "section": "Institutions",
+  "source": "Practice (original)",
+  "question": "The Mahalanobis model, stressing heavy industry, formed the basis of the:",
+  "options": [
+   "Fourth Five Year Plan",
+   "Sixth Five Year Plan",
+   "First Five Year Plan",
+   "Second Five Year Plan"
+  ],
+  "answer": "D",
+  "explanation": "The 1956-61 plan."
+ },
+ {
+  "id": "RBIH-ESI-021",
+  "subject": "rbi_esi",
+  "section": "Institutions",
+  "source": "Practice (original)",
+  "question": "The base year of India's WPI series (current revised series) is:",
+  "options": [
+   "2014-15",
+   "1993-94",
+   "2004-05",
+   "2011-12"
+  ],
+  "answer": "D",
+  "explanation": "WPI was rebased to 2011-12 in 2017."
+ },
+ {
+  "id": "RBIH-ESI-022",
+  "subject": "rbi_esi",
+  "section": "Development",
+  "source": "Practice (original)",
+  "question": "The Kuznets curve hypothesises that inequality:",
+  "options": [
+   "Rises continuously with income",
+   "Falls continuously with income",
+   "Stays unchanged",
+   "First rises and then falls as income grows"
+  ],
+  "answer": "D",
+  "explanation": "An inverted-U relation."
+ },
+ {
+  "id": "RBIH-ESI-023",
+  "subject": "rbi_esi",
+  "section": "Development",
+  "source": "Practice (original)",
+  "question": "The Laffer curve shows the relation between:",
+  "options": [
+   "Tax rate and tax revenue",
+   "Inflation and unemployment",
+   "Money supply and prices",
+   "Income and consumption"
+  ],
+  "answer": "A",
+  "explanation": "Revenue may fall beyond a certain tax rate."
+ },
+ {
+  "id": "RBIH-ESI-024",
+  "subject": "rbi_esi",
+  "section": "Development",
+  "source": "Practice (original)",
+  "question": "Gresham's law states that:",
+  "options": [
+   "Inflation reduces savings",
+   "Bad money drives out good money",
+   "Good money drives out bad money",
+   "Supply creates its own demand"
+  ],
+  "answer": "B",
+  "explanation": "Overvalued money circulates, undervalued is hoarded."
+ },
+ {
+  "id": "RBI-FM-001",
+  "subject": "rbi_fm",
+  "section": "Financial Markets",
+  "source": "Practice (original)",
+  "question": "New securities issued directly to investors are sold in the:",
+  "options": [
+   "Money market only",
+   "Primary market",
+   "Secondary market",
+   "Over-the-counter market"
+  ],
+  "answer": "B",
+  "explanation": "IPOs and FPOs are primary market issues."
+ },
+ {
+  "id": "RBI-FM-002",
+  "subject": "rbi_fm",
+  "section": "Financial Markets",
+  "source": "Practice (original)",
+  "question": "Money market instruments have a maturity of up to:",
+  "options": [
+   "Ten years",
+   "One year",
+   "Five years",
+   "Three years"
+  ],
+  "answer": "B",
+  "explanation": "Short-term instruments of up to one year."
+ },
+ {
+  "id": "RBI-FM-003",
+  "subject": "rbi_fm",
+  "section": "Financial Markets",
+  "source": "Practice (original)",
+  "question": "Treasury bills are issued with maturities of:",
+  "options": [
+   "91, 182 and 364 days",
+   "30, 60 and 90 days",
+   "1, 3 and 5 years",
+   "6, 12 and 24 months"
+  ],
+  "answer": "A",
+  "explanation": "Standard T-bill tenors in India."
+ },
+ {
+  "id": "RBI-FM-004",
+  "subject": "rbi_fm",
+  "section": "Financial Markets",
+  "source": "Practice (original)",
+  "question": "A call option gives the holder the right to:",
+  "options": [
+   "Sell the underlying at a fixed price",
+   "Buy the underlying at a fixed price",
+   "Receive dividends",
+   "Borrow at a fixed rate"
+  ],
+  "answer": "B",
+  "explanation": "Right but not the obligation."
+ },
+ {
+  "id": "RBI-FM-005",
+  "subject": "rbi_fm",
+  "section": "Financial Markets",
+  "source": "Practice (original)",
+  "question": "Futures contracts differ from forwards because futures are:",
+  "options": [
+   "Free of margin",
+   "Customised and OTC",
+   "Always settled by delivery",
+   "Standardised and exchange-traded"
+  ],
+  "answer": "D",
+  "explanation": "Forwards are OTC and customised."
+ },
+ {
+  "id": "RBI-FM-006",
+  "subject": "rbi_fm",
+  "section": "Financial Markets",
+  "source": "Practice (original)",
+  "question": "Bond prices and yields are:",
+  "options": [
+   "Directly related",
+   "Unrelated",
+   "Equal always",
+   "Inversely related"
+  ],
+  "answer": "D",
+  "explanation": "When yields rise, prices fall."
+ },
+ {
+  "id": "RBI-FM-007",
+  "subject": "rbi_fm",
+  "section": "Financial Markets",
+  "source": "Practice (original)",
+  "question": "The NAV of a mutual fund scheme is:",
+  "options": [
+   "Total assets divided by liabilities",
+   "Market cap of the AMC",
+   "Face value of units",
+   "(Assets − liabilities) divided by units outstanding"
+  ],
+  "answer": "D",
+  "explanation": "Net Asset Value per unit."
+ },
+ {
+  "id": "RBI-FM-008",
+  "subject": "rbi_fm",
+  "section": "Regulation",
+  "source": "Practice (original)",
+  "question": "The Basel norms are issued by the:",
+  "options": [
+   "IMF",
+   "Basel Committee on Banking Supervision",
+   "World Bank",
+   "FSB"
+  ],
+  "answer": "B",
+  "explanation": "BCBS is hosted by the BIS in Basel."
+ },
+ {
+  "id": "RBI-FM-009",
+  "subject": "rbi_fm",
+  "section": "Regulation",
+  "source": "Practice (original)",
+  "question": "An asset becomes an NPA when principal or interest is overdue for more than:",
+  "options": [
+   "30 days",
+   "90 days",
+   "60 days",
+   "180 days"
+  ],
+  "answer": "B",
+  "explanation": "The 90-days-overdue norm."
+ },
+ {
+  "id": "RBI-FM-010",
+  "subject": "rbi_fm",
+  "section": "Regulation",
+  "source": "Practice (original)",
+  "question": "The RBI Act was passed in:",
+  "options": [
+   "1969",
+   "1934",
+   "1949",
+   "1935"
+  ],
+  "answer": "B",
+  "explanation": "RBI began operations on 1 April 1935."
+ },
+ {
+  "id": "RBI-FM-011",
+  "subject": "rbi_fm",
+  "section": "Regulation",
+  "source": "Practice (original)",
+  "question": "Banking Regulation Act was enacted in:",
+  "options": [
+   "1969",
+   "1956",
+   "1949",
+   "1934"
+  ],
+  "answer": "C",
+  "explanation": "The year RBI was also nationalised."
+ },
+ {
+  "id": "RBI-FM-012",
+  "subject": "rbi_fm",
+  "section": "Regulation",
+  "source": "Practice (original)",
+  "question": "Insurance sector in India is regulated by:",
+  "options": [
+   "IRDAI",
+   "PFRDA",
+   "SEBI",
+   "RBI"
+  ],
+  "answer": "A",
+  "explanation": "Insurance Regulatory and Development Authority."
+ },
+ {
+  "id": "RBI-FM-013",
+  "subject": "rbi_fm",
+  "section": "Regulation",
+  "source": "Practice (original)",
+  "question": "The National Pension System is regulated by:",
+  "options": [
+   "IRDAI",
+   "SEBI",
+   "PFRDA",
+   "NABARD"
+  ],
+  "answer": "C",
+  "explanation": "Pension Fund Regulatory and Development Authority."
+ },
+ {
+  "id": "RBI-FM-014",
+  "subject": "rbi_fm",
+  "section": "Regulation",
+  "source": "Practice (original)",
+  "question": "UPI is operated by:",
+  "options": [
+   "IBA",
+   "RBI",
+   "NPCI",
+   "SEBI"
+  ],
+  "answer": "C",
+  "explanation": "National Payments Corporation of India."
+ },
+ {
+  "id": "RBI-FM-015",
+  "subject": "rbi_fm",
+  "section": "Regulation",
+  "source": "Practice (original)",
+  "question": "Sovereign Gold Bonds are issued by RBI on behalf of the:",
+  "options": [
+   "Government of India",
+   "World Gold Council",
+   "NABARD",
+   "SEBI"
+  ],
+  "answer": "A",
+  "explanation": "They are G-sec-like gold-linked bonds."
+ },
+ {
+  "id": "RBI-FM-016",
+  "subject": "rbi_fm",
+  "section": "Corporate Finance",
+  "source": "Practice (original)",
+  "question": "Current ratio equals:",
+  "options": [
+   "Current assets divided by current liabilities",
+   "Total assets divided by equity",
+   "Current liabilities divided by current assets",
+   "Debt divided by equity"
+  ],
+  "answer": "A",
+  "explanation": "A measure of short-term liquidity."
+ },
+ {
+  "id": "RBI-FM-017",
+  "subject": "rbi_fm",
+  "section": "Corporate Finance",
+  "source": "Practice (original)",
+  "question": "IRR is the discount rate at which NPV is:",
+  "options": [
+   "Equal to the cost of capital",
+   "Maximum",
+   "Zero",
+   "Equal to initial investment"
+  ],
+  "answer": "C",
+  "explanation": "IRR makes NPV zero."
+ },
+ {
+  "id": "RBI-FM-018",
+  "subject": "rbi_fm",
+  "section": "Corporate Finance",
+  "source": "Practice (original)",
+  "question": "The P/E ratio is:",
+  "options": [
+   "Dividend divided by price",
+   "Market price per share divided by EPS",
+   "EPS divided by price",
+   "Book value divided by price"
+  ],
+  "answer": "B",
+  "explanation": "Price to earnings."
+ },
+ {
+  "id": "RBI-FM-019",
+  "subject": "rbi_fm",
+  "section": "Corporate Finance",
+  "source": "Practice (original)",
+  "question": "Debt-equity ratio measures:",
+  "options": [
+   "Liquidity",
+   "Dividend yield",
+   "Financial leverage",
+   "Operating efficiency"
+  ],
+  "answer": "C",
+  "explanation": "Debt relative to shareholders' funds."
+ },
+ {
+  "id": "RBI-FM-020",
+  "subject": "rbi_fm",
+  "section": "Corporate Finance",
+  "source": "Practice (original)",
+  "question": "WACC stands for:",
+  "options": [
+   "Wide Area Capital Count",
+   "Working Asset Cost Curve",
+   "Weighted Average Cost of Capital",
+   "Weighted Annual Cash Cycle"
+  ],
+  "answer": "C",
+  "explanation": "Blended cost of debt and equity."
+ },
+ {
+  "id": "RBI-FM-021",
+  "subject": "rbi_fm",
+  "section": "Management",
+  "source": "Practice (original)",
+  "question": "POSDCORB was coined by:",
+  "options": [
+   "Luther Gulick",
+   "Henri Fayol",
+   "F.W. Taylor",
+   "Peter Drucker"
+  ],
+  "answer": "A",
+  "explanation": "Planning, Organising, Staffing, Directing, Co-ordinating, Reporting, Budgeting."
+ },
+ {
+  "id": "RBI-FM-022",
+  "subject": "rbi_fm",
+  "section": "Management",
+  "source": "Practice (original)",
+  "question": "The 14 principles of management were given by:",
+  "options": [
+   "F.W. Taylor",
+   "Henri Fayol",
+   "Elton Mayo",
+   "Max Weber"
+  ],
+  "answer": "B",
+  "explanation": "Fayol is the father of modern management theory."
+ },
+ {
+  "id": "RBI-FM-023",
+  "subject": "rbi_fm",
+  "section": "Management",
+  "source": "Practice (original)",
+  "question": "The father of Scientific Management is:",
+  "options": [
+   "Peter Drucker",
+   "Douglas McGregor",
+   "Henri Fayol",
+   "F.W. Taylor"
+  ],
+  "answer": "D",
+  "explanation": "Time and motion studies."
+ },
+ {
+  "id": "RBI-FM-024",
+  "subject": "rbi_fm",
+  "section": "Management",
+  "source": "Practice (original)",
+  "question": "At the top of Maslow's hierarchy is:",
+  "options": [
+   "Esteem",
+   "Self-actualisation",
+   "Social needs",
+   "Safety"
+  ],
+  "answer": "B",
+  "explanation": "Physiological → safety → social → esteem → self-actualisation."
+ },
+ {
+  "id": "RBI-FM-025",
+  "subject": "rbi_fm",
+  "section": "Management",
+  "source": "Practice (original)",
+  "question": "Herzberg's two-factor theory has hygiene factors and:",
+  "options": [
+   "Regulators",
+   "Stressors",
+   "Inhibitors",
+   "Motivators"
+  ],
+  "answer": "D",
+  "explanation": "Hygiene prevent dissatisfaction; motivators create satisfaction."
+ },
+ {
+  "id": "RBI-FM-026",
+  "subject": "rbi_fm",
+  "section": "Management",
+  "source": "Practice (original)",
+  "question": "Theory X and Theory Y were proposed by:",
+  "options": [
+   "Douglas McGregor",
+   "Victor Vroom",
+   "Abraham Maslow",
+   "Frederick Herzberg"
+  ],
+  "answer": "A",
+  "explanation": "Two assumptions about worker behaviour."
+ },
+ {
+  "id": "RBI-FM-027",
+  "subject": "rbi_fm",
+  "section": "Management",
+  "source": "Practice (original)",
+  "question": "SWOT analysis stands for Strengths, Weaknesses, Opportunities and:",
+  "options": [
+   "Targets",
+   "Threats",
+   "Trends",
+   "Tactics"
+  ],
+  "answer": "B",
+  "explanation": "A strategic planning tool."
+ },
+ {
+  "id": "RBIH-FM-001",
+  "subject": "rbi_fm",
+  "section": "Investments",
+  "source": "Practice (original)",
+  "question": "In CAPM, expected return equals:",
+  "options": [
+   "Market return minus beta",
+   "Beta times risk-free rate",
+   "Risk-free rate plus alpha",
+   "Risk-free rate plus beta times market risk premium"
+  ],
+  "answer": "D",
+  "explanation": "E(R) = Rf + β(Rm − Rf)."
+ },
+ {
+  "id": "RBIH-FM-002",
+  "subject": "rbi_fm",
+  "section": "Investments",
+  "source": "Practice (original)",
+  "question": "The Sharpe ratio is:",
+  "options": [
+   "(Portfolio return − risk-free rate) / beta",
+   "Portfolio return / beta",
+   "(Portfolio return − risk-free rate) / standard deviation",
+   "Alpha / standard deviation"
+  ],
+  "answer": "C",
+  "explanation": "Treynor uses beta; Sharpe uses total risk."
+ },
+ {
+  "id": "RBIH-FM-003",
+  "subject": "rbi_fm",
+  "section": "Investments",
+  "source": "Practice (original)",
+  "question": "The beta of a risk-free asset is:",
+  "options": [
+   "Minus one",
+   "Infinity",
+   "One",
+   "Zero"
+  ],
+  "answer": "D",
+  "explanation": "No sensitivity to market movement."
+ },
+ {
+  "id": "RBIH-FM-004",
+  "subject": "rbi_fm",
+  "section": "Investments",
+  "source": "Practice (original)",
+  "question": "Duration of a zero-coupon bond equals its:",
+  "options": [
+   "Yield",
+   "Half of its maturity",
+   "Coupon rate",
+   "Time to maturity"
+  ],
+  "answer": "D",
+  "explanation": "No intermediate cash flows."
+ },
+ {
+  "id": "RBIH-FM-005",
+  "subject": "rbi_fm",
+  "section": "Investments",
+  "source": "Practice (original)",
+  "question": "The Gordon growth model gives price as:",
+  "options": [
+   "D0 × (r − g)",
+   "D1 / (r − g)",
+   "E1 / r",
+   "D1 × (r + g)"
+  ],
+  "answer": "B",
+  "explanation": "Dividend discount model with constant growth."
+ },
+ {
+  "id": "RBIH-FM-006",
+  "subject": "rbi_fm",
+  "section": "Investments",
+  "source": "Practice (original)",
+  "question": "Black-Scholes pricing needs how many main inputs?",
+  "options": [
+   "Two",
+   "Five: price, strike, time, rate, volatility",
+   "Three",
+   "Seven"
+  ],
+  "answer": "B",
+  "explanation": "S, K, T, r and σ."
+ },
+ {
+  "id": "RBIH-FM-007",
+  "subject": "rbi_fm",
+  "section": "Investments",
+  "source": "Practice (original)",
+  "question": "Put-call parity links the price of a call, a put, the stock and the:",
+  "options": [
+   "Futures price",
+   "Present value of the strike price",
+   "Dividend yield",
+   "Beta"
+  ],
+  "answer": "B",
+  "explanation": "C − P = S − PV(K)."
+ },
+ {
+  "id": "RBIH-FM-008",
+  "subject": "rbi_fm",
+  "section": "Corporate Finance",
+  "source": "Practice (original)",
+  "question": "Modigliani-Miller theorem (no taxes) says firm value is:",
+  "options": [
+   "Dependent on dividends",
+   "Maximum at full equity",
+   "Maximum at full debt",
+   "Independent of capital structure"
+  ],
+  "answer": "D",
+  "explanation": "Value is driven by assets, not financing mix."
+ },
+ {
+  "id": "RBIH-FM-009",
+  "subject": "rbi_fm",
+  "section": "Corporate Finance",
+  "source": "Practice (original)",
+  "question": "Degree of Financial Leverage equals:",
+  "options": [
+   "Contribution / EBIT",
+   "EBIT / sales",
+   "EBIT / (EBIT − interest)",
+   "Debt / equity"
+  ],
+  "answer": "C",
+  "explanation": "Sensitivity of EPS to EBIT."
+ },
+ {
+  "id": "RBIH-FM-010",
+  "subject": "rbi_fm",
+  "section": "Corporate Finance",
+  "source": "Practice (original)",
+  "question": "Degree of Operating Leverage equals:",
+  "options": [
+   "EBIT / (EBIT − interest)",
+   "Sales / EBIT",
+   "Fixed cost / sales",
+   "Contribution / EBIT"
+  ],
+  "answer": "D",
+  "explanation": "Sensitivity of EBIT to sales."
+ },
+ {
+  "id": "RBIH-FM-011",
+  "subject": "rbi_fm",
+  "section": "Regulation",
+  "source": "Practice (original)",
+  "question": "Under Basel III, the minimum Liquidity Coverage Ratio is:",
+  "options": [
+   "50%",
+   "150%",
+   "100%",
+   "75%"
+  ],
+  "answer": "C",
+  "explanation": "HQLA / net cash outflow over 30 days."
+ },
+ {
+  "id": "RBIH-FM-012",
+  "subject": "rbi_fm",
+  "section": "Regulation",
+  "source": "Practice (original)",
+  "question": "The Net Stable Funding Ratio minimum under Basel III is:",
+  "options": [
+   "100%",
+   "120%",
+   "80%",
+   "90%"
+  ],
+  "answer": "A",
+  "explanation": "Available stable funding / required stable funding."
+ },
+ {
+  "id": "RBIH-FM-013",
+  "subject": "rbi_fm",
+  "section": "Regulation",
+  "source": "Practice (original)",
+  "question": "In India, minimum total CRAR including Capital Conservation Buffer is:",
+  "options": [
+   "13%",
+   "9%",
+   "8%",
+   "11.5%"
+  ],
+  "answer": "D",
+  "explanation": "9% minimum + 2.5% CCB."
+ },
+ {
+  "id": "RBIH-FM-014",
+  "subject": "rbi_fm",
+  "section": "Regulation",
+  "source": "Practice (original)",
+  "question": "The standing deposit facility (SDF) rate is set at:",
+  "options": [
+   "25 bps below the repo rate",
+   "50 bps below the repo rate",
+   "Equal to the repo rate",
+   "25 bps above the repo rate"
+  ],
+  "answer": "A",
+  "explanation": "SDF is the floor of the LAF corridor."
+ },
+ {
+  "id": "RBIH-FM-015",
+  "subject": "rbi_fm",
+  "section": "Regulation",
+  "source": "Practice (original)",
+  "question": "Reverse repo operation by RBI:",
+  "options": [
+   "Injects liquidity",
+   "Absorbs liquidity from the system",
+   "Raises CRR",
+   "Changes the bank rate"
+  ],
+  "answer": "B",
+  "explanation": "RBI borrows from banks."
+ },
+ {
+  "id": "RBIH-FM-016",
+  "subject": "rbi_fm",
+  "section": "Regulation",
+  "source": "Practice (original)",
+  "question": "The Insolvency and Bankruptcy Code was enacted in:",
+  "options": [
+   "2016",
+   "2013",
+   "2020",
+   "2018"
+  ],
+  "answer": "A",
+  "explanation": "Time-bound resolution of insolvency."
+ },
+ {
+  "id": "RBIH-FM-017",
+  "subject": "rbi_fm",
+  "section": "Management",
+  "source": "Practice (original)",
+  "question": "Mintzberg's managerial roles are interpersonal, informational and:",
+  "options": [
+   "Decisional",
+   "Strategic",
+   "Operational",
+   "Financial"
+  ],
+  "answer": "A",
+  "explanation": "Ten roles in three groups."
+ },
+ {
+  "id": "RBIH-FM-018",
+  "subject": "rbi_fm",
+  "section": "Management",
+  "source": "Practice (original)",
+  "question": "Vroom's expectancy theory has valence, instrumentality and:",
+  "options": [
+   "Affiliation",
+   "Equity",
+   "Hygiene",
+   "Expectancy"
+  ],
+  "answer": "D",
+  "explanation": "Motivation = E × I × V."
+ },
+ {
+  "id": "RBIH-FM-019",
+  "subject": "rbi_fm",
+  "section": "Management",
+  "source": "Practice (original)",
+  "question": "Tuckman's group stages are forming, storming, norming and:",
+  "options": [
+   "Planning",
+   "Adjusting",
+   "Reforming",
+   "Performing"
+  ],
+  "answer": "D",
+  "explanation": "Adjourning was added later."
+ },
+ {
+  "id": "RBIH-FM-020",
+  "subject": "rbi_fm",
+  "section": "Management",
+  "source": "Practice (original)",
+  "question": "In the BCG matrix a 'cash cow' has:",
+  "options": [
+   "Low share in a high-growth market",
+   "High market share in a low-growth market",
+   "Low share in a low-growth market",
+   "High share in a high-growth market"
+  ],
+  "answer": "B",
+  "explanation": "Generates cash with little investment."
+ },
+ {
+  "id": "RBIH-FM-021",
+  "subject": "rbi_fm",
+  "section": "Management",
+  "source": "Practice (original)",
+  "question": "Six Sigma aims at no more than how many defects per million opportunities?",
+  "options": [
+   "3.4",
+   "340",
+   "34",
+   "0.34"
+  ],
+  "answer": "A",
+  "explanation": "Near-zero defect quality standard."
+ },
+ {
+  "id": "RBIH-FM-022",
+  "subject": "rbi_fm",
+  "section": "Management",
+  "source": "Practice (original)",
+  "question": "The Hawthorne studies were led by:",
+  "options": [
+   "Chester Barnard",
+   "Frederick Taylor",
+   "Henri Fayol",
+   "Elton Mayo"
+  ],
+  "answer": "D",
+  "explanation": "Human relations approach."
+ },
+ {
+  "id": "RBIH-FM-023",
+  "subject": "rbi_fm",
+  "section": "Management",
+  "source": "Practice (original)",
+  "question": "Which is NOT one of Porter's five forces?",
+  "options": [
+   "Rivalry among competitors",
+   "Government regulation",
+   "Bargaining power of buyers",
+   "Threat of new entrants"
+  ],
+  "answer": "B",
+  "explanation": "The five include substitutes and suppliers' power."
+ },
+ {
+  "id": "RBIH-FM-024",
+  "subject": "rbi_fm",
+  "section": "Management",
+  "source": "Practice (original)",
+  "question": "'Kaizen' refers to:",
+  "options": [
+   "Zero inventory",
+   "Customer segmentation",
+   "Quality circle",
+   "Continuous improvement"
+  ],
+  "answer": "D",
+  "explanation": "A Japanese philosophy."
+ }
+]

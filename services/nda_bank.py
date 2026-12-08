@@ -27,6 +27,7 @@ flagged in the UI so they are never mistaken for real PYQs.
 
 import json
 import logging
+import re
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
@@ -44,6 +45,7 @@ VALID_SUBJECTS = (
     "bank_english", "bank_quant", "bank_reasoning", "bank_ga",
     "cet_gk", "cet_raj", "cet_lang", "cet_reasoning", "cet_computer",
     "upsc_gs", "upsc_csat",
+    "rbi_esi", "rbi_fm",
 )
 _LETTERS = "ABCD"
 
@@ -69,9 +71,25 @@ class NdaQuestion:
         return self.source.upper().startswith("SAMPLE")
 
     @property
+    def lang_neutral(self) -> bool:
+        """Language-subject questions (English/Hindi language tests) do not change with the medium."""
+        return self.subject in ("cet_lang", "ssc_english", "bank_english") or (
+            self.subject == "gat" and self.section.lower() == "english"
+        )
+
+    @property
+    def level(self) -> str:
+        """'hard' for the hard sets (ids like CETH-..., BANKH-..., SSCH-...), otherwise 'easy'."""
+        return "hard" if re.match(r"^[A-Z]+H-", self.qid) else "easy"
+
+    @property
     def hindi_ok(self) -> bool:
-        """True if the question can be shown in Hindi (translated, or already written in Hindi)."""
-        return bool(self.q_hi) or any("\u0900" <= ch <= "\u097f" for ch in self.question)
+        """True if the question can be shown in Hindi medium (translated, written in Hindi, or a language test)."""
+        return (
+            bool(self.q_hi)
+            or self.lang_neutral
+            or any("\u0900" <= ch <= "\u097f" for ch in self.question)
+        )
 
     def render(self, lang: str = "en") -> Tuple[str, List[str], str]:
         """(question, 4 options, explanation) for lang: 'en' | 'hi' | 'both'. Falls back to English."""

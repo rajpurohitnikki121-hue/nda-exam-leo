@@ -138,8 +138,38 @@ for _s, _n, _m in (("upsc_gs", 100, 2.0), ("upsc_csat", 80, 2.5)):
 SUBJECT_LABEL.update({"upsc_gs": "GS (NCERT based)", "upsc_csat": "CSAT"})
 SUBJECT_ICON.update({"upsc_gs": "🇮🇳", "upsc_csat": "🧮"})
 PAPER_LABEL.update({"upscgs": "UPSC GS Paper I (NCERT based)", "upsccsat": "UPSC CSAT Paper II"})
-SINGLE_PAPER_SUBJECT = {**SSC_PAPER_SUBJECT, **BANK_PAPER_SUBJECT, **CET_PAPER_SUBJECT, **UPSC_PAPER_SUBJECT}
-EXAM_SUBJECTS = {"nda": ("maths", "gat"), "ssc": SSC_ORDER, "bank": BANK_SUBJECTS, "cet": CET_ORDER, "upsc": UPSC_ORDER}
+# ---- RBI Grade B (Officers) -------------------------------------------------------------------
+# Phase 1 (qualifying, objective): Reasoning 60 + GA 80 + English 30 + Quant 30 = 200 Q, 120 min, -0.25 per wrong.
+#   It re-uses the banking sections (bank_reasoning / bank_ga / bank_english / bank_quant).
+# Phase 2 (300 marks, 3 papers): Paper I Economic & Social Issues, Paper II English Writing Skills,
+#   Paper III Finance & Management. Papers I and III = 50 marks objective (30 Q, 30 min) + 50 marks
+#   descriptive. Only the objective parts are scored here; descriptive practice is under "Written type".
+RBI1_ORDER = ("bank_reasoning", "bank_ga", "bank_english", "bank_quant")
+RBI1_WEIGHTS = (60, 80, 30, 30)
+RBI1_FULL_COUNT = 200
+RBI1_SECONDS_PER_Q = 36  # 120 min / 200 Q
+RBI2_ORDER = ("rbi_esi", "rbi_fm")
+RBI_PAPER_SUBJECT = {"rbiesi": "rbi_esi", "rbifm": "rbi_fm"}
+for _s in RBI2_ORDER:
+    MARKS[_s] = round(50 / 30, 4)  # 30 objective Q = 50 marks
+    PENALTY[_s] = round(50 / 30 / 4, 2)  # 1/4 negative
+    FULL_COUNT[_s] = 30
+    FULL_MINUTES[_s] = 30
+RBI2_FULL_COUNT = 60
+SUBJECT_LABEL.update({"rbi_esi": "Economic & Social Issues", "rbi_fm": "Finance & Management"})
+SUBJECT_ICON.update({"rbi_esi": "📈", "rbi_fm": "💼"})
+PAPER_LABEL.update(
+    {
+        "rbi1": "RBI Grade B Phase 1",
+        "rbi2": "RBI Grade B Phase 2 (ESI + F&M objective)",
+        "rbiesi": "RBI Phase 2 · Economic & Social Issues",
+        "rbifm": "RBI Phase 2 · Finance & Management",
+    }
+)
+SINGLE_PAPER_SUBJECT = {
+    **SSC_PAPER_SUBJECT, **BANK_PAPER_SUBJECT, **CET_PAPER_SUBJECT, **UPSC_PAPER_SUBJECT, **RBI_PAPER_SUBJECT,
+}
+EXAM_SUBJECTS = {"nda": ("maths", "gat"), "ssc": SSC_ORDER, "bank": BANK_SUBJECTS + RBI2_ORDER, "cet": CET_ORDER, "upsc": UPSC_ORDER}
 SECTION_PREFIXES = {"nda": "s_", "ssc": "t_", "bank": "b_", "cet": "r_", "upsc": "u_"}
 
 GAT_ENGLISH_FULL = 50  # English part of the GAT paper
@@ -159,7 +189,7 @@ def exam_of_paper(paper: str) -> str:
     """"nda" | "ssc" | "bank" for any paper key (mixed, single section or topic-wise)."""
     if paper == "ssc" or paper in SSC_PAPER_SUBJECT or paper.startswith(SECTION_PREFIXES["ssc"]):
         return "ssc"
-    if paper == "bank" or paper in BANK_PAPER_SUBJECT or paper.startswith(SECTION_PREFIXES["bank"]):
+    if paper in ("bank", "rbi1", "rbi2") or paper in RBI_PAPER_SUBJECT or paper in BANK_PAPER_SUBJECT or paper.startswith(SECTION_PREFIXES["bank"]):
         return "bank"
     if paper == "cet" or paper in CET_PAPER_SUBJECT or paper.startswith(SECTION_PREFIXES["cet"]):
         return "cet"
@@ -231,10 +261,10 @@ def is_valid_paper(bank: NdaBank, paper: str) -> bool:
 
 
 def _balanced(
-    pools: List[List[NdaQuestion]], subjects: tuple, total: int, rng: random.Random, seen
+    pools: List[List[NdaQuestion]], subjects: tuple, total: int, rng: random.Random, seen, weights=None
 ) -> List[NdaQuestion]:
     """Share of each section follows the real paper (weights = full-paper question counts)."""
-    weights = [FULL_COUNT[s] for s in subjects]
+    weights = list(weights or [FULL_COUNT[s] for s in subjects])
     wsum = sum(weights)
     raw = [total * w / wsum for w in weights]
     quotas = [int(x) for x in raw]
@@ -267,6 +297,7 @@ class PaperPlan:
     requested: int
     full: bool
     repeated: int = 0  # how many picked questions the user has seen before
+    duration_s: Optional[int] = None  # fixed time (RBI Phase 1); otherwise worked out per subject
 
     @property
     def shortage(self) -> bool:
@@ -286,12 +317,15 @@ def _seconds_for(questions: List[NdaQuestion], full: bool) -> int:
     return max(60, int(round(secs)))
 
 
+_HARD_FIRST = [True]  # custom-size tests serve hard CET questions first; level tests switch this off
+
+
 def _sample(pool: List[NdaQuestion], k: int, rng: random.Random, seen) -> List[NdaQuestion]:
     """Random pick that prefers questions the user has not seen yet."""
     k = min(k, len(pool))
     fresh = [q for q in pool if q.qid not in seen]
     # Hard-level questions (ids starting "CETH-") are served first, easy ones fill the gap.
-    hard = [q for q in fresh if q.qid.startswith("CETH-")]
+    hard = [q for q in fresh if q.qid.startswith("CETH-")] if _HARD_FIRST[0] else []
     if 0 < len(hard) < len(fresh):
         easy = [q for q in fresh if not q.qid.startswith("CETH-")]
         if len(hard) >= k:
@@ -308,6 +342,65 @@ def _sample(pool: List[NdaQuestion], k: int, rng: random.Random, seen) -> List[N
     return picked
 
 
+class _FilteredBank:
+    """Read-only view of the bank that only holds questions passing `pred`."""
+
+    def __init__(self, bank: NdaBank, pred) -> None:
+        self._qs = [q for q in bank.all() if pred(q)]
+
+    def all(self) -> List[NdaQuestion]:
+        return list(self._qs)
+
+    def by_subject(self, subject: str) -> List[NdaQuestion]:
+        return [q for q in self._qs if q.subject == subject]
+
+
+LEVELS = {"e": "easy", "m": "medium", "h": "hard"}  # "x" = no level chosen (custom tests)
+LEVEL_NAME = {"easy": "🟢 Easy", "medium": "🟡 Medium", "hard": "🔴 Hard"}
+
+
+def _level_avoid(bank, level: str, rng: random.Random) -> frozenset:
+    """Ids to steer away from so that the picked paper matches the level.
+
+    easy -> avoid hard sets; hard -> avoid easy sets; medium -> an even mix of both
+    (per subject, the bigger side is thinned out). Where a subject has only one kind
+    of question the level cannot change anything and the other kind simply fills in.
+    """
+    qs = bank.all()
+    if level == "easy":
+        return frozenset(q.qid for q in qs if q.level == "hard")
+    if level == "hard":
+        return frozenset(q.qid for q in qs if q.level == "easy")
+    avoid = set()
+    for subject in {q.subject for q in qs}:
+        easy = [q for q in qs if q.subject == subject and q.level == "easy"]
+        hard = [q for q in qs if q.subject == subject and q.level == "hard"]
+        if easy and hard:
+            big, small = (easy, hard) if len(easy) > len(hard) else (hard, easy)
+            avoid |= {q.qid for q in rng.sample(big, len(big) - len(small))}
+    return frozenset(avoid)
+
+
+def level_counts(bank, paper: str) -> Dict[str, int]:
+    """{'easy': n, 'hard': n} of the questions a paper can draw from (for the level screen)."""
+    qs = _build_plan(bank, paper, 10 ** 6, random.Random(0), frozenset()).questions
+    return {"easy": sum(q.level == "easy" for q in qs), "hard": sum(q.level == "hard" for q in qs)}
+
+
+def medium_stats(bank, paper: str, lang: str) -> tuple:
+    """(usable, total) questions of a paper in this medium; language-test questions are not counted."""
+    allq = [q for q in _build_plan(bank, paper, 10 ** 6, random.Random(0), frozenset()).questions if not q.lang_neutral]
+    if lang != "hi":
+        return len(allq), len(allq)
+    return sum(1 for q in allq if q.hindi_ok), len(allq)
+
+
+def level_fill(bank, paper: str, level: str) -> tuple:
+    """(questions of that level in a full paper, paper size) - shows how real a level choice is."""
+    qs = build_plan(bank, paper, 0, rng=random.Random(0), level=level).questions
+    return sum(1 for q in qs if q.level == level), len(qs)
+
+
 def build_plan(
     bank: NdaBank,
     paper: str,
@@ -315,13 +408,26 @@ def build_plan(
     rng: Optional[random.Random] = None,
     seen=None,
     lang: str = "en",
+    level: str = "x",
 ) -> PaperPlan:
-    """Pick questions for a test. `lang`: en | hi | both (hi prefers Hindi-available questions). `seen` = question ids this user already got (they are avoided)."""
+    """Pick questions for a test.
+
+    lang  : "en" | "hi". Hindi medium only uses questions that exist in Hindi (plus language-test
+            questions, which do not depend on the medium); the paper gets shorter if there are too few.
+    level : "easy" | "medium" | "hard" (full tests), "x" = no level (custom tests, hard CET first).
+    seen  : question ids this user already got (they are avoided while fresh ones exist).
+    """
+    rng = rng or random.Random()
     seen = frozenset(seen or ())
+    view = _FilteredBank(bank, lambda q: q.hindi_ok) if lang == "hi" else bank
     pick_seen = seen
-    if lang == "hi":  # prefer questions that exist in Hindi: treat the others as "already seen"
-        pick_seen = seen | frozenset(q.qid for q in bank.all() if not q.hindi_ok)
-    plan = _build_plan(bank, paper, count, rng, pick_seen)
+    _HARD_FIRST[0] = level == "x"
+    try:
+        if level in ("easy", "medium", "hard"):
+            pick_seen = seen | _level_avoid(view, level, rng)
+        plan = _build_plan(view, paper, count, rng, pick_seen)
+    finally:
+        _HARD_FIRST[0] = True
     plan.repeated = sum(1 for q in plan.questions if q.qid in seen)
     return plan
 
@@ -353,6 +459,22 @@ def _build_plan(bank: NdaBank, paper: str, count: int, rng, seen) -> PaperPlan:
         requested = CET_FULL_COUNT if full else count
         return PaperPlan(
             questions=_balanced(pools, CET_ORDER, requested, rng, seen), requested=requested, full=full
+        )
+
+    if paper == "rbi1":  # RBI Grade B Phase 1: 60 reasoning / 80 GA / 30 English / 30 quant, 120 min
+        pools = [bank.by_subject(s) for s in RBI1_ORDER]
+        requested = RBI1_FULL_COUNT if full else count
+        picked = _balanced(pools, RBI1_ORDER, requested, rng, seen, RBI1_WEIGHTS)
+        return PaperPlan(
+            questions=picked, requested=requested, full=full,
+            duration_s=max(60, len(picked) * RBI1_SECONDS_PER_Q),
+        )
+
+    if paper == "rbi2":  # RBI Grade B Phase 2 objective parts: ESI 30 + Finance & Management 30
+        pools = [bank.by_subject(s) for s in RBI2_ORDER]
+        requested = RBI2_FULL_COUNT if full else count
+        return PaperPlan(
+            questions=_balanced(pools, RBI2_ORDER, requested, rng, seen), requested=requested, full=full
         )
 
     if paper == "bank":  # Banking prelims: English 30 / Quant 35 / Reasoning 35
@@ -455,7 +577,7 @@ def new_session(user_id: int, paper: str, negative: bool, plan: PaperPlan) -> Ex
         paper=paper,
         negative=negative,
         plan=plan,
-        duration_s=_seconds_for(plan.questions, plan.full),
+        duration_s=plan.duration_s or _seconds_for(plan.questions, plan.full),
     )
 
 

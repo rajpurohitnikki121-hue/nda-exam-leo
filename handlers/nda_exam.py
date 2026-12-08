@@ -29,8 +29,10 @@ LETTERS = "ABCD"
 EXAM_PREFIX = {"ssc": "SSC ", "bank": "Banking ", "cet": "Rajasthan CET ", "upsc": "UPSC "}
 EXTRA_EXAMS = ("ssc", "bank", "cet", "upsc")
 COUNT_CHOICES = (10, 25, 50)
-LANG_CODE = {"e": "en", "h": "hi", "b": "both"}
-LANG_NAME = {"en": "🇬🇧 English", "hi": "🇮🇳 हिंदी", "both": "🌐 Hindi + English"}
+LANG_CODE = {"e": "en", "h": "hi"}
+LANG_NAME = {"en": "🇬🇧 English medium", "hi": "🇮🇳 हिंदी माध्यम"}
+LEVEL_CODE = {"e": "easy", "m": "medium", "h": "hard", "x": "x"}
+LEVEL_CHAR = {v: k for k, v in LEVEL_CODE.items()}
 
 # One active test per user. LAST keeps the finished test for "Review mistakes".
 ACTIVE: Dict[int, engine.ExamSession] = {}
@@ -79,6 +81,10 @@ def _full_info(paper: str) -> str:
         return "100 Q · 60 min"
     if paper == "cet":
         return "120 Q · 150 min"
+    if paper == "rbi1":
+        return "200 Q · 120 min"
+    if paper == "rbi2":
+        return "60 Q · 60 min"
     if paper in engine.SINGLE_PAPER_SUBJECT:
         subject = engine.SINGLE_PAPER_SUBJECT[paper]
         return f"{engine.FULL_COUNT[subject]} Q · {engine.FULL_MINUTES[subject]:g} min"
@@ -151,34 +157,34 @@ def _count_kb(paper: str) -> InlineKeyboardMarkup:
         exam = engine.exam_of_paper(paper)
         back = NdaCB(a="secs", v="" if exam == "nda" else exam)
     else:
-        if paper in ("ssc", "bank", "cet"):
-            name = {"ssc": "SSC", "bank": "Banking Prelims", "cet": "CET"}[paper]
-            full_label = f"📄 Full {name} paper ({_full_info(paper)})"
+        if paper in ("ssc", "bank", "cet", "rbi1", "rbi2"):
+            name = {"ssc": "SSC", "bank": "Banking Prelims", "cet": "CET", "rbi1": "RBI Phase 1", "rbi2": "RBI Phase 2"}[paper]
+            full_label = f"📄 Full test · {name} ({_full_info(paper)})"
         elif paper in engine.SINGLE_PAPER_SUBJECT:
-            full_label = f"📄 Full section ({_full_info(paper)})"
+            full_label = f"📄 Full test · section ({_full_info(paper)})"
         else:
-            full_label = f"📄 Full NDA paper ({_full_info(paper)})"
-        b.row(InlineKeyboardButton(text=full_label, callback_data=NdaCB(a="cnt", v=f"{paper}-0").pack()))
-        back = _home_cb(engine.exam_of_paper(paper))
+            full_label = f"📄 Full test · NDA paper ({_full_info(paper)})"
+        b.row(InlineKeyboardButton(text=full_label, callback_data=NdaCB(a="lvl", v=paper).pack()))
+        back = NdaCB(a="rbi") if paper in ("rbi1", "rbi2", "rbiesi", "rbifm") else _home_cb(engine.exam_of_paper(paper))
     b.row(InlineKeyboardButton(text="⬅️ Back", callback_data=back.pack()))
     return b.as_markup()
 
 
-def _neg_kb(paper: str, count: int, lang: str = "e") -> InlineKeyboardMarkup:
+def _neg_kb(paper: str, count: int, lang: str = "e", level: str = "x") -> InlineKeyboardMarkup:
     b = InlineKeyboardBuilder()
     b.row(
         InlineKeyboardButton(
-            text="✅ Negative marking ON (NDA style)",
-            callback_data=NdaCB(a="go", v=f"{paper}-{count}-1-{lang}").pack(),
+            text="✅ Negative marking ON",
+            callback_data=NdaCB(a="go", v=f"{paper}-{count}-1-{lang}-{level}").pack(),
         )
     )
     b.row(
         InlineKeyboardButton(
             text="🚫 Negative marking OFF",
-            callback_data=NdaCB(a="go", v=f"{paper}-{count}-0-{lang}").pack(),
+            callback_data=NdaCB(a="go", v=f"{paper}-{count}-0-{lang}-{level}").pack(),
         )
     )
-    b.row(InlineKeyboardButton(text="⬅️ Back", callback_data=NdaCB(a="cnt", v=f"{paper}-{count}").pack()))
+    b.row(InlineKeyboardButton(text="⬅️ Back", callback_data=NdaCB(a="cnt", v=f"{paper}-{count}-{level}").pack()))
     return b.as_markup()
 
 
@@ -290,6 +296,7 @@ def _bank_home_kb() -> InlineKeyboardMarkup:
         InlineKeyboardButton(text="🧩 Reasoning", callback_data=NdaCB(a="paper", v="bankreasoning").pack()),
         InlineKeyboardButton(text="🏦 Banking & GA", callback_data=NdaCB(a="paper", v="bankga").pack()),
     )
+    b.row(InlineKeyboardButton(text="🏛️ RBI Grade B (Phase 1 + Phase 2)", callback_data=NdaCB(a="rbi").pack()))
     b.row(InlineKeyboardButton(text="📚 Topic-wise", callback_data=NdaCB(a="secs", v="bank").pack()))
     b.row(InlineKeyboardButton(text="✍️ Written type (Hindi/English)", callback_data=NdaCB(a="wr", v="b").pack()))
     b.row(InlineKeyboardButton(text="📊 Marking scheme", callback_data=NdaCB(a="info", v="bank").pack()))
@@ -307,6 +314,42 @@ async def cmd_bank_exam(message: types.Message) -> None:
 async def cb_bank_home(cb: types.CallbackQuery) -> None:
     bank.ensure_loaded()
     await _edit(cb, _bank_home_text(), _bank_home_kb())
+    await cb.answer()
+
+
+RBI_TEXT = (
+    "🏛️ <b>RBI Grade B (Officers) Practice</b>\n"
+    "━━━━━━━━━━━━━━━━━━\n"
+    "<b>Phase 1</b> (qualifying, objective): Reasoning 60 + General Awareness 80 + English 30 + Quant 30 = "
+    "<b>200 Q · 120 min</b> · galat answer pe −0.25.\n\n"
+    "<b>Phase 2</b> (300 marks, 3 papers):\n"
+    "• Paper I – Economic &amp; Social Issues: 30 objective Q (50 marks, 30 min) + descriptive (50 marks)\n"
+    "• Paper II – English Writing Skills: descriptive (100 marks)\n"
+    "• Paper III – Finance &amp; Management: 30 objective Q (50 marks, 30 min) + descriptive (50 marks)\n"
+    "Bot me Phase 2 ke objective parts (ESI + F&amp;M) test hote hain; descriptive/writing ke liye "
+    "<b>✍️ Written type</b> use karo. Negative marking 1/4.\n\n"
+    "<i>⚠️ Pattern coaching/portal sources se liya hai, official RBI notification se zaroor verify kar lo. "
+    "Questions original practice hain, asli PYQ nahi. RBI ke ESI/F&amp;M questions abhi sirf English me hain.</i>"
+)
+
+
+def _rbi_kb() -> InlineKeyboardMarkup:
+    b = InlineKeyboardBuilder()
+    b.row(InlineKeyboardButton(text="🎯 Phase 1 · Full test (200 Q · 120 min)", callback_data=NdaCB(a="paper", v="rbi1").pack()))
+    b.row(InlineKeyboardButton(text="🎯 Phase 2 · Objective (ESI + F&M, 60 Q)", callback_data=NdaCB(a="paper", v="rbi2").pack()))
+    b.row(
+        InlineKeyboardButton(text="📈 Phase 2 · ESI", callback_data=NdaCB(a="paper", v="rbiesi").pack()),
+        InlineKeyboardButton(text="💼 Phase 2 · F&M", callback_data=NdaCB(a="paper", v="rbifm").pack()),
+    )
+    b.row(InlineKeyboardButton(text="✍️ Written type (Phase 2 descriptive)", callback_data=NdaCB(a="wr", v="b").pack()))
+    b.row(InlineKeyboardButton(text="⬅️ Back", callback_data=NdaCB(a="bnk").pack()))
+    return b.as_markup()
+
+
+@router.callback_query(NdaCB.filter(F.a == "rbi"))
+async def cb_rbi_home(cb: types.CallbackQuery) -> None:
+    bank.ensure_loaded()
+    await _edit(cb, RBI_TEXT, _rbi_kb())
     await cb.answer()
 
 
@@ -500,6 +543,10 @@ async def cb_paper(cb: types.CallbackQuery, callback_data: NdaCB) -> None:
         note = f"<i>Is topic me {len(engine.section_pool(bank, paper))} questions hain.</i>"
     elif engine.exam_of_paper(paper) == "ssc":
         note = f"<i>Full = real SSC CGL Tier-1 pattern ({_full_info(paper)}).</i>"
+    elif paper == "rbi1":
+        note = "<i>Full test = RBI Grade B Phase 1 pattern (200 Q · 120 min). Level chun-ne ka option aayega.</i>"
+    elif paper == "rbi2":
+        note = "<i>Full test = ESI 30 Q + Finance &amp; Management 30 Q (60 Q · 60 min).</i>"
     elif engine.exam_of_paper(paper) == "bank":
         note = f"<i>Full = Banking pattern ({_full_info(paper)}).</i>"
     elif engine.exam_of_paper(paper) == "cet":
@@ -518,29 +565,82 @@ async def cb_paper(cb: types.CallbackQuery, callback_data: NdaCB) -> None:
     await cb.answer()
 
 
+def _parse_pcl(v: str):
+    """'paper-count[-x[-level]]' -> (paper, count, rest list). Raises ValueError on bad data."""
+    parts = v.split("-")
+    return parts[0], int(parts[1]), parts[2:]
+
+
+def _count_label(paper: str, count: int, level: str) -> str:
+    label = ("Saare questions" if engine.is_section_paper(paper) else "Full test") if count == 0 else f"{count} questions"
+    if level in ("easy", "medium", "hard"):
+        label += f" · {engine.LEVEL_NAME[level]}"
+    return label
+
+
+@router.callback_query(NdaCB.filter(F.a == "lvl"))
+async def cb_level(cb: types.CallbackQuery, callback_data: NdaCB) -> None:
+    paper = callback_data.v
+    if not engine.is_valid_paper(bank, paper):
+        await cb.answer()
+        return
+    lc = engine.level_counts(bank, paper)
+    b = InlineKeyboardBuilder()
+    b.row(
+        InlineKeyboardButton(text="🟢 Easy", callback_data=NdaCB(a="cnt", v=f"{paper}-0-e").pack()),
+        InlineKeyboardButton(text="🟡 Medium", callback_data=NdaCB(a="cnt", v=f"{paper}-0-m").pack()),
+        InlineKeyboardButton(text="🔴 Hard", callback_data=NdaCB(a="cnt", v=f"{paper}-0-h").pack()),
+    )
+    b.row(InlineKeyboardButton(text="⬅️ Back", callback_data=NdaCB(a="paper", v=paper).pack()))
+    note = (
+        f"🟢 Easy: {lc['easy']} questions · 🔴 Hard: {lc['hard']} questions\n"
+        "🟡 Medium = easy aur hard ka barabar mix.\n"
+    )
+    for lv_name in ("easy", "hard"):
+        got, size = engine.level_fill(bank, paper, lv_name)
+        if lc[lv_name] and got < size:
+            note += f"<i>ℹ️ {engine.LEVEL_NAME[lv_name]} paper me {got}/{size} questions us level ke hain, baaki dusre level se bharte hain.</i>\n"
+    if not lc["hard"]:
+        note += "<i>⚠️ Is paper me abhi hard questions nahi hain, isliye teeno level me ek hi jaisa pool aayega.</i>\n"
+    elif not lc["easy"]:
+        note += "<i>⚠️ Is paper me abhi sirf hard questions hain.</i>\n"
+    text = (
+        f"{_picon(paper)} <b>{_plabel(paper)}</b> · Full test ({_full_info(paper)})\n\n"
+        "Kaunsa level chahiye?\n"
+        f"{note}"
+    )
+    await _edit(cb, text, b.as_markup())
+    await cb.answer()
+
+
 @router.callback_query(NdaCB.filter(F.a == "cnt"))
 async def cb_count(cb: types.CallbackQuery, callback_data: NdaCB) -> None:
     try:
-        paper, count_s = callback_data.v.split("-")
-        count = int(count_s)
-    except ValueError:
+        paper, count, rest = _parse_pcl(callback_data.v)
+        lv = rest[-1] if rest else "x"
+        level = LEVEL_CODE[lv]
+    except (ValueError, KeyError, IndexError):
         await cb.answer()
         return
     if not engine.is_valid_paper(bank, paper):
         await cb.answer()
         return
-    label = ("Saare questions" if engine.is_section_paper(paper) else "Full paper") if count == 0 else f"{count} questions"
+    label = _count_label(paper, count, level)
+    hin, tot = engine.medium_stats(bank, paper, "hi")
     b = InlineKeyboardBuilder()
     b.row(
-        InlineKeyboardButton(text="🇬🇧 English", callback_data=NdaCB(a="lng", v=f"{paper}-{count}-e").pack()),
-        InlineKeyboardButton(text="🇮🇳 हिंदी", callback_data=NdaCB(a="lng", v=f"{paper}-{count}-h").pack()),
+        InlineKeyboardButton(text="🇬🇧 English medium", callback_data=NdaCB(a="lng", v=f"{paper}-{count}-e-{lv}").pack()),
+        InlineKeyboardButton(text="🇮🇳 हिंदी माध्यम", callback_data=NdaCB(a="lng", v=f"{paper}-{count}-h-{lv}").pack()),
     )
-    b.row(InlineKeyboardButton(text="🌐 Hindi + English dono", callback_data=NdaCB(a="lng", v=f"{paper}-{count}-b").pack()))
-    b.row(InlineKeyboardButton(text="⬅️ Back", callback_data=NdaCB(a="paper", v=paper).pack()))
+    back_to = NdaCB(a="lvl", v=paper) if lv != "x" else NdaCB(a="paper", v=paper)
+    b.row(InlineKeyboardButton(text="⬅️ Back", callback_data=back_to.pack()))
     text = (
         f"<b>{_plabel(paper)}</b> · {label}\n\n"
-        "Questions kis bhasha me chahiye?\n"
-        f"<i>🇮🇳 Hindi me abhi {bank.hindi_count()} questions available hain, jo question Hindi me nahi hai wo English me aayega.</i>"
+        "Kis medium me paper dena hai? Poora paper usi bhasha me aayega.\n"
+        f"<i>🇮🇳 Hindi me is paper ke {hin}/{tot} questions available hain. "
+        "Hindi medium me sirf wahi questions aate hain jo Hindi me hain (English/Hindi language "
+        "wale sections jaise ke waise rehte hain), isliye abhi paper chhota ho sakta hai. "
+        "Hindi questions roz badh rahe hain.</i>"
     )
     await _edit(cb, text, b.as_markup())
     await cb.answer()
@@ -549,27 +649,35 @@ async def cb_count(cb: types.CallbackQuery, callback_data: NdaCB) -> None:
 @router.callback_query(NdaCB.filter(F.a == "lng"))
 async def cb_language(cb: types.CallbackQuery, callback_data: NdaCB) -> None:
     try:
-        paper, count_s, lcode = callback_data.v.split("-")
-        count = int(count_s)
-    except ValueError:
+        paper, count, rest = _parse_pcl(callback_data.v)
+        lcode, lv = rest[0], (rest[1] if len(rest) > 1 else "x")
+        level = LEVEL_CODE[lv]
+    except (ValueError, KeyError, IndexError):
         await cb.answer()
         return
     if not engine.is_valid_paper(bank, paper) or lcode not in LANG_CODE:
         await cb.answer()
         return
-    label = ("Saare questions" if engine.is_section_paper(paper) else "Full paper") if count == 0 else f"{count} questions"
+    if LANG_CODE[lcode] == "hi" and engine.medium_stats(bank, paper, "hi")[0] < 10:
+        await cb.answer("Is paper ke questions abhi Hindi me available nahi hain. English medium choose karo.", show_alert=True)
+        return
+    label = _count_label(paper, count, level)
     text = (
         f"<b>{_plabel(paper)}</b> · {label} · {LANG_NAME[LANG_CODE[lcode]]}\n\n"
         "Negative marking chahiye?\n"
-        + {
-            "ssc": "<i>ON: har galat answer pe −0.50 marks kat-te hain (SSC pattern).</i>",
-            "bank": "<i>ON: har galat answer pe −0.25 marks kat-te hain (Banking pattern).</i>",
-            "cet": "<i>ON: har galat answer pe −0.67 marks kat-te hain (1/3 negative, CET pattern).</i>",
-            "upsc": "<i>ON: galat answer pe 1/3 marks kat-te hain (GS −0.67, CSAT −0.83).</i>",
-            "nda": "<i>ON: galat answer pe marks kat-te hain (Maths −0.83, GAT −1.33).</i>",
-        }[engine.exam_of_paper(paper)]
+        + (
+            "<i>ON: galat answer pe 1/4 marks kat-te hain (RBI/Banking pattern).</i>"
+            if paper in ("rbi1", "rbi2", "rbiesi", "rbifm")
+            else {
+                "ssc": "<i>ON: har galat answer pe −0.50 marks kat-te hain (SSC pattern).</i>",
+                "bank": "<i>ON: har galat answer pe −0.25 marks kat-te hain (Banking pattern).</i>",
+                "cet": "<i>ON: har galat answer pe −0.67 marks kat-te hain (1/3 negative, CET pattern).</i>",
+                "upsc": "<i>ON: galat answer pe 1/3 marks kat-te hain (GS −0.67, CSAT −0.83).</i>",
+                "nda": "<i>ON: galat answer pe marks kat-te hain (Maths −0.83, GAT −1.33).</i>",
+            }[engine.exam_of_paper(paper)]
+        )
     )
-    await _edit(cb, text, _neg_kb(paper, count, lcode))
+    await _edit(cb, text, _neg_kb(paper, count, lcode, lv))
     await cb.answer()
 
 
@@ -584,6 +692,7 @@ async def cb_go(cb: types.CallbackQuery, callback_data: NdaCB, bot: Bot) -> None
         count = int(count_s)
         negative = neg_s == "1"
         lang = LANG_CODE.get(parts[3] if len(parts) > 3 else "e", "en")
+        level = LEVEL_CODE.get(parts[4] if len(parts) > 4 else "x", "x")
     except (ValueError, IndexError):
         await cb.answer()
         return
@@ -594,7 +703,7 @@ async def cb_go(cb: types.CallbackQuery, callback_data: NdaCB, bot: Bot) -> None
     bank.ensure_loaded()
     uid = cb.from_user.id
     seen = await nda_seen.get_seen(uid)
-    plan = engine.build_plan(bank, paper, count, seen=seen, lang=lang)
+    plan = engine.build_plan(bank, paper, count, seen=seen, lang=lang, level=level)
     if not plan.questions:
         await cb.answer("Is paper ke questions abhi bank me nahi hain.", show_alert=True)
         return
@@ -614,11 +723,14 @@ async def cb_go(cb: types.CallbackQuery, callback_data: NdaCB, bot: Bot) -> None
         f"⏱ {engine.format_duration(session.duration_s)} · "
         f"Negative marking {'ON' if negative else 'OFF'} · {LANG_NAME[lang]}"
     )
-    if lang == "hi":
-        miss = sum(1 for q in plan.questions if not q.hindi_ok)
-        if miss:
-            intro += f"\n🇮🇳 <i>{miss} question abhi sirf English me hain (baaki Hindi me).</i>"
-    if plan.shortage:
+    if level in ("easy", "medium", "hard"):
+        intro += f" · {engine.LEVEL_NAME[level]}"
+    if plan.shortage and lang == "hi":
+        intro += (
+            f"\n🇮🇳 <i>Hindi me abhi sirf {session.total} questions mile (maange gaye: {plan.requested}). "
+            "Poora paper chahiye to English medium lo.</i>"
+        )
+    elif plan.shortage:
         intro += (
             f"\n⚠️ <i>Bank me sirf {session.total} question mile "
             f"(maange gaye: {plan.requested}).</i>"
